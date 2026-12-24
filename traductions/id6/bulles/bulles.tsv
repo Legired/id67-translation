@@ -1,0 +1,393 @@
+id	en	fr	statut	note
+AKG01_1B_001_001:0	You're kidding, right? This smug guy is my opponent?	C'est une blague ? Ce frimeur, c'est mon adversaire ?	fait	tr
+AKG01_1B_001_001:1	Stay sharp, Seiji... Go with Simulation 3...	Reste concentré, Seiji... Simulation 3...	fait	tr
+AKG01_1B_001_001:2	Tch... I don't like this...	Tss... Ça me plaît pas...	fait	tr
+AKG01_1B_001_001:3	I'll ride your tail all the way in my Evo IV!	Avec mon Evo IV, je vais te coller aux fesses !	fait	tr
+AKG01_1W_001_001:0	Why...? How can you be that fast?!	Pourquoi... ? D'où tu sors cette vitesse ?!	fait	tr
+AKG01_1W_001_001:1	You idiot!	Imbécile !	fait	tr
+AKG01_1W_001_001:2	If you'd done as I said, you'd never have lost this badly...	Si tu m'avais écouté, tu n'aurais jamais perdu aussi bêtement...	fait	tr
+AKG01_1W_001_001:3	If I leave this loss as it is, I won't sleep at night.	Si je laisse passer cette défaite, je n'en dormirai plus.	fait	tr
+AKG01_1W_001_001:4	Come back to Akagi... Next time I'm your opponent.	Reviens à Akagi... Cette fois, c'est moi qui t'affronterai.	fait	tr
+AKG01_9W_001_001:0	Why...? How can you be that fast?!	Pourquoi... ? D'où tu sors cette vitesse ?!	fait	tr
+AKG01_9W_001_001:1	You idiot!	Imbécile !	fait	tr
+AKG01_9W_001_001:2	If you'd done as I said, you'd never have lost this badly...	Si tu m'avais écouté, tu n'aurais jamais perdu aussi bêtement...	fait	tr
+AKG01_9W_001_001:3	If I leave this loss as it is, I won't sleep at night.	Si je laisse passer cette défaite, je n'en dormirai plus.	fait	tr
+AKG01_9W_001_001:4	Come back to Akagi... Next time I'm your opponent.	Reviens à Akagi... Cette fois, c'est moi qui t'affronterai.	fait	tr
+AKG02_1B_001_001:0	You came. Welcome.	Te voilà. Sois le bienvenu.	fait	tr
+AKG02_1B_001_001:1	Let me say this first: I don't consider this a battle.	Je te le dis d'entrée : pour moi, ce n'est pas un duel.	fait	tr
+AKG02_1B_001_001:2	It'll be over so easily you'll be disappointed.	Ce sera réglé si vite que tu seras déçu.	fait	tr
+AKG02_1B_001_001:3	I'll teach you what I really mean by that.	Je vais t'apprendre ce que ça veut dire.	fait	tr
+AKG02_1B_001_001:4	This is a lesson.	C'est un cours.	fait	tr
+AKG02_1W_001_001:0	I'm amazed... That's godlike car control...	Je suis bluffé... Un contrôle digne d'un dieu...	fait	tr
+AKG02_1W_001_001:1	Don't get cocky... I don't acknowledge street racers...	Ne te la joue pas... Je ne reconnais pas les pilotes de col...	fait	tr
+AKG02_1W_001_001:2	Motorsport is the pursuit of absolute speed... I'll prove it to you.	Le sport auto, c'est la vitesse absolue... Je vais te le prouver.	fait	tr
+AKG03_1B_001_001:0	This is a fate I can't escape.	C'est un destin inévitable.	fait	tr
+AKG03_1B_001_001:1	I can't run away... I have a battle of my own.	Je ne peux pas fuir... J'ai mon propre combat.	fait	tr
+AKG03_1B_001_002:0	I've been waiting...	Je t'attendais...	fait	tr
+AKG03_1B_001_002:1	Not as the leader of Project D...	Pas comme chef du Projet D...	fait	tr
+AKG03_1B_001_002:2	but as one racer, Ryosuke Takahashi,	mais comme simple pilote, Ryosuke Takahashi,	fait	tr
+AKG03_1B_001_002:3	I'm here to settle things for myself.	je viens régler ça pour moi-même.	fait	tr
+AKG03_1W_001_001:0	Incredible... It gives me chills.	Incroyable... J'en ai la chair de poule.	fait	tr
+AKG03_1W_001_001:1	There are a few points even I can't understand.	Il y a des points que même moi, je ne comprends pas.	fait	tr
+AKG03_1W_001_001:2	That performance... Common sense can't explain it.	Cette performance... La logique ne suffit pas à l'expliquer.	fait	tr
+AKG03_1W_001_001:3	I've seen all kinds of drivers, but never one like you.	J'en ai vu, des pilotes, mais jamais un comme toi.	fait	tr
+AKG03_1W_001_001:4	Let's meet again.	On se reverra.	fait	tr
+AKG04_1B_001_001:0	Finally, we meet... I'm Kenta Nakamura.	Enfin, on se voit... Je suis Kenta Nakamura.	fait	tr
+AKG04_1B_001_001:1	People say the Takahashi brothers lost, and I can't stand it...	On dit partout que les frères Takahashi ont perdu. Je ne le supporte pas...	fait	tr
+AKG04_1B_001_001:2	I'll show you that Keisuke and Ryosuke are way better than you.	Je vais te montrer que Keisuke et son frère valent bien mieux que toi.	fait	tr
+AKG04_1W_001_001:0	No way... It was over that easily...	C'est pas vrai... Battu aussi facilement...	fait	tr
+AKG04_1W_001_001:1	I think I get what Keisuke was saying.	Je crois que je comprends ce que disait Keisuke.	fait	tr
+AKG04_1W_001_001:2	So you really do have something special...	Alors tu as vraiment quelque chose de spécial...	fait	tr
+AKG04_1W_001_001:3	I hate it, but I'll admit it.	Ça me fait mal, mais je le reconnais.	fait	tr
+AKG05_1B_001_001:0	Hey, long time no see. You free right now?	Salut, ça fait un bail. T'as un moment, là ?	fait	tr
+AKG05_1B_001_001:1	My throttle work needs improving, so I'm driving nonstop.	Je dois bosser mon accélérateur, alors je roule sans arrêt.	fait	tr
+AKG05_1B_001_001:2	How far can my skills take me?	Jusqu'où mon talent peut-il me mener ?	fait	tr
+AKG05_1B_001_001:3	This is the perfect chance to find out...	C'est l'occasion rêvée de le savoir...	fait	tr
+AKG05_1B_001_001:4	I'll show you again what a Project D ace can do.	Je vais te rappeler ce que vaut un as du Projet D.	fait	tr
+AKG05_1W_001_001:0	As you pulled me along, our rhythms slowly fell in sync...	À force de te suivre, nos rythmes se sont synchronisés...	fait	tr
+AKG05_1W_001_001:1	Staying calm and controlling my speed at will...	Rester calme et maîtriser ma vitesse à volonté...	fait	tr
+AKG05_1W_001_001:2	That's much harder than just driving flat out...	C'est bien plus dur que de rouler à fond...	fait	tr
+AKG05_1W_001_001:3	Now I understand what my brother's special training was for.	Je comprends enfin à quoi servait le programme spécial de mon frère.	fait	tr
+AKG05_1W_001_001:4	Thanks...	Merci...	fait	tr
+AKG06_1B_001_001:0	I've got control... The car feels great...	Je la contrôle... Elle est bien réglée...	fait	tr
+AKG06_1B_001_001:1	A fast car's coming up behind... Could it be...	Une voiture rapide me rattrape... Ce serait...	fait	tr
+AKG06_1B_001_001:2	Heh... With this one, I can do it...	Hé... Avec lui, je peux y aller...	fait	tr
+AKG06_1B_001_001:3	No holding back... Right to the very limit!	Sans retenue... Jusqu'à l'extrême limite !	fait	tr
+AKG06_1W_001_001:0	I'm surprised... He's evolving...	Je suis surpris... Il évolue...	fait	tr
+AKG06_1W_001_001:1	I'll have to rewrite the fastest theory from scratch...	Il va falloir réécrire ma théorie du plus rapide...	fait	tr
+AKG06_1W_001_001:2	A strange one... Were you born with some special gift?	Quel type étrange... Serais-tu né avec un don spécial ?	fait	tr
+AKG06_1W_001_001:3	You're all right. I like you...	T'es un bon gars. Tu me plais...	fait	tr
+AKK01_1B_001_001:0	Here comes a car...	En voilà une...	fait	tr
+AKK01_1B_001_001:1	Who is it? Too dark to tell the car...	C'est qui ? Trop sombre pour voir le modèle...	fait	tr
+AKK01_1B_001_001:2	Bring it on!	Très bien, amène-toi !	fait	tr
+AKK01_1B_001_001:3	Two corners, and you'll be gone from my mirror!	Deux virages, et tu disparais de mon rétro !	fait	tr
+AKK01_1W_001_001:0	Wh... what?!	Qu... quoi ?!	fait	tr
+AKK01_1W_001_001:1	A super drift so perfect it makes me mad!	Un super drift tellement parfait que ça m'énerve !	fait	tr
+AKK01_1W_001_002:0	Unbelievable... Did I see the ghost of a racer who died on Akina?	Incroyable... J'ai vu le fantôme d'un pilote mort à Akina ?	fait	tr
+AKK01_1W_001_002:1	Who the hell is that...	C'est qui, ce type...	fait	tr
+AKK02_1B_001_001:0	He's on my tail... What car is it?	Il me colle... C'est quoi, comme voiture ?	fait	tr
+AKK02_1B_001_001:1	What should I do...	Qu'est-ce que je fais...	fait	tr
+AKK02_1B_001_001:2	Let him by... or speed up and drop him...	Je le laisse passer... ou j'accélère et je le sème...	fait	tr
+AKK02_1B_001_001:3	I'm not in the mood to let him by.	Pas d'humeur à le laisser passer.	fait	tr
+AKK02_1B_001_001:4	No mercy... 100% flat-out mode...	Pas de pitié... À fond, à 100 %...	fait	tr
+AKK02_1W_001_001:0	You're... kidding...	C'est... pas vrai...	fait	tr
+AKK02_1W_001_002:0	If I can't close in under braking, there's nothing I can do...	Si je ne reviens pas au freinage, je suis impuissant...	fait	tr
+AKK02_1W_001_002:1	Of all places, I got blown away on Akina... What was that thing?	Me faire larguer ici, à Akina... C'était quoi, ce truc ?	fait	tr
+AKN01_1B_001_001:0	Glad I came...	J'ai bien fait de venir...	fait	tr
+AKN01_1B_001_001:1	Meeting you this soon... Lucky me!	Te rencontrer si vite... Quelle chance !	fait	tr
+AKN01_1B_001_001:2	I know I was a little pushy...	J'ai un peu forcé les choses...	fait	tr
+AKN01_1B_001_001:3	No hard feelings.	Ne m'en veux pas.	fait	tr
+AKN01_1W_001_001:0	That's no joke... That corner entry really scared me...	C'est pas de la blague... Cette entrée de virage m'a fait peur...	fait	tr
+AKN01_1W_001_001:1	My body knows the line you must never cross... and he's over it...	Mon corps connaît la limite à ne pas franchir... et lui, il est au-delà...	fait	tr
+AKN01_1W_001_001:2	Even I'm worn out...	Là, je suis épuisé...	fait	tr
+AKN01_1W_001_001:3	We'll run again sometime soon.	On remettra ça un de ces jours.	fait	tr
+AKN02_1B_001_001:0	Hey. Hey, you...	Hé. Hé, dis...	fait	tr
+AKN02_1B_001_001:1	Yes, you...	Oui, toi...	fait	tr
+AKN02_1B_001_001:2	You're one of those street racers, right?	Tu es un de ces pilotes de col, c'est ça ?	fait	tr
+AKN02_1B_001_001:3	If you like, how about a battle with me?	Si ça te dit, on fait un duel, toi et moi ?	fait	tr
+AKN02_1B_001_001:4	I'll show you skills I learned on the track.	Je vais te montrer ma technique apprise sur circuit.	fait	tr
+AKN02_1W_001_002:0	You know, you're not really that...	En fait, tu n'es pas si...	fait	tr
+AKN02_1W_001_002:1	Th-that's odd... My gear synchros seem to be acting up.	B-bizarre... On dirait que mes synchros font des leurs.	fait	tr
+AKN02_1W_001_002:2	Maybe it's all the hard laps I do at track days?	C'est sûrement à force d'attaquer sur circuit !	fait	tr
+AKN02_1W_001_002:3	No time to lose... I'll take it to the shop right away.	Pas de temps à perdre... Je file la faire réviser.	fait	tr
+AKN02_1W_001_002:4	Wow, how lame...	Ouah, la honte...	fait	tr
+AKN03_1W_001_001:0	Hey, hey... You're no fun...	Hé... T'es pas marrant...	fait	tr
+AKN03_1W_001_001:1	"The ""strongest"" pass master, and that's all you've got?"	"Le ""meilleur"" des cols, et c'est tout ce que t'as ?"	fait	tr
+AKN03_1W_001_001:2	That was just a hello...	C'était juste pour dire bonjour...	fait	tr
+AKN03_1W_001_001:3	Next time, you're finished...	La prochaine fois, tu disparais...	fait	tr
+AKN04_1B_001_001:0	My lucky day... I've found tasty prey...	Quelle chance... Une belle proie...	fait	tr
+AKN04_1B_001_001:1	I'll show you how much I've driven since then...	Je vais te montrer combien j'ai roulé depuis...	fait	tr
+AKN04_1B_001_001:2	I'll finish you off right here.	Je t'achève ici même.	fait	tr
+AKN04_1W_001_001:0	I lost... The pass really is a deep world.	J'ai perdu... Les cols, c'est vraiment tout un art.	fait	tr
+AKN04_1W_001_001:1	I wanted to see you, so I keep drifting back to Akina.	J'avais envie de te voir, alors je reviens toujours à Akina.	fait	tr
+AKN04_1W_001_001:2	I'll polish my skills and challenge you again.	Je vais progresser et te défier à nouveau.	fait	tr
+AKN04_1W_001_001:3	Don't forget Takeshi Nakazato of the NightKids!	N'oublie pas Takeshi Nakazato, des NightKids !	fait	tr
+AKN05_1B_001_001:0	I've driven the Akina downhill alone for five years. I have my pride...	Cinq ans que je descends Akina tout seul. J'ai ma fierté...	fait	tr
+AKN05_1B_001_001:1	I want to challenge you with everything I have right now...	Je veux te défier avec tout ce que j'ai...	fait	tr
+AKN05_1B_001_001:2	I'll show you the true limit of the Hachi-Roku.	Je vais te montrer la vraie limite de la Hachi-Roku.	fait	tr
+AKN05_1W_001_001:0	Wow...	Dingue...	fait	tr
+AKN05_1W_001_001:1	Something's different... I'm seeing something amazing...	Quelque chose a changé... C'est extraordinaire...	fait	tr
+AKN05_1W_001_001:2	I could never do that...	Je ne pourrais jamais faire ça...	fait	tr
+AKN05_1W_001_001:3	To get faster, there's still a ton I have to learn.	Pour aller plus vite, j'ai encore plein de choses à apprendre.	fait	tr
+AKN05_1W_001_001:4	I'm really glad I battled you. Well then...	Je suis vraiment content de ce duel. Bon, allez...	fait	tr
+AKN06_1B_001_001:0	Incredible... I'm tingling all over...	Incroyable... J'en ai des frissons...	fait	tr
+AKN06_1B_001_001:1	I feel your eyes burning into my back.	Je sens ton regard me brûler le dos.	fait	tr
+AKN06_1B_001_001:2	So we meet again...	On se revoit enfin...	fait	tr
+AKN06_1B_001_001:3	I want you to see... the best driving I can do right now.	Je veux que tu voies... ma meilleure conduite.	fait	tr
+AKN06_1W_001_001:0	That's you, all right... I lost after all.	Bien joué... J'ai perdu, finalement.	fait	tr
+AKN06_1W_001_001:1	Strange... Driving a pass has never felt so fulfilling...	Étrange... Je ne me suis jamais sentie aussi comblée sur un col...	fait	tr
+AKN06_1W_001_001:2	It must be thanks to you.	C'est sûrement grâce à toi.	fait	tr
+AKN06_1W_001_001:3	If you like, let's drive together again.	Si tu veux, on roulera encore ensemble.	fait	tr
+AKN06_1W_001_001:4	...See you.	... À bientôt.	fait	tr
+HPO01_1B_001_001:0	I'm Daiki Ninomiya...	Daiki Ninomiya...	fait	tr
+HPO01_1B_001_001:1	You've kept on winning, even away from home...	Tu as toujours gagné jusqu'ici, même loin de chez toi...	fait	tr
+HPO01_1B_001_001:2	But this time you're out of luck.	Mais cette fois, pas de chance.	fait	tr
+HPO01_1B_001_001:3	I'll show you the world is full of really fast drivers.	Je vais te montrer que le monde est plein de gens vraiment rapides.	fait	tr
+HPO01_1W_001_001:0	No way! I lost on braking, my best weapon...	Impossible ! Battu au freinage, mon point fort...	fait	tr
+HPO01_1W_001_001:1	Daiki didn't mess up. I never thought you'd be this good...	Daiki n'a pas fait d'erreur. Je ne te croyais pas aussi fort...	fait	tr
+HPO01_1W_001_001:2	What a shock... I was beaten by an incredibly clever strategy...	Quel choc... Je me suis fait avoir par une stratégie très maligne...	fait	tr
+HPO01_1W_001_001:3	I didn't see this coming. Your plan won...	Je n'ai rien vu venir. Ta tactique a gagné...	fait	tr
+HPO02_1B_001_001:0	Be careful, Sakai.	Fais attention, Sakai.	fait	tr
+HPO02_1B_001_001:1	This one isn't just fast... but smart too.	Pas seulement rapide... malin aussi.	fait	tr
+HPO02_1B_001_001:2	I know... I'll avenge Daiki.	Je sais... Je vengerai Daiki.	fait	tr
+HPO02_1B_001_001:3	I'm getting excited. This doesn't happen often...	Je suis tout excité. Ça n'arrive pas souvent...	fait	tr
+HPO02_1B_001_001:4	I'll teach you that winning takes many kinds of skill.	Je vais t'apprendre qu'il y a mille façons de gagner.	fait	tr
+HPO02_1W_001_001:0	I can't believe it...	C'est pas possible...	fait	tr
+HPO02_1W_001_001:1	The tricks of the Todo School didn't work...	Les ruses de l'école Todo n'ont pas marché...	fait	tr
+HPO02_1W_001_001:2	You got through every one of my traps...	Tu as évité tous mes pièges...	fait	tr
+HPO02_1W_001_001:3	I have to admit it now. You're no ordinary driver.	Je suis obligé de l'admettre. Tu es hors du commun.	fait	tr
+HPO03_1B_001_001:0	Yo... You remember me, right?	Yo... Tu te souviens de moi, hein ?	fait	tr
+HPO03_1B_001_001:1	I brag about having battled you once...	T'avoir affronté, c'est ma grande fierté...	fait	tr
+HPO03_1B_001_001:2	I've been waiting for my revenge... Don't say you forgot me!	J'attendais ma revanche... Ne dis pas que tu m'as oublié !	fait	tr
+HPO03_1B_001_001:3	A death match with no time limit... This one will be tough.	Un duel à mort sans limite de temps... Ça va être rude.	fait	tr
+HPO03_1W_001_001:0	You've gotten even more awesome, haven't you...	T'es encore plus impressionnant qu'avant...	fait	tr
+HPO03_1W_001_001:1	Your stamina leaves me speechless.	Ton endurance me laisse sans voix.	fait	tr
+HPO03_1W_001_001:2	You don't get that overnight...	Ça ne s'acquiert pas en un jour...	fait	tr
+HPO03_1W_001_001:3	A long battle was supposed to go my way...	Sur la durée, je pensais t'avoir...	fait	tr
+HPO03_1W_001_001:4	A battle of stamina, and I'm the one who's worn out.	Un duel d'endurance, et c'est moi qui craque.	fait	tr
+IRH01_1B_001_001:0	I hear you beat Sudo of Emperor...	Il paraît que tu as battu Sudo, d'Emperor...	fait	tr
+IRH01_1B_001_001:1	He was my prey too... You snatched him from me.	C'était aussi ma proie... Tu me l'as soufflée.	fait	tr
+IRH01_1B_001_001:2	I can't just sit and watch.	Je ne vais pas rester les bras croisés.	fait	tr
+IRH01_1B_001_001:3	Sorry, but you're my new target.	Désolé, mais ma cible, c'est toi maintenant.	fait	tr
+IRH01_1W_001_001:0	No way...	Impossible...	fait	tr
+IRH01_1W_001_001:1	You're made of pure pass sense!	Tu as les cols dans le sang !	fait	tr
+IRH01_1W_001_001:2	I came up from karts and I drift too, but you're on another level...	Je viens du kart et je drifte aussi, mais toi, c'est autre chose...	fait	tr
+IRH01_1W_001_001:3	That was a great experience today.	C'était une belle expérience.	fait	tr
+IRH01_1W_001_001:4	Let's do it again somewhere. I'll train for it...	On remet ça un de ces jours. Je vais m'entraîner...	fait	tr
+IRH02_1B_001_001:0	Let's begin...	On commence...	fait	tr
+IRH02_1B_001_001:1	For me too, it's an unfinished battle. I'll settle it here.	Pour moi aussi, ce duel est inachevé. Je vais le régler ici.	fait	tr
+IRH02_1B_001_001:2	Battle? Did Kyoichi just say battle...?	Un duel ? Kyoichi a parlé de duel... ?	fait	tr
+IRH02_1B_001_001:3	Here's Kyoichi Sudo's formula for victory.	Voici la formule de la victoire selon Kyoichi Sudo.	fait	tr
+IRH02_1W_001_001:0	I can't believe it... Kyoichi lost at Irohazaka...	Je n'y crois pas... Kyoichi battu à Irohazaka...	fait	tr
+IRH02_1W_001_002:0	A street-only line, unthinkable in motorsport...	Une ligne de route, impensable en sport auto...	fait	tr
+IRH02_1W_001_002:1	Truly the charisma of the street...	Le vrai charisme de la route...	fait	tr
+IRH02_1W_001_002:2	I acknowledge you... Let's meet again some day.	Je te reconnais... On se reverra peut-être.	fait	tr
+MYG01_1B_001_001:0	So you're the one... they talk about on Akina.	Alors c'est toi... dont on parle à Akina.	fait	tr
+MYG01_1B_001_001:1	I knew at a glance. A real racer has an aura.	Je l'ai vu tout de suite. Un vrai pilote a une aura.	fait	tr
+MYG01_1B_001_001:2	I'm about to boil over...	Je suis sur le point de bouillir...	fait	tr
+MYG01_1B_001_001:3	I'm going into full danger mode. Keep up with me!	Je passe en mode danger maximum. Suis-moi !	fait	tr
+MYG01_1W_001_001:0	You won't live a long life.	Toi, tu ne feras pas de vieux os.	fait	tr
+MYG01_1W_001_001:1	Diving in like a madman...	Plonger comme un dingue...	fait	tr
+MYG01_1W_001_001:2	There are some real maniacs in this world... Something new to enjoy!	Il y a de sacrés fous dans ce monde... Un plaisir de plus !	fait	tr
+MYG01_1W_001_001:3	I'll remember... that name.	Je retiens... ce nom.	fait	tr
+MYG02_1B_001_001:0	...Found you.	... Trouvé.	fait	tr
+MYG02_1B_001_001:1	If I beat this one, my place in the team turns around.	Si je bats celui-là, ma place dans l'équipe s'inverse.	fait	tr
+MYG02_1B_001_001:2	Takeshi won't act so big for a while...	Takeshi va arrêter de faire le malin un moment...	fait	tr
+MYG02_1B_001_001:3	The fastest in Gunma... is Shingo Shoji of the NightKids!	Le plus rapide de Gunma... c'est Shingo Shoji, des NightKids !	fait	tr
+MYG02_1B_001_001:4	Heh heh heh.	Hé hé hé.	fait	tr
+MYG02_1W_001_001:0	This can't be...	C'est pas possible...	fait	tr
+MYG02_1W_001_001:1	I'm right on the limit. I can't push any harder.	Je suis à la limite. Je ne peux pas pousser plus.	fait	tr
+MYG02_1W_001_001:2	You dive in so fast, I couldn't keep up...	Tu plonges trop vite, je n'ai pas pu suivre...	fait	tr
+MYG02_1W_001_001:3	Tch!	Tss !	fait	tr
+MYG02_1W_001_001:4	This isn't over...	Ce n'est pas fini...	fait	tr
+MYG02_1W_001_001:5	To save my face, I have to crush you no matter what...	Pour sauver la face, je dois t'écraser à tout prix...	fait	tr
+MYG03_1B_001_001:0	I want to test it... what Sayuki and I have built up since then...	Je veux savoir ce que vaut... tout ce qu'on a fait depuis, Sayuki et moi...	fait	tr
+MYG03_1B_001_001:1	I'm all fired up...	Je suis à bloc...	fait	tr
+MYG03_1B_001_001:2	Mako's got a good look in her eyes...	Mako a un bon regard...	fait	tr
+MYG03_1B_001_001:3	Shall we begin...	On commence...	fait	tr
+MYG03_1B_001_001:4	I'll show you the best run of my life.	Je vais te montrer ma meilleure course.	fait	tr
+MYG03_1B_001_001:5	Let's go, Mako!	On y va, Mako !	fait	tr
+MYG03_1B_001_001:6	OK, Sayuki...	OK, Sayuki...	fait	tr
+MYG03_1W_001_001:0	You're no ordinary racer. Mako... how do you feel?	Tu n'es pas n'importe qui. Mako... ça va ?	fait	tr
+MYG03_1W_001_001:1	Yeah... we lost... but I feel so fulfilled...	Oui... on a perdu... mais je me sens comblée...	fait	tr
+MYG03_1W_001_001:2	I'm really glad we battled you...	Je suis vraiment contente de ce duel...	fait	tr
+MYG03_1W_001_001:3	But... just you wait...	Mais... attends un peu...	fait	tr
+MYG03_1W_001_001:4	Next time we meet, we'll give you a real scare...	La prochaine fois, on te fera une belle frayeur...	fait	tr
+MYG03_9W_001_001:0	You're no ordinary racer. Mako... how do you feel?	Tu n'es pas n'importe qui. Mako... ça va ?	fait	tr
+MYG03_9W_001_001:1	Yeah... we lost... but I feel so fulfilled...	Oui... on a perdu... mais je me sens comblée...	fait	tr
+MYG03_9W_001_001:2	I'm really glad we battled you...	Je suis vraiment contente de ce duel...	fait	tr
+MYG03_9W_001_001:3	But... just you wait...	Mais... attends un peu...	fait	tr
+MYG03_9W_001_001:4	Next time we meet, we'll give you a real scare...	La prochaine fois, on te fera une belle frayeur...	fait	tr
+NGO01_1B_001_001:0	You look fast... You've got a good aura.	Tu as l'air rapide... Tu dégages une bonne aura.	fait	tr
+NGO01_1B_001_001:1	But if I can go all out, I won't lose. This is my home ground...	Mais à fond, je ne perds pas. Je suis chez moi, ici...	fait	tr
+NGO01_1B_001_001:2	You won't escape. I will catch you!	Tu ne m'échapperas pas. Je t'aurai !	fait	tr
+NGO01_1W_001_001:0	I let my guard down... From there, of all places...	J'ai baissé ma garde... Attaquer à cet endroit...	fait	tr
+NGO01_1W_001_001:1	I knew you'd make your move somewhere.	Je savais que tu allais attaquer quelque part.	fait	tr
+NGO01_1W_001_001:2	Not a moment to relax... it was wearing on my nerves...	Pas une seconde de répit... Je perdais patience...	fait	tr
+NGO01_1W_001_001:3	Damn it. Looking back, I lost the mind game.	Et merde. En fait, j'ai perdu la guerre des nerfs.	fait	tr
+NGO02_1B_001_001:0	I sensed something the moment I saw you...	J'ai senti un truc dès que je t'ai vu...	fait	tr
+NGO02_1B_001_001:1	I won't hold back.	Je ne vais pas me gêner.	fait	tr
+NGO02_1B_001_002:0	I'll bring out the best performance of my career.	Je vais sortir la meilleure course de ma carrière.	fait	tr
+NGO02_1B_001_002:1	For the pride of Team 246, I'm going to win...	Pour l'honneur de la Team 246, je vais gagner...	fait	tr
+NGO02_1W_001_001:0	I guess it just... wasn't my day...	Ce n'était... pas mon jour, faut croire...	fait	tr
+NGO02_1W_001_001:1	Omiya...	Omiya...	fait	tr
+NGO02_1W_001_001:2	It can't be helped. Winning takes luck too...	C'est comme ça. Il faut aussi de la chance...	fait	tr
+NGO02_1W_001_002:0	I think I drove well today.	Je crois que j'ai bien roulé.	fait	tr
+NGO02_1W_001_002:1	I'm happy we had a real contest.	Je suis content d'avoir eu un vrai duel.	fait	tr
+NGO02_1W_001_002:4	Let's do it again...	On remettra ça...	fait	tr
+NGO03_1B_001_001:0	As a pro, I've gained experience the street can't give.	En pro, j'ai acquis une expérience que la route ne donne pas.	fait	tr
+NGO03_1B_001_001:1	Any way you look at it, I can't find a reason to lose.	J'ai beau chercher, je ne vois aucune raison de perdre.	fait	tr
+NGO03_1B_001_001:2	This is my graduation...	C'est ma remise de diplôme...	fait	tr
+NGO03_1B_001_001:3	This time, I'll finish you.	Cette fois, je t'achève.	fait	tr
+NGO03_1W_001_001:0	I lost... This is reality... I have to accept it.	J'ai perdu... C'est la réalité... Je dois l'accepter.	fait	tr
+NGO03_1W_001_001:1	I meant to win and invite you to our world... I changed my mind.	Je voulais gagner et t'inviter dans notre monde... J'ai changé d'avis.	fait	tr
+NGO03_1W_001_001:2	Master your own world... You can become one of a kind.	Va au bout de ton monde... Tu peux devenir unique.	fait	tr
+NGO03_1W_001_001:3	That's my advice to you...	C'est mon conseil...	fait	tr
+NGO04_1B_001_001:0	I'm Minagawa...	Minagawa...	fait	tr
+NGO04_1B_001_001:1	I hear you're fast...	Il paraît que tu es rapide...	fait	tr
+NGO04_1B_001_001:2	If you can escape me, you're really something.	Si tu m'échappes, tu es vraiment fort.	fait	tr
+NGO04_1B_001_001:3	Show me that sprint you're so proud of.	Montre-moi ce fameux sprint.	fait	tr
+NGO04_1W_001_001:0	You little... You outran me on pure speed!	Quel culot... Tu m'as semé à la vitesse pure !	fait	tr
+NGO04_1W_001_001:1	I didn't think you could pull that off...	Je ne te croyais pas capable de ça...	fait	tr
+NGO04_1W_001_001:2	I had no room to manage my tires.	Je n'ai pas pu gérer mes pneus.	fait	tr
+NGO04_1W_001_001:3	This battle... I lost.	Ce duel... je l'ai perdu.	fait	tr
+NGO05_1B_001_001:0	Heh heh. Know your enemy, know yourself, and you never lose...	Hé hé. Connais l'ennemi, connais-toi, et tu ne perds jamais...	fait	tr
+NGO05_1B_001_001:1	I've just finished analyzing all the data.	Je viens de finir d'analyser toutes les données.	fait	tr
+NGO05_1B_001_001:2	The festival is reaching its climax...	La fête arrive à son sommet...	fait	tr
+NGO05_1B_001_001:3	We, Sidewinder, will take you on with all we've got.	Nous, Sidewinder, on t'attend de toutes nos forces.	fait	tr
+NGO05_1W_001_001:0	O-oh my... A big miscalculation...	O-oh... Grosse erreur de calcul...	fait	tr
+NGO05_1W_001_001:1	You beat every bit of data I gathered last time...	Tu dépasses toutes mes données de la dernière fois...	fait	tr
+NGO05_1W_001_001:2	It seems we underestimated your potential.	On dirait qu'on a sous-estimé ton potentiel.	fait	tr
+NGO05_1W_001_001:3	Indeed... You rarely see a natural like this...	En effet... Un talent brut pareil, c'est rare...	fait	tr
+NGO05_1W_001_001:4	We'll meet again some day...	On se reverra un jour...	fait	tr
+TBL01_1B_001_001:0	He's glued to my back!	On me colle au train !	fait	tr
+TBL01_1B_001_001:1	I don't know who you are, but that's not a local car.	Je sais pas qui t'es, mais c'est pas une voiture du coin.	fait	tr
+TBL01_1B_001_001:2	No local would pick a fight with Zero of Spiral.	Ici, personne n'irait chercher Zero, de Spiral.	fait	tr
+TBL01_1B_001_001:3	I'll teach you a lesson.	Je vais te donner une leçon.	fait	tr
+TBL01_1W_001_001:0	I lost...	J'ai perdu...	fait	tr
+TBL01_1W_001_001:1	So brilliant... I want to laugh before I even feel bitter...	Tellement brillant... que j'en ris avant d'être vexé...	fait	tr
+TBL01_1W_001_001:2	A performance beyond imagination...	Une performance inimaginable...	fait	tr
+TBL01_1W_001_001:3	So that's the one they talk about... I'll pay you back for this.	C'est donc toi, le fameux pilote... Tu me le paieras.	fait	tr
+TBL02_1B_001_001:0	If I leave the data on this one to you, it'll be fine.	Pour les données sur celui-là, je peux compter sur toi.	fait	tr
+TBL02_1B_001_001:1	Understood. Leave that job to me...	Bien compris. Je m'en occupe...	fait	tr
+TBL02_1B_001_001:2	First, show me how you fight on this pass.	Montre-moi d'abord comment tu te bats sur ce col.	fait	tr
+TBL02_1W_001_001:0	Impressive... You've trained your throttle work well.	Surprenant... Tu as bien travaillé ton accélérateur.	fait	tr
+TBL02_1W_001_001:1	Hojo losing... This one's rather creepy.	Hojo qui perd... Ce pilote est inquiétant.	fait	tr
+TBL02_1W_001_001:2	But I've already figured out his potential.	Mais j'ai déjà cerné son potentiel.	fait	tr
+TBL02_1W_001_001:3	Well done, Kubo... I look forward to our next meeting.	Bravo, Kubo... Vivement la prochaine fois.	fait	tr
+TBL02_1W_001_001:4	All right... We're pulling out.	Bon... On remballe.	fait	tr
+TBL03_1B_001_001:0	Set your pace just as I told you... I'm counting on you, Fujiwara.	Gère ton rythme comme je t'ai dit... Je compte sur toi, Fujiwara.	fait	tr
+TBL03_1B_001_001:1	Right...	Oui...	fait	tr
+TBL03_1B_001_002:0	I can see it clearly... the aura of a top-class driver...	Je la vois nettement... l'aura d'un pilote d'exception...	fait	tr
+TBL03_1B_001_002:1	I want to win... I've never felt it this strongly...	Je veux gagner... Jamais je ne l'ai voulu si fort...	fait	tr
+TBL03_1B_001_002:2	As one of D's aces... I will win.	En tant qu'as du D... c'est moi qui gagnerai.	fait	tr
+TBL03_1W_001_001:0	I'm sorry...	Je suis désolé...	fait	tr
+TBL03_1W_001_001:1	Don't worry about it...	Ne t'en fais pas...	fait	tr
+TBL03_1W_001_001:2	I'd pushed it to the limit in practice...	J'avais tout poussé à fond à l'entraînement...	fait	tr
+TBL03_1W_001_001:3	Yet when it counted, I was beaten on speed...	Et au moment décisif, j'ai manqué de vitesse...	fait	tr
+TBL03_1W_001_001:4	That's a real shock.	Ça me fait un choc.	fait	tr
+TBL03_1W_001_001:5	Just learning that made today worth it.	Rien que de le savoir, je suis comblé.	fait	tr
+TBL04_1B_001_001:0	Hmph. The final boss is finally here!	Pff. Voilà enfin le boss final !	fait	tr
+TBL04_1B_001_001:1	This one won't let you win easily... I'm counting on you, Keisuke.	Il ne te laissera pas gagner comme ça... À toi, Keisuke.	fait	tr
+TBL04_1B_001_001:2	I'm sending you out because I'm sure of you.	Si je t'envoie, c'est que je suis sûr de toi.	fait	tr
+TBL04_1B_001_001:3	Show me how you've grown.	Montre-moi tes progrès.	fait	tr
+TBL04_1B_001_001:4	Yeah... Just watch me, bro.	Ouais... Regarde bien, frangin.	fait	tr
+TBL04_1B_001_001:5	The legend of Project D, the best of Kanto... I'll write it.	La légende du Projet D, le meilleur du Kanto... je vais l'écrire.	fait	tr
+TBL04_1W_001_001:0	A big miscalculation...	Grosse erreur de calcul...	fait	tr
+TBL04_1W_001_001:1	You beat both of the Double Aces I picked for D...	Tu as battu les deux as que j'avais choisis pour le D...	fait	tr
+TBL04_1W_001_002:0	Right now I'm half happy, half frustrated...	Là, je suis à moitié content, à moitié vexé...	fait	tr
+TBL04_1W_001_002:1	I'm satisfied that I could fight this far...	Je suis fier d'avoir tenu jusque-là...	fait	tr
+TBL04_1W_001_002:2	I did everything I can do right now.	J'ai fait tout ce que je pouvais.	fait	tr
+TBL04_1W_001_002:3	You really are amazing...	T'es vraiment trop fort...	fait	tr
+TBL05_1B_001_001:0	Thanks for coming all this way...	Merci d'être venu de si loin...	fait	tr
+TBL05_1B_001_001:1	Hmph. You're all the same...	Pff. Tous les mêmes...	fait	tr
+TBL05_1B_001_001:2	You try to win on pure driving skill, so you get tripped up...	Vous misez bêtement sur la technique, et on vous piège...	fait	tr
+TBL05_1B_001_001:3	I'll win... One hundred percent.	Je vais gagner... À cent pour cent.	fait	tr
+TBL05_1W_001_001:0	Superb...	Superbe...	fait	tr
+TBL05_1W_001_001:1	This frustration will surely make Okuyama grow.	Cette frustration fera progresser Okuyama, c'est sûr.	fait	tr
+TBL05_1W_001_002:0	It's scary... how hard this one steps on the gas...	C'est effrayant... cette façon d'écraser l'accélérateur...	fait	tr
+TBL05_1W_001_002:1	It's not about technique... You've got great sense.	Ce n'est pas la technique... C'est du flair.	fait	tr
+TBL05_1W_001_002:2	What are your nerves made of?	Tu as des nerfs en acier ?	fait	tr
+TBL05_9W_001_001:0	Superb...	Superbe...	fait	tr
+TBL05_9W_001_001:1	This frustration will surely make Okuyama grow.	Cette frustration fera progresser Okuyama, c'est sûr.	fait	tr
+TBL06_1B_001_001:0	The perfect stage to test Zero Theory.	La scène idéale pour la théorie du zéro.	fait	tr
+TBL06_1B_001_001:1	You're a worthy opponent.	Un adversaire à ma mesure.	fait	tr
+TBL06_1B_001_001:2	Every human emotion leads to mistakes.	Toute émotion humaine mène à l'erreur.	fait	tr
+TBL06_1B_001_001:3	Even fighting spirit has no place in driving...	Même la combativité est inutile...	fait	tr
+TBL06_1B_001_001:4	All you need is an empty mind.	Il ne faut qu'un esprit vide.	fait	tr
+TBL06_1W_001_001:0	I fought with everything I have.	Je me suis battu de toutes mes forces.	fait	tr
+TBL06_1W_001_001:1	In the end, maybe your will to fight made the difference.	Au final, ta combativité a peut-être fait la différence.	fait	tr
+TBL06_1W_001_001:2	So Zero Theory isn't perfect yet...	La théorie du zéro n'est donc pas parfaite...	fait	tr
+TBL06_1W_001_001:3	Then we'll evolve... both I and Zero Theory...	Alors elle évoluera... Et moi avec...	fait	tr
+TBL07_1B_001_001:0	Running into you here... How convenient for me...	Te croiser ici... Ça m'arrange bien...	fait	tr
+TBL07_1B_001_001:1	This time, our lives are on the line.	Cette fois, on joue nos vies.	fait	tr
+TBL07_1B_001_001:2	Just one run...	Une seule manche...	fait	tr
+TBL07_1B_001_001:3	If you can get away, you win...	Si tu m'échappes, tu as gagné...	fait	tr
+TBL07_1B_001_001:4	Not that I'll let you...	Mais je ne te lâcherai pas...	fait	tr
+TBL07_1W_001_001:0	What...?!	Quoi... ?!	fait	tr
+TBL07_1W_001_001:1	No hesitation into the corners... You're better than I imagined...	Aucune hésitation en entrée de virage... Plus fort que prévu...	fait	tr
+TBL07_1W_001_001:2	To think I failed to finish you off...	Dire que je t'ai manqué...	fait	tr
+TBL07_1W_001_001:3	You have strong luck...	Tu as de la chance...	fait	tr
+TBL07_1W_001_001:4	I'll see for myself how long that luck holds...	Je verrai bien jusqu'où ira cette chance...	fait	tr
+TBL08_1B_001_001:0	I don't like it, but I'll let you have the best part this time.	Ça me gêne, mais je te laisse le beau rôle cette fois.	fait	tr
+TBL08_1B_001_001:1	Show me what you're really made of!	Montre ce que tu as dans le ventre !	fait	tr
+TBL08_1B_001_001:2	Lose and I won't forgive you!	Si tu perds, gare à toi !	fait	tr
+TBL08_1B_001_002:0	This time I'll get past you...	Cette fois, je te dépasserai...	fait	tr
+TBL08_1B_001_002:1	If I can't, I don't deserve to drive for D.	Sinon, je ne mérite pas de piloter pour le D.	fait	tr
+TBL08_1W_001_001:0	I felt a real chill... As a street racer, you're almost complete.	J'en ai eu froid dans le dos... Tu es presque un pilote accompli.	fait	tr
+TBL08_1W_001_001:1	I feel there's something strange about how we met.	C'est étrange, le hasard des rencontres.	fait	tr
+TBL08_1W_001_001:2	One by one, each thing leads to the next...	Chaque chose mène à la suivante...	fait	tr
+TBL08_1W_001_001:3	I'll never give up...	Je n'abandonnerai jamais...	fait	tr
+TBL08_1W_001_001:4	One day I'll beat you... and be the driver at the top.	Un jour, je te battrai... et je serai au sommet.	fait	tr
+TKB01_1B_001_001:0	Hey... Did you come to practice too?	Dis... Tu viens t'entraîner, toi aussi ?	fait	tr
+TKB01_1B_001_001:1	Then why not drive with me?	Alors, si on roulait ensemble ?	fait	tr
+TKB01_1B_001_001:2	I heard there's an amazing racer here... but no luck, it seems.	On m'a parlé d'un pilote génial... mais je ne l'ai pas trouvé.	fait	tr
+TKB01_1B_001_001:3	I won't hold back... So keep up with my FD!	Je ne ferai pas de cadeau... Alors suis bien ma FD !	fait	tr
+TKB01_1W_001_001:0	Amazing... Not one wasted move. A whole other level...	Incroyable... Aucun geste inutile. Un tout autre niveau...	fait	tr
+TKB01_1W_001_001:1	Wait... Are you the racer I was looking for?	Attends... C'est toi, le pilote que je cherchais ?	fait	tr
+TKB01_1W_001_001:2	Oh, come on... You could've told me sooner...	Oh, toi alors... Tu aurais pu le dire plus tôt...	fait	tr
+TKB01_1W_001_001:3	Thanks... I had fun today. Keep it up!	Merci... C'était chouette. Continue comme ça !	fait	tr
+TKB02_1B_001_001:0	Oh... So you're the driver they talk about...	Oh... C'est donc toi, ce fameux pilote...	fait	tr
+TKB02_1B_001_001:1	You're not young any more, so take it easy, Jo.	À ton âge, n'en fais pas trop, Jo.	fait	tr
+TKB02_1B_001_001:2	No, no... Fun times like this keep me young and healthy.	Mais non... Ces bons moments me gardent jeune et en forme.	fait	tr
+TKB02_1B_001_001:3	I'm Toshiya Joshima... I'll give you my very best.	Toshiya Joshima... Je ferai de mon mieux.	fait	tr
+TKB02_1W_001_001:0	I can't believe it. Jo lost!	J'y crois pas. Jo a perdu !	fait	tr
+TKB02_1W_001_001:1	Ah... I'm ashamed.	Ah... J'ai honte.	fait	tr
+TKB02_1W_001_001:2	I'd planned to win it cleanly in the end.	Je comptais bien gagner proprement à la fin.	fait	tr
+TKB02_1W_001_001:3	You really had me worried.	Tu m'as vraiment inquiété.	fait	tr
+TKB02_1W_001_001:4	Your speed and focus when it counted beat my estimate.	Ta vitesse et ta concentration ont dépassé mes prévisions.	fait	tr
+TKB02_1W_001_001:5	You're my opponent, but I can only say well done...	Même en adversaire, je dis chapeau...	fait	tr
+TKB03_1B_001_001:0	Koz... Don't let your guard down... He's truly top class...	Koz... Méfie-toi... Il est vraiment de haut niveau...	fait	tr
+TKB03_1B_001_001:1	Of course! My right foot hasn't itched like this in ages.	Évidemment ! Mon pied droit me démange.	fait	tr
+TKB03_1B_001_001:2	I'm Kozo Hoshino...	Kozo Hoshino...	fait	id8
+TKB03_1B_001_001:3	I won't lose to a youngster. Watch a middle-aged man's skill!	Je ne perds pas contre un jeune. Admire la technique d'un ancien !	fait	tr
+TKB03_1W_001_001:0	I can't believe... Koz was caught out.	Dire que... Koz s'est fait avoir.	fait	tr
+TKB03_1W_001_002:0	That was refreshing...	Ça fait du bien...	fait	tr
+TKB03_1W_001_002:1	At any age, moments like this make me glad I love cars.	À tout âge, c'est là que je suis heureux d'aimer les voitures.	fait	tr
+TKB03_1W_001_002:2	You're really something... I clearly lost.	T'es vraiment fort... J'ai perdu, c'est net.	fait	tr
+TKB03_9B_001_001:0	Koz... Don't let your guard down... He's truly top class...	Koz... Méfie-toi... Il est vraiment de haut niveau...	fait	tr
+TKB03_9B_001_001:1	Of course! My right foot hasn't itched like this in ages.	Évidemment ! Mon pied droit me démange.	fait	tr
+TKB03_9B_001_001:2	I'm Kozo Hoshino...	Kozo Hoshino...	fait	id8
+TKB03_9B_001_001:3	I won't lose to a youngster. Watch a middle-aged man's skill!	Je ne perds pas contre un jeune. Admire la technique d'un ancien !	fait	tr
+TKB04_1B_001_001:0	He's picking up the pace... This acceleration!	Il hausse le rythme... Cette accélération !	fait	tr
+TKB04_1B_001_001:1	Hmph. I'd die before I lose to that guy...	Pff. Plutôt mourir que de perdre contre lui...	fait	tr
+TKB04_1B_001_001:2	Bring it on!	J'attends que ça !	fait	tr
+TKB04_1B_001_001:3	I'm not the same as before. I'm way better...	Je suis plus le même qu'avant...	fait	tr
+TKB04_1B_001_001:4	and I'll prove it!	et je vais te le prouver !	fait	tr
+TKB04_1B_001_001:5	I won't hold back...	Je ne vais pas me gêner...	fait	tr
+TKB04_1W_001_001:0	There really are geniuses who break the mold...	Il y a vraiment des génies qui cassent les codes...	fait	tr
+TKB04_1W_001_001:1	He'll just keep getting tougher, no joke.	Il va devenir de plus en plus coriace, sans rire.	fait	tr
+TKB04_1W_001_001:2	But I'll reach a level even higher than that.	Mais moi, j'atteindrai un niveau encore plus haut.	fait	tr
+TKB04_1W_001_001:3	Don't you lose to some nobody who isn't me!	Ne va pas perdre contre un inconnu, hein !	fait	tr
+USI01_1B_001_001:0	Hey... You're a local racer, right?	Salut... Tu es un pilote du coin ?	fait	tr
+USI01_1B_001_001:1	I'm Iketani of the Akina SpeedStars...	Je suis Iketani, des Akina SpeedStars...	fait	tr
+USI01_1B_001_001:2	Could you teach me how to attack this pass?	Tu pourrais m'apprendre à attaquer ce col ?	fait	tr
+USI01_1B_001_001:3	My first battle in a while... Time to show what I trained for!	Un duel, enfin... Je vais montrer mon entraînement !	fait	tr
+USI01_1W_001_001:0	That was insanely cool! My eyes are open now...	C'était trop classe ! J'ai ouvert les yeux...	fait	tr
+USI01_1W_001_001:1	For the first time in my life I know what a real drift is.	Pour la première fois, je sais ce qu'est un vrai drift.	fait	tr
+USI01_1W_001_001:2	Next time I'll steal a bit of your technique!	La prochaine fois, je te pique un peu de technique !	fait	tr
+USI01_1W_001_001:3	Let's drive together again.	On roulera encore ensemble.	fait	tr
+USI02_1B_001_001:0	Even better than the rumors, Mako!	Encore mieux que la rumeur, Mako !	fait	tr
+USI02_1B_001_001:1	Yeah... A worthy opponent.	Oui... Un adversaire à notre mesure.	fait	tr
+USI02_1B_001_001:2	We're not called Impact Blue, the fastest of Usui, for nothing...	On ne s'appelle pas Impact Blue, les plus rapides d'Usui, pour rien...	fait	tr
+USI02_1B_001_001:3	We won't lose!	On ne perdra pas !	fait	tr
+USI02_1W_001_001:0	Brilliant... A total defeat for us...	Brillant... On est battues à plate couture...	fait	tr
+USI02_1W_001_001:1	It's frustrating... but it was amazing, Sayuki.	C'est rageant... mais c'était génial, Sayuki.	fait	tr
+USI02_1W_001_001:2	Your car control is off the charts...	Ton contrôle de la voiture est hors norme...	fait	tr
+USI02_1W_001_001:3	Hmm!	Hmm !	fait	tr
+USI02_1W_001_001:4	By the way... we're free tomorrow.	Au fait... on est libres demain.	fait	tr
+USI02_1W_001_001:5	Hey, Sayuki...	Dis donc, Sayuki...	fait	tr
+USI02_1W_001_001_b:0	Brilliant... A total defeat for us...	Brillant... On est battues à plate couture...	fait	tr
+USI02_1W_001_001_b:1	It's frustrating... but it was amazing, Sayuki.	C'est rageant... mais c'était génial, Sayuki.	fait	tr
+USI02_1W_001_001_b:2	Your car control is off the charts...	Ton contrôle de la voiture est hors norme...	fait	tr
+USI02_1W_001_001_b:3	Hmm!	Hmm !	fait	tr
+USI02_1W_001_001_b:4	By the way... we're free tomorrow.	Au fait... on est libres demain.	fait	tr
+USI02_1W_001_001_b:5	Hey, Sayuki...	Dis donc, Sayuki...	fait	tr
+USI03_1B_001_001:0	Ah... It just hit me! Could you be...	Ah... J'ai eu un éclair ! Tu serais pas...	fait	tr
+USI03_1B_001_001:1	Meeting that famous racer... Lucky me!	Rencontrer ce célèbre pilote... Quelle chance !	fait	tr
+USI03_1B_001_001:2	Hey, could you teach me how to attack the pass?	Dis, tu m'apprends à attaquer les cols ?	fait	tr
+USI03_1B_001_001:3	All right! My blood's boiling!	Ouais ! Mon sang bouillonne !	fait	tr
+USI03_1B_001_001:7	I'll follow you to my limit!	Je te suis jusqu'au bout !	fait	tr
+USI03_1W_001_001:0	Damn! I couldn't keep up at all...	Zut ! J'ai pas du tout pu suivre...	fait	tr
+USI03_1W_001_001:1	Ah... Not all racers are born equal...	Ah... On n'est pas tous égaux au volant...	fait	tr
+USI03_1W_001_001:2	But I'll practice bit by bit, until I can see your back some day!	Mais je vais m'entraîner, et un jour, je verrai tes feux arrière !	fait	tr

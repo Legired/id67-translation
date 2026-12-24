@@ -1,0 +1,251 @@
+id	en	fr	statut	note
+a0f638	Car 1	Voiture 1	fait	id8
+a0f650	Overall	General	fait	id8
+a0f658	Random	Aleatoire	fait	id8
+a107f8	Don't tune	Ne pas preparer	fait	id8
+a10c74	Extra	Extra	fait	tr
+a10d74	Buy license	Acheter le permis	fait	id8
+a10ed4	"Your area is ""%s""."	Votre region : %s.	fait	tr
+a10ef8	and regional Time Attack rankings.	et au classement regional Time Attack.	fait	tr
+a10f2c	It is used for regional racer events	Elle sert aux evenements regionaux	fait	tr
+a10f58	Registering your data online...	Enregistrement en ligne...	fait	tr
+a11008	Don't buy a card	Ne pas acheter de carte	fait	id8
+a1102c	Buy a card	Acheter une carte	fait	id8
+a1103c	Female 3	Femme 3	fait	tr
+a11044	Female 2	Femme 2	fait	tr
+a1104c	Female 1	Femme 1	fait	id8
+a11054	Male 3	Homme 3	fait	tr
+a1105c	Male 2	Homme 2	fait	tr
+a11074	Male 1	Homme 1	fait	id8
+a110e4			ignorer	id8
+a110fc			ignorer	id8
+a1139c	Street Legend	Leg. des routes	fait	id8
+a113ac	Time Attack	Time Attack	fait	id8
+a113bc	National Battle Mode	Mode Duel national	fait	id8
+a113cc	Store Battle Mode	Mode Duel en salle	fait	id8
+a113dc	TAG Mode	Mode DUO	fait	tr
+a113e8	Racer Event	Evenement	fait	id8
+a117a0	Buy new	Nouvel achat	fait	id8
+a11864	Owned cars	Voitures possedees	fait	id8
+a118b0	Setup select	Choix du reglage	fait	tr
+a1199c	Go to the parts shop?	Aller au magasin ?	fait	id8
+a11a80	Peaky	Nerveux	fait	id8
+a11a8c	Balance	Equilibre	fait	id8
+a11a98	Stability	Stabilite	fait	id8
+a11ab8	Mild	Doux	fait	id8
+a11ac4	Skip	Passer	fait	id8
+a11ad0	Aero	Aero	fait	id8
+a11aec	Items	Equip.	fait	id8
+a11e6c	Select a sticker	Choisissez un sticker	fait	id8
+a11f38	Game Start	Lancer le jeu	fait	id8
+a11f48	Garage Mode	Mode Garage	fait	tr
+a11f58	Check card data	Contenu du permis	fait	tr
+a11f68	Settings	Reglages	fait	tr
+a11fb4	Start Menu	Menu de depart	fait	id8
+a12158			ignorer	id8
+a12460	"Your area is ""%s""."	Votre region : %s.	fait	tr
+a12484	and regional Time Attack rankings.	et au classement regional Time Attack.	fait	tr
+a124b8	It is used for regional racer events	Elle sert aux evenements regionaux	fait	tr
+a124e4	Registering your data online...	Enregistrement en ligne...	fait	tr
+a1298c	Carry over	Transferer	fait	id8
+a12998	Don't transfer	Ne pas transferer	fait	id8
+a12ae4	"Your area is ""%s""."	Votre region : %s.	fait	tr
+a12b08	and regional Time Attack rankings.	et au classement regional Time Attack.	fait	tr
+a12b3c	It is used for regional racer events	Elle sert aux evenements regionaux	fait	tr
+a12b68	Registering your data online...	Enregistrement en ligne...	fait	tr
+a12eb4	License transfer	Transfert du permis	fait	id8
+a13424	None	Aucun	fait	id8
+a13980	First entry bonus	Bonus 1re participation	fait	tr
+a13994	Win streak bonus (Lv%d)	Bonus de serie (Lv%d)	fait	tr
+a139ac	Win/loss score (Lv%d)	Score du duel (Lv%d)	fait	tr
+a13e68	Finish without a sticker	Finir sans sticker	fait	id8
+a13f00			ignorer	id8
+a14064	Don't change	Ne pas changer	fait	id8
+a140e4	%d/%d/%d (%s)	%d/%d/%d (%s)	fait	id8
+a14100			ignorer	tr
+a14124			ignorer	tr
+a141a8			ignorer	id8
+a141c0			ignorer	id8
+a141dc			ignorer	id8
+a141f8			ignorer	id8
+a14214			ignorer	id8
+a14244			ignorer	id8
+a14258			ignorer	id8
+a142dc	Uploading screenshot	Envoi de la capture	fait	id8
+a14304	Please wait...	Veuillez patienter...	fait	id8
+a144ac	Yes	Oui	fait	id8
+a144b4	No	Non	fait	id8
+a146fc	New	Nouveau	fait	id8
+a14724	New	Nouveau	fait	id8
+a1474c	New	Nouveau	fait	id8
+a14a58	No	Non	fait	id8
+a14a70	Yes	Oui	fait	id8
+a14ddc			ignorer	id8
+a14ef8			ignorer	id8
+a14f00			ignorer	id8
+a14f20			ignorer	id8
+a14f28			ignorer	id8
+a14f48			ignorer	id8
+a14f50			ignorer	id8
+a14f7c			ignorer	id8
+a14f84			ignorer	id8
+a14fa4			ignorer	id8
+a14fac			ignorer	id8
+a14fcc			ignorer	id8
+a14fd4			ignorer	id8
+a14ff4			ignorer	id8
+a14ffc			ignorer	id8
+a1501c			ignorer	id8
+a15024			ignorer	id8
+a15044			ignorer	id8
+a1504c			ignorer	id8
+a150e0	On	Oui	fait	id8
+a150e8	Off	Non	fait	id8
+a15170	On	Oui	fait	id8
+a15178	Off	Non	fait	id8
+a1545c	Yes	Oui	fait	id8
+a15464	No	Non	fait	id8
+a15678	Beginner	Debutant	fait	id8
+a156a4	Beginner	Debutant	fait	id8
+a156b4			ignorer	id8
+a156bc	None	Aucun	fait	id8
+a15810	On	Oui	fait	id8
+a15818	Off	Non	fait	id8
+a15db8	Player 1	Joueur 1	fait	id8
+a15dc8	Player 2	Joueur 2	fait	id8
+a160e4			ignorer	id8
+a16200			ignorer	id8
+a16208			ignorer	id8
+a16228			ignorer	id8
+a16230			ignorer	id8
+a16250			ignorer	id8
+a16258			ignorer	id8
+a16284			ignorer	id8
+a1628c			ignorer	id8
+a162ac			ignorer	id8
+a162b4			ignorer	id8
+a162d4			ignorer	id8
+a162dc			ignorer	id8
+a162fc			ignorer	id8
+a16304			ignorer	id8
+a16324			ignorer	id8
+a1632c			ignorer	id8
+a1634c			ignorer	id8
+a16354			ignorer	id8
+a163e8	On	Oui	fait	id8
+a163f0	Off	Non	fait	id8
+a16478	On	Oui	fait	id8
+a16480	Off	Non	fait	id8
+a165ec	Yes	Oui	fait	id8
+a165f4	No	Non	fait	id8
+a16800	Opponent disconnected	Adversaire deco.	fait	id8
+a16818	On	Oui	fait	id8
+a16820	Off	Non	fait	id8
+a16d90	The name is %s	Son nom : %s	fait	id8
+a16d9c	The shock of %s appearing	Le choc de l'arrivee de %s	fait	id8
+a16dac	%s broke away!!	%s s'est envole !!	fait	id8
+a16dc0	That drive of %s	Cette conduite de %s	fait	id8
+a16dd4	The talent of %s	Le talent de %s	fait	id8
+a16de8	%s did it...	%s a reussi...	fait	id8
+a16df8	%s, through them,	%s, a travers eux,	fait	id8
+a16e0c	%s VS the White Comet...	%s VS la comete blanche...	fait	id8
+a16e20	%s is a force to be feared	%s est redoutable	fait	id8
+a16e34	%s has evolved	%s a evolue	fait	id8
+a16e44	%s, the living proof	%s en est l'incarnation	fait	id8
+a17270			ignorer	id8
+a17560			ignorer	id8
+a17a7c			ignorer	id8
+a17ab0			ignorer	id8
+a186c0			ignorer	id8
+a187f0	Next rival	Rival suivant	fait	tr
+a187fc			ignorer	id8
+a18810	Quit	Quitter	fait	id8
+a18818	Rematch	Revanche	fait	id8
+a18820	Away	Voyage	fait	id8
+a18828	Quit	Quitter	fait	id8
+a18830	Rematch	Revanche	fait	id8
+a18838	Quit	Quitter	fait	id8
+a18d2c			ignorer	tr
+a18d40			ignorer	tr
+a18d54			ignorer	tr
+a19000			ignorer	tr
+a19570	Yes	Oui	fait	id8
+a19578	No	Non	fait	id8
+a19630	Retry	Encore	fait	id8
+a1963c	Course	Circuit	fait	id8
+a19648	Quit	Quitter	fait	id8
+a199e4			ignorer	id8
+a19a24			ignorer	id8
+a19a68			ignorer	id8
+a19d58	None	Aucun	fait	id8
+a19d60	Bronze	Bronze	fait	id8
+a19d6c	Silver	Argent	fait	id8
+a19d78	Gold	Or	fait	id8
+a19d84	Platinum	Platine	fait	id8
+a1f508	Player 1	Joueur 1	fait	id8
+a1f518	Player 2	Joueur 2	fait	id8
+a1f980	On	Oui	fait	id8
+a1f988	Off	Non	fait	id8
+a1fb34			ignorer	tr
+a20080	Uphill	Montee	fait	id8
+a20088	Downhill	Descente	fait	id8
+a20138	Uphill	Montee	fait	id8
+a20140	Downhill	Descente	fait	id8
+a20870			ignorer	id8
+a20878			ignorer	id8
+a20898			ignorer	id8
+a208a0			ignorer	id8
+a208c0			ignorer	id8
+a208c8			ignorer	id8
+a20918			ignorer	id8
+a20920			ignorer	id8
+a20940			ignorer	id8
+a20948			ignorer	id8
+a20968			ignorer	id8
+a20970			ignorer	id8
+a209a0			ignorer	id8
+a209a8			ignorer	id8
+a209c8			ignorer	id8
+a209d0			ignorer	id8
+a209f0			ignorer	id8
+a209f8			ignorer	id8
+a20ab4	On	Oui	fait	id8
+a20abc	Off	Non	fait	id8
+a20b68	On	Oui	fait	id8
+a20b70	Off	Non	fait	id8
+a20d2c	Yes	Oui	fait	id8
+a20d34	No	Non	fait	id8
+a20f08	National	National	fait	id8
+a20f10	Store	Salle	fait	id8
+a21224	National	National	fait	id8
+a2122c	Store	Salle	fait	id8
+a21980	On	Oui	fait	id8
+a21988	Off	Non	fait	id8
+a21ba8			ignorer	tr
+a23e48			ignorer	id8
+a24054	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
+a24238			ignorer	id8
+a24248			ignorer	id8
+a24254			ignorer	id8
+a24260			ignorer	id8
+a24278			ignorer	id8
+a24290			ignorer	id8
+a242a4			ignorer	id8
+a242b4			ignorer	id8
+a242c4			ignorer	id8
+a242d4			ignorer	id8
+a242e4			ignorer	id8
+a242f4			ignorer	id8
+a25140	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
+a256c0			ignorer	id8
+a25b88			ignorer	id8
+a25ba4			ignorer	id8
+a25bc4			ignorer	id8
+a25bf8			ignorer	id8
+a25c40			ignorer	id8
+a25c60			ignorer	id8
+a2609c			ignorer	id8
+a2711c			ignorer	id8
+a272c4			ignorer	id8
+a272dc			ignorer	id8
+a27340			ignorer	id8

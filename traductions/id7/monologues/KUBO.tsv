@@ -1,0 +1,16 @@
+id	en	fr	statut	note
+KUBO_BEHIND.mlg:0			ignorer	id8
+KUBO_BEHIND.mlg:1			ignorer	id8
+KUBO_BEHIND.mlg:2			ignorer	id8
+KUBO_LEADER.mlg:0			ignorer	id8
+KUBO_LEADER.mlg:1			ignorer	id8
+KUBO_LEADER.mlg:2			ignorer	id8
+KUBO_START.mlg:0			ignorer	id8
+KUBO_START.mlg:1			ignorer	id8
+KUBO_START.mlg:2			ignorer	id8
+KUBO_STRIDE.mlg:0			ignorer	id8
+KUBO_STRIDE.mlg:1			ignorer	id8
+KUBO_STRIDE.mlg:2			ignorer	id8
+KUBO_TAKEN.mlg:0			ignorer	id8
+KUBO_TAKEN.mlg:1			ignorer	id8
+KUBO_TAKEN.mlg:2			ignorer	id8

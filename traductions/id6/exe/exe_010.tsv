@@ -1,0 +1,153 @@
+id	en	fr	statut	note
+a64458	Ejecting card	Ejection de la carte	fait	id8
+a6446c	Please wait	Veuillez patienter	fait	id8
+a64484	No card inserted	Aucune carte inseree	fait	id8
+a644a0	Please insert your card	Veuillez inserer votre carte	fait	id8
+a644bc			ignorer	id8
+a644d8	Please wait	Veuillez patienter	fait	id8
+a644f0			ignorer	id8
+a64510	Please wait	Veuillez patienter	fait	id8
+a64528	Writing...	Ecriture en cours...	fait	id8
+a64538	Please wait	Veuillez patienter	fait	id8
+a65df8			ignorer	id8
+a65ea0			ignorer	id8
+a65fe4			ignorer	id8
+a65ff8			ignorer	id8
+a66148	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a66158	North Kanto	Kanto Nord	fait	id8
+a66160	South Kanto	Kanto Sud	fait	id8
+a66168	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66178	Tokai	Tokai	fait	id8
+a66180	Kinki	Kinki	fait	id8
+a66188	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a66194	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a661a4	Shanghai	Shanghai	fait	tr
+a661ac	Hong Kong	Hong Kong	fait	id8
+a661b4	Korea	Coree	fait	id8
+a661c4	Taiwan	Taiwan	fait	id8
+a661cc	Other	Autre	fait	id8
+a661d4	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a661e4	Hokkaido	Hokkaido	fait	id8
+a661f0	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a66200	Aomori	Aomori	fait	id8
+a6620c	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a6621c	Iwate	Iwate	fait	id8
+a66228	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a66238	Miyagi	Miyagi	fait	id8
+a66244	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a66254	Fukushima	Fukushima	fait	id8
+a66260	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a66270	Yamagata	Yamagata	fait	id8
+a6627c	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+a6628c	Akita	Akita	fait	id8
+a66298	North Kanto	Kanto Nord	fait	id8
+a662a0	Ibaraki	Ibaraki	fait	id8
+a662ac	North Kanto	Kanto Nord	fait	id8
+a662b4	Tochigi	Tochigi	fait	id8
+a662c0	North Kanto	Kanto Nord	fait	id8
+a662c8	Gunma	Gunma	fait	id8
+a662d4	South Kanto	Kanto Sud	fait	id8
+a662dc	Chiba	Chiba	fait	id8
+a662e8	South Kanto	Kanto Sud	fait	id8
+a662f0	Saitama	Saitama	fait	id8
+a662fc	South Kanto	Kanto Sud	fait	id8
+a66304	Tokyo	Tokyo	fait	id8
+a66310	South Kanto	Kanto Sud	fait	id8
+a66318	Kanagawa	Kanagawa	fait	id8
+a66328	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66338	Yamanashi	Yamanashi	fait	id8
+a66344	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66354	Niigata	Niigata	fait	id8
+a66360	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66370	Nagano	Nagano	fait	id8
+a6637c	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a6638c	Toyama	Toyama	fait	id8
+a66398	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a663a8	Ishikawa	Ishikawa	fait	id8
+a663b4	Tokai	Tokai	fait	id8
+a663bc	Aichi	Aichi	fait	id8
+a663c8	Tokai	Tokai	fait	id8
+a663d0	Shizuoka	Shizuoka	fait	id8
+a663dc	Tokai	Tokai	fait	id8
+a663e4	Gifu	Gifu	fait	id8
+a663f0	Tokai	Tokai	fait	id8
+a663f8	Mie	Mie	fait	id8
+a66404	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66414	Fukui	Fukui	fait	id8
+a66420	Kinki	Kinki	fait	id8
+a66428	Osaka	Osaka	fait	id8
+a66434	Kinki	Kinki	fait	id8
+a6643c	Kyoto	Kyoto	fait	id8
+a66448	Kinki	Kinki	fait	id8
+a66450	Nara	Nara	fait	id8
+a6645c	Kinki	Kinki	fait	id8
+a66464	Shiga	Shiga	fait	id8
+a66470	Kinki	Kinki	fait	id8
+a66478	Wakayama	Wakayama	fait	id8
+a66488	Kinki	Kinki	fait	id8
+a66490	Hyogo	Hyogo	fait	id8
+a6649c	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a664a8	Hiroshima	Hiroshima	fait	id8
+a664b4	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a664c0	Tottori	Tottori	fait	id8
+a664cc	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a664d8	Shimane	Shimane	fait	id8
+a664e4	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a664f0	Okayama	Okayama	fait	id8
+a664fc	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a66508	Yamaguchi	Yamaguchi	fait	id8
+a66514	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a66520	Tokushima	Tokushima	fait	id8
+a6652c	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a66538	Kagawa	Kagawa	fait	id8
+a66544	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a66550	Ehime	Ehime	fait	id8
+a6655c	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
+a66568	Kochi	Kochi	fait	id8
+a66574	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a66580	Fukuoka	Fukuoka	fait	id8
+a6658c	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a66598	Saga	Saga	fait	id8
+a665a4	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a665b0	Nagasaki	Nagasaki	fait	id8
+a665bc	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a665c8	Kumamoto	Kumamoto	fait	id8
+a665d4	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a665e0	Oita	Oita	fait	id8
+a665ec	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a665f8	Miyazaki	Miyazaki	fait	id8
+a66604	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a66610	Kagoshima	Kagoshima	fait	id8
+a66620	Kyushu/Okinawa	Kyushu/Okinawa	fait	id8
+a6662c	Okinawa	Okinawa	fait	id8
+a66638	Shanghai	Shanghai	fait	tr
+a66640	Shanghai	Shanghai	fait	tr
+a6664c	Hong Kong	Hong Kong	fait	id8
+a66654	Hong Kong	Hong Kong	fait	id8
+a66660	Korea	Coree	fait	id8
+a66668	Korea	Coree	fait	id8
+a6668c	Taiwan	Taiwan	fait	id8
+a66694	Taiwan	Taiwan	fait	id8
+a666a0	Other	Autre	fait	id8
+a66c58			ignorer	id8
+a66e24	Course	Circuit	fait	id8
+a66e50	Route	Sens	fait	id8
+a66e64	Forward	Normal	fait	id8
+a66e6c	Reverse	Inverse	fait	id8
+a66e74	Weather	Meteo	fait	id8
+a66e84	Sunny	Sec	fait	id8
+a66e90	Time	Moment	fait	id8
+a66fdc			ignorer	id8
+a6700c			ignorer	id8
+a67044			ignorer	id8
+a67070			ignorer	id8
+a72fd8			ignorer	id8
+a879a0			ignorer	id8
+a91040			ignorer	id8
+a91768			ignorer	id8
+a98b10			ignorer	id8
+a98b30			ignorer	id8
+a98b78			ignorer	id8
+abfbf8			ignorer	id8
+aca698			ignorer	id8
+acf298			ignorer	id8

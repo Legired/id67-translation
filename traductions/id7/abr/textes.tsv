@@ -1,0 +1,658 @@
+id	en	fr	statut	note
+0b322d376f			ignorer	id8
+3b459da2c7	In-store battle tournament on!	Tournoi en salle en cours !	fait	id8
+d734774d20			ignorer	id8
+93668a6d0c	(vide)	$f[0]$x[14]$y[14]$c[FF0000FF]IMPORTANT	fait	id8
+7580efa355	$f[4]$x[15]$y[15]$c[FF0000FF]$b[1][IMPORTANT]	$f[4]$x[15]$y[15]$c[FF0000FF]$b[1][IMPORTANT]	fait	id8
+4a8f998d1c	(vide)	$f[0]$x[14]$y[14]Centrez le volant, puis appuyez sur START. 	fait	id8
+73053fb630			ignorer	id8
+0650f3c197	(vide)	(vide)	fait	id8
+9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. Pour recommencer : TEST MODE, INPUT ASSIGNMENTS.	fait	id8
+c1447c54c3			ignorer	id8
+ba17c71e51			ignorer	id8
+15d2cd2f64	(vide)	(vide)	fait	id8
+f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez ni au volant, ni au frein, ni a l'accelerateur !	fait	id8
+ef87267aa3	(vide)	$f[0]$x[14]$y[14]S'il reste une carte dans le lecteur, retirez-la.	fait	id8
+5c5d5c321f			ignorer	id8
+0be981ee92			ignorer	id8
+8453f17331	(vide)	(vide)	fait	id8
+2180309138	(vide)	(vide)	fait	id8
+351b1f7962			ignorer	id8
+46ba128ca9	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
+5306615eb9	Current prize line	Barre des prix	fait	id8
+6ff987db64	[01.16 12:00]	[01.16 12:00]	fait	id8
+c961d6aefe	Starts in	Debut dans	fait	id8
+f2f25c092d	Ends in	Fin dans	fait	id8
+15917f3b32	d	j	fait	id8
+30a01bf198	Finals: 09.11 - 09.15	Finale : 09.11 - 09.15	fait	id8
+fa7fa786a5	Type	Type	fait	id8
+d6db3a4c57	Scale	Niveau	fait	id8
+7ce7d5b637	Course	Circuit	fait	id8
+9ec2639d2f	Period	Dates	fait	id8
+471e5f5cc2	To win	Criteres	fait	id8
+a6614c47bd	Prizes	Prix	fait	id8
+20b3cd0a40	Time Attack	Time Attack	fait	id8
+63926bcecd	Regional (Hokkaido/Tohoku)	Regional (Hokkaido/Tohoku)	fait	id8
+fe79c0467b	Happogahara/Outbound/Sunny/Night	Happogahara/Aller/Sec/Nuit	fait	id8
+9008b76b2a	All cars can enter.	Toutes voitures admises.	fait	id8
+7c7fe6fa25	Up to 3 wins in a row.	3 victoires de suite maxi.	fait	id8
+8b0b8b56fc	Event score: top 60%	Score : meilleurs 60%	fait	id8
+5cf08263bc	* Pick one when you win	* Un prix au choix	fait	id8
+a84d7223fd	See Initial D.NET for details!	Details sur Initial D.NET !	fait	id8
+091e4820c5	One Chance Time Attack	Time Attack one chance	fait	id8
+ee74537f92	RX-7 only.	RX-7 uniquement.	fait	id8
+b7101c4272	This event is one try only.	Un seul essai pour cet event.	fait	id8
+59caf4b9d9	Last event results!	Resultats du dernier event !	fait	id8
+87d2ebef65			ignorer	id8
+3acbe1254b	Battle	Duel	fait	id8
+19a0f72736	Happogahara/CCW/Day/Sunny	Happogahara/Gauche/Jour/Sec	fait	id8
+109f7d11a0	Event score	Score event	fait	id8
+bd7ca915a4	Event best	Record event	fait	id8
+50bd5bd823	Racer	Pilote	fait	id8
+001bb77928	Level	Niveau	fait	id8
+e61e12908c	Area	Zone	fait	id8
+7753b83039	Hokkaido	Hokkaido	fait	id8
+14364f2284			ignorer	id8
+681ee30000	Tokyo	Tokyo	fait	id8
+ab3b1afb99			ignorer	id8
+2f0ebb36e4	Kanagawa	Kanagawa	fait	id8
+b90e422064			ignorer	id8
+dbee754372	G-FORCE SUPRA (JZA80)	G-FORCE SUPRA (JZA80)	fait	id8
+e06b40b8ea	GENKI-7 (FD3S)	GENKI-7 (FD3S)	fait	id8
+6441233d5d	ROADSTER C-SPEC (NA8C)	ROADSTER C-SPEC (NA8C)	fait	id8
+a3eaf71626	now	actuel	fait	id8
+39952d860f			ignorer	id8
+6d77f545d0			ignorer	tr
+7a5afeaac3			ignorer	tr
+b10b713ae0	The Tightening Net, Ep. 2	L'etau se resserre, ep. 2	fait	tr
+e2ebe86c17	Takumi Fujiwara	Takumi Fujiwara	fait	id8
+e152f3068f	Duo from Tokyo	Duo de Tokyo	fait	id8
+ba4ff4214d	Event on now!$t[-16:0] Join in!$t[-34:0]	Event en cours !$t[-16:0] Participez !$t[-34:0]	fait	tr
+2256ffdca8	Young Magazine Cup	Coupe Young Magazine	fait	tr
+7d703574a8	Store Battle: rivals wanted!	Duel en salle : rivaux demandes !	fait	tr
+e7100d9693	Let your driving do the talking!	Que la route parle !	fait	tr
+3e83485c6d	Tag partner wanted!	Cherche partenaire de duo !	fait	tr
+d710b7a0f9	Let's be the fastest together!	Visons le sommet ensemble !	fait	tr
+ce99624942	Current qualifying line	Barre de qualif.	fait	tr
+d5e95562d9			ignorer	tr
+f32f9a35c2	Last/this month	Mois passe/actuel	fait	tr
+fc3f46e0e9	To Time Attack	Vers Time Attack	fait	tr
+864170bdcb			ignorer	tr
+8e79eaa5bc	Racer level	Niveau	fait	id8
+f6f44a405e			ignorer	tr
+cbe6d6f8fc			ignorer	tr
+7ccd7e53ae	Rank	Rang	fait	id8
+955719392f	Tag score	Score duo	fait	tr
+1338415704	Initial D.NET:	Initial D.NET :	fait	id8
+501451d6eb	free	gratuit	fait	id8
+1a4952d8a5	login for you!	a la connexion !	fait	id8
+8eee433307	Play data, event news and much more!	Donnees de jeu, infos events et bien plus !	fait	id8
+8c209fc929	Access Initial D.NET	Acces a Initial D.NET	fait	id8
+3d753c027b	and service details here	et infos du service ici	fait	id8
+d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connectez-vous a Initial D.NET avec le mot de passe sous 3 jours	fait	id8
+7d58c649fe			ignorer	tr
+af1e6736a5			ignorer	tr
+b0d3914d51	Empty Mind	L'esprit vide	fait	tr
+6a3c0c00ae	Win in a row for lots of cross marks!	Gagnez a la suite : plein de croix !	fait	tr
+be67692be1			ignorer	tr
+d6d2af60c7			ignorer	tr
+e4ffd7b39b			ignorer	tr
+09a88a7cf2	With 5 wins in National or Tag Battle,	Avec 5 victoires en national ou en duo,	fait	tr
+c5c7fdbc1e	you can choose any pass.	tous les cols sont disponibles.	fait	tr
+d322c21605	CCW	Gauche	fait	id8
+41e0e29ea5	CW	Droite	fait	id8
+cda6da5b17	250 wins	250 vict.	fait	tr
+7f41dcd128	Conquered	Conquis	fait	tr
+8efac8ae7f	32 more to conquer.	Encore 32 a gagner.	fait	tr
+1b1d884534			ignorer	tr
+a8cff3ef80	(Defending for 132 days!)	(Tenant depuis 132 jours !)	fait	tr
+1c7de939af	<Store record holder>	<Record de la salle>	fait	tr
+ee306b95ad	Conquered	Conquis	fait	tr
+038f9f6878	200 more to conquer.	Encore 200 a gagner.	fait	tr
+2d22716a0d	To conquer:	A gagner :	fait	tr
+5244f94b80	Downhill	Descente	fait	id8
+9962f7801f	Uphill	Montee	fait	id8
+46e31f9130	Outbound	Aller	fait	id8
+c4667ee2c6	Inbound	Retour	fait	id8
+affa97cfcc	Reverse	Inverse	fait	id8
+d051c5edcd			ignorer	id8
+462fcf3823	Team name: 15 characters max	Nom de la team : 15 caracteres max	fait	id8
+252529e1a9	Lake Akina/CCW	Lac Akina/Gauche	fait	id8
+1d58ac4a0f	Tsubaki Line/Outbound	Tsubaki Line/Aller	fait	id8
+4ce526c786	Akina (Snow)/Inbound	Akina (Neige)/Retour	fait	id8
+f352bbd1b9	Parts on	Pieces	fait	tr
+817080c849	Mileage	Distance	fait	tr
+96585e9419	Tuning	Preparation	fait	tr
+999e547f04	Setup	Reglage	fait	tr
+6e9b09c1af	6MT	BV6	fait	id8
+7f1f921f59	Add new car	Ajouter auto	fait	id8
+269b0f92e4	Cancel	Annuler	fait	id8
+8129b21f9b	Dark Brownish Gray Mica Metallic	Dark Brownish Gray Mica Metallic	fait	id8
+615b9a6893	CBY Rear Gate TYPE 2 + CUSCO GT Wing	CBY Rear Gate TYPE 2 + CUSCO GT Wing	fait	id8
+c1f3ea937a	Full	Complet	fait	tr
+e8c0b1eba8	Mild type	Type doux	fait	tr
+0a2c08902d	Stability type	Type Stabilite	fait	id8
+e0f2cd0a94	Balanced type	Type equilibre	fait	tr
+5e96930c50	Peaky type	Type pointu	fait	tr
+a91f12c00e	Choosing	Choix en cours	fait	jeu
+68f97fa500	** coins for a new car	** pieces pour une nouvelle auto	fait	tr
+e7609575a0	New cars in stock!	Nouvelles autos en stock !	fait	tr
+7955cd006b	To buy one more car,	Pour acheter une auto de plus,	fait	tr
+115e192e45	you must scrap one of yours.	il faut en retirer une.	fait	tr
+75e0b44b0e			ignorer	tr
+247ece8aab	Car	Voiture	fait	id8
+cb3c80bb31	- This car can't take aero parts.	- Pas de pieces aero pour cette auto.	fait	tr
+67219ec723	- This car is FULL SPEC from the start.	- Auto FULL SPEC des l'achat.	fait	tr
+eaa114485a	Automatic	Automatique	fait	tr
+c21bd718af	Manual	Manuelle	fait	tr
+2e6204a9af	Store location: Hokkaido	Salle : Hokkaido	fait	tr
+e3a0776ef4	Not enough mileage	Mileage insuffisant	fait	tr
+e3645084de	Issue an Initial D license?	Creer un permis Initial D ?	fait	tr
+1ada0a51b5			ignorer	tr
+0df88a85e0	National: open to battles!	National : duels ouverts !	fait	tr
+490e08f161	Store: open to battles!	Salle : duels ouverts !	fait	tr
+326309e023	Event: open to battles!	Event : duels ouverts !	fait	tr
+9bf115087f	Tag: partner wanted!	Duo : cherche partenaire !	fait	tr
+699a9e22c6	Tag: open to battles!	Duo : duels ouverts !	fait	tr
+d482bae23d	Choose a setup.	Choisissez un reglage.	fait	tr
+a566d1653e	Current setup	Reglage actuel	fait	tr
+593ad331f9	Honest and easy to turn!	Docile, tourne bien !	fait	tr
+07967c6062			ignorer	id8
+bad84bbe0f			ignorer	id8
+594fab5285			ignorer	id8
+af6ccd3c7a	Please take your	Reprenez votre	fait	id8
+f7ab7a808e	Initial D license	permis Initial D	fait	id8
+c55444f756	Please insert	Inserez	fait	id8
+b74eb414e6	 coins	pieces	fait	id8
+a6e60f66e4	(vide)	(vide)	fait	id8
+09b5bfcbfa	Uploading screenshot	Envoi de la capture	fait	id8
+bcc2a2ba83	Please wait.	Patientez un instant.	fait	id8
+93559ff233			ignorer	id8
+881053fa48			ignorer	id8
+5f03c59796			ignorer	id8
+637784b0da			ignorer	id8
+1e0dcbaef9			ignorer	id8
+f8a643965a			ignorer	id8
+9e550b434a			ignorer	id8
+6cc42e9f6a			ignorer	id8
+c92b4cda8b	Yes	Oui	fait	id8
+f901585367	No	Non	fait	id8
+f3926a90f4	Away	Voyage	fait	id8
+8d70c0d7f2	Retry	Encore	fait	id8
+856fa4bd00	n plays until license renewal	Permis a renouveler dans n parties	fait	id8
+22aedac02f	Renew soon	A renouveler	fait	jeu
+81ae7b9b13	Initial D AA Tips	Initial D AA Conseils	fait	id8
+573f05813a	Accept the challenge?	Accepter le defi ?	fait	id8
+f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece de perso !!	fait	id8
+df24cd35a2	$x[38]$y[36]Yes$t[10:0]	$x[38]$y[36]Oui$t[10:0]	fait	id8
+2a178f9b3e	$x[38]$y[36]No$t[2:0]$t[2:0]	$x[38]$y[36]Non$t[2:0]$t[2:0]	fait	id8
+249527c6ce	$x[38]$y[36]Again$t[10:0]	$x[38]$y[36]Encore$t[10:0]	fait	id8
+5bc90c6043	$x[26]$y[30]Course	$x[26]$y[30]Circuit	fait	id8
+3d4e029407	$x[38]$y[36]End$t[10:0]	$x[38]$y[36]Fin$t[10:0]	fait	id8
+f61a9cd09a	$x[30]$y[30]Retry	$x[30]$y[30]Encore	fait	id8
+ab8004fb16	$x[38]$y[36]Away$t[10:0]	$x[38]$y[36]Voyage$t[10:0]	fait	id8
+da568df0b0	Choose a maker	Choisissez une marque	fait	jeu
+f4c69f0508	then press START	puis START	fait	jeu
+0d93072fe3	Choose a car	Choisissez une voiture	fait	id8
+ff7bb35055	Choose a body color	Choisissez la couleur	fait	id8
+c8ab105388	Choose the transmission	Choisissez la boite de vitesses	fait	id8
+dfd2b02adc	Choose a number plate	Choisissez une plaque	fait	tr
+c1d5750ef7	Choose the car to drive	Choisissez votre voiture	fait	id8
+ca12c45c4f	Choose the car to scrap	Choisissez l'auto a supprimer	fait	id8
+1bf973c7ad	First scrap one car from the garage,	Retirez d'abord une auto du garage,	fait	tr
+d70288a9ee	then go on to the new car shop.	puis passez a l'achat.	fait	tr
+73249ef009	Choose a parts shop	Choisissez une boutique	fait	tr
+da207a3414	Skip the parts shop and go to mode select	Passer le magasin et choisir le mode	fait	id8
+66f64e2346	Rankings, racer teams	Classements, equipes	fait	id8
+6124b1eee1	and lots more content!	et plein de contenus !	fait	id8
+2016cf0e23	Choose where to put it	Choisissez l'emplacement	fait	id8
+907444c75f	Prize sticker	Sticker prix	fait	id8
+ea8a5b1d6c	Issue a temporary password	Creer un mot de passe provisoire	fait	id8
+14b3e6a71d	for Initial D.NET?	pour Initial D.NET ?	fait	id8
+df2e3370f7	Temp. password	Mot de passe	fait	id8
+327efe38d6	You can now take a screenshot!	Capture d'ecran debloquee !	fait	id8
+d89d554bc9	Take a screenshot at the end of the race!	Prenez une capture a la fin de la course !	fait	id8
+f817b20239	One stamp per day.	Un tampon par jour.	fait	id8
+1ba279ba3d	Bucket seat / Yellow	Baquet / Jaune	fait	id8
+ba24d16ed2	Don't change	Ne pas changer	fait	id8
+511154ca10	Check your team page now!	Voyez vite la page d'equipe !	fait	id8
+f6020d163d			ignorer	id8
+fc7d3a8a75			ignorer	tr
+6a971cf324			ignorer	tr
+eef0344b93	7 characters max	7 caracteres max	fait	tr
+28dfa80e10	Finish bonus (SPECIALIST)	Bonus d'arrivee (SPECIALIST)	fait	id8
+d25e87e720	Class down to SSS	Retrograde en SSS	fait	id8
+9fa37e6722	Class up!!	Classe sup. !!	fait	id8
+647472584d	For the next class,	Classe suivante :	fait	id8
+15b72d070d	you need LEVEL	LEVEL requis	fait	id8
+045bcff769	Take a screenshot	Prendre une capture	fait	id8
+7b86a95eb5	of this race	de cette course	fait	id8
+028acbb693	Screenshot taken	Capture prise	fait	id8
+e9f6f66bdd	(choose at the end of the game)	(choix en fin de partie)	fait	id8
+492e3f7f36	No. 13 in total	No 13 au total	fait	id8
+a70f2e9476	NEW PARTNER: counted per store	NEW PARTNER : compte par salle	fait	id8
+f250f5ecc6	and resets every month.	remis a zero chaque mois.	fait	id8
+851ff5ea70	NEW RIVAL: counted per store	NEW RIVAL : compte par salle	fait	id8
+b3a6344ebf			ignorer	id8
+ad93af4d92	- MISSION CLEAR -	- MISSION REUSSIE -	fait	id8
+6377d3d4da	Mission level	Niveau mission	fait	id8
+6d056c56b4	up!	superieur !	fait	id8
+7bb046f808	Driver's points ****pts. open!!	Driver's points ****pts. ouverts !!	fait	id8
+99eff6cfe5	You get it on your next play.	A gagner a la prochaine partie.	fait	id8
+c3bb8557f2			ignorer	tr
+7cb8bbe7fe	Choose a story	Choisissez l'histoire	fait	tr
+3766ce2121	Choose a stage	Choisissez une etape	fait	id8
+5e8157b2d7	The Tightening Net	L'etau se resserre	fait	tr
+2e5c93668f	Ep. 6	Ep. 6	fait	tr
+15feb4112c	Kita-Kanto's Fastest: Fireball Boy	Le plus rapide : Fireball Boy	fait	tr
+b3d263e473	Duo from Tokyo	Duo de Tokyo	fait	id8
+6298940abb	A shadow creeps up...	Une ombre s'approche...	fait	tr
+54079467ff	A dark silver R32 grins.	Une R32 gris sombre ricane.	fait	tr
+2bdb9657f1	Rivals far stronger	Des rivaux bien	fait	tr
+0a0d0596fa	than before	plus forts	fait	tr
+4cd6dfc540	appear!	arrivent !	fait	tr
+fff1de77dc	Your new fastest theory begins!!	Ta nouvelle theorie commence !!	fait	tr
+7f91f96825	Old foes, unseen rivals...	Vieux ennemis, rivaux inconnus...	fait	tr
+43d765c613	And at last appears	Et voici enfin	fait	tr
+c3b20793c0	"the ""super"" natural"	"le ""super"" naturel"	fait	tr
+5770eab61f	Your street battles aren't over yet!!	Tes duels ne sont pas finis !!	fait	tr
+776c30517f	In Legend stories, choose your course!	En Legend, choisissez le circuit !	fait	tr
+afeeefe220	Meet the conditions and Bunta appears.	Conditions remplies : Bunta arrive.	fait	tr
+a84e8c786a	- Win all return matches	- Gagner toutes les revanches	fait	tr
+25fdb2a346	- Legend gauge at MAX	- Jauge Legend au MAX	fait	tr
+65110cf0ff	Two ways to become the master of the pass!!	Deux voies pour devenir maitre du col !!	fait	tr
+e0b919fe38	And at last appears	Et voici enfin	fait	tr
+3c12a12f28	Your street battles aren't over yet!!	Tes duels ne sont pas finis !!	fait	tr
+3a6a2f6a1a	Meet the conditions and Bunta appears.	Conditions remplies : Bunta arrive.	fait	tr
+d30ceafd39	Ep. 1	Ep. 1	fait	tr
+0fa03159a1			ignorer	tr
+73bde24638	The Final Stage	Phase finale	fait	tr
+8fa19169f0			ignorer	tr
+c9a9fe11a1	I have one	J'en ai un	fait	tr
+7c9379c574	I don't	Je n'en ai pas	fait	tr
+7fe059c8c6	Please insert	Inserez	fait	id8
+bbd80f9198	Press the start button	Appuyez sur START	fait	tr
+d70bd34a1b	Home course	Circuit fetiche	fait	id8
+e533a391bb	Race volume	Volume	fait	id8
+49eec32ff1	Race voices	Voix en course	fait	tr
+ada5d154a1	Course navigator	Guide du circuit	fait	tr
+7a4f8ae161	Steering	Volant	fait	id8
+6a844feb4a	Force quit	Abandon	fait	id8
+d5aac98541	Default settings	Reglages d'origine	fait	tr
+27bc1101d2	Lake Akina CW	Lac Akina Droite	fait	tr
+10187d2fa4	Choose the course you are best at.	Choisissez votre meilleur circuit.	fait	tr
+a7c4889975	Adjust the in-race volume.	Regle le volume en course.	fait	id8
+b10993e0bb	Turn rival voices during races on or off.	Active ou non la voix des rivaux en course.	fait	tr
+f7e95e0ce1	Show or hide the course navigator during races.	Affiche ou non le guide du circuit en course.	fait	tr
+c5e0c15f4f	Adjust the steering force feedback.	Regle la force du volant.	fait	id8
+59157b6d72	Adds a force quit: press [START] and [VIEW CHANGE]	Ajoute l'abandon : [START] et [VIEW CHANGE]	fait	tr
+6a36c8bc88	together to quit. (Legend / Time Attack only)	ensemble. (Legende / Time Attack seulement)	fait	tr
+f31592ec5c	[VIEW CHANGE] puts the settings back to default.	[VIEW CHANGE] remet les reglages d'origine.	fait	tr
+e0f17fd08e	[START] goes to the mode select.	[START] mene au choix du mode.	fait	tr
+f5f1b6b17b	Hokkaido/Tohoku No. 6000	Hokkaido/Tohoku 6000e	fait	id8
+79faa374ee	You're in the finals	Vous etes en finale	fait	id8
+140d254e53	No prize this time	Pas de prix cette fois	fait	id8
+9079bc9e45	You missed the finals	Finale manquee	fait	id8
+6e98ee8faa	Singapore	Singapour	fait	id8
+09f66260bf	Record chart	Graphique	fait	id8
+921490c14b	You got a sticker	Sticker obtenu	fait	id8
+a4eedf4fcb	Choose one sticker	Choisissez un sticker	fait	id8
+82f9095366	It will be put on your car at the end of the game	Il sera pose a la fin de la partie	fait	id8
+c539a66ed7	3 coins	3 pieces	fait	tr
+dbf7adc49c	(vide)	(vide)	fait	id8
+868127af34	Save your Time Attack records	Gardez vos records Time Attack	fait	id8
+b44074014d	and play National Tag Battle.	et jouez au Duel en duo national.	fait	id8
+ff7d7decae	<Please note>	<Attention>	fait	id8
+7a23919bf8	- This Initial D license is for this location test only.	- Ce permis Initial D ne sert que pour ce test en salle.	fait	id8
+e2ad2ed123	It can't be carried over to the final version.	Il ne passera pas sur la version finale.	fait	id8
+e8edc23b97	- All cars you buy start at SPEC-5.	- Toutes les autos achetees demarrent en SPEC-5.	fait	id8
+8a8877c143	- Force quit is ON from the start on this license.	- L'abandon est active d'office sur ce permis.	fait	id8
+13680a8e64	Your details will be saved on the license	Vos infos seront inscrites sur le permis	fait	id8
+5e16c3d1bd	Fill the My Chara gauge in National Tag and more:	Remplissez la jauge d'avatar (Duo national...) :	fait	tr
+e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces de perso.	fait	id8
+d164bf2aee	What you enter is used for rankings, profiles and replays,	Ces donnees servent au classement, au profil et aux replays,	fait	tr
+60ef549f99	and is shown in game, on related sites and in magazines.	et paraissent en jeu, sur les sites lies et en magazine.	fait	tr
+98fdfc0a74			ignorer	id8
+33f12f19e1	Choose your avatar	Choisissez un avatar	fait	tr
+559b64e50d	Driver name:	Nom du pilote :	fait	tr
+a22232b65a	please enter	a saisir	fait	tr
+8457ea8546	License issued	Permis cree	fait	id8
+87ae252dba	Your home area:	Votre region :	fait	id8
+af2f002973	(vide)	(vide)	fait	id8
+b59c40daea	It is set the next time you play online.	Elle sera fixee a la prochaine partie en ligne.	fait	id8
+2852445e54	It is used for Time Attack, street racer events, etc.	Elle sert au Time Attack, aux evenements, etc.	fait	id8
+a8a3d33cb7	After the game, don't forget	Apres la partie, n'oubliez pas	fait	id8
+3906475e0f	to take your license with you.	de reprendre votre permis.	fait	id8
+85a72ab475	150 plays until renewal	Renouvellement dans 150 parties	fait	tr
+066060636c	Event record	Bilan event	fait	jeu
+1d190c4dd3			ignorer	tr
+815f52d113	Hokkaido No. 1000	Hokkaido 1000e	fait	tr
+5d98597567			ignorer	tr
+93c6885848	Use the carry-over bonus frame?	Mettre le cadre bonus de transfert ?	fait	id8
+d6ddf86b74	Time to renew your Initial D license	Permis Initial D a renouveler	fait	tr
+09cb00ac25	Renew it to keep playing with your data.	Renouvelez-le pour garder vos donnees.	fait	id8
+d950adcbb2	This license can't be used any more.	Ce permis n'est plus utilisable.	fait	tr
+4582b63292	You can't play with it until you renew it.	Renouvelez-le pour pouvoir jouer.	fait	tr
+85da118388	Insert your Initial D	Inserez votre permis	fait	id8
+ec21ebfad5	license to start	Initial D pour jouer	fait	id8
+d027760c8c	If you don't have one	Si vous n'en avez pas	fait	tr
+6f92532043	Change to your new aura?	Mettre votre nouvelle aura ?	fait	tr
+e748463d4f	Play the battle modes:	Jouez en duel :	fait	tr
+e2b902230d			ignorer	tr
+8cce60f052	Aomori	Aomori	fait	tr
+0e02555791	Iwate	Iwate	fait	tr
+6333fc99d7	Miyagi	Miyagi	fait	tr
+49daad54c1	Akita	Akita	fait	tr
+1c8a6e3cab	Yamagata	Yamagata	fait	tr
+fe1e54a3d9	Fukushima	Fukushima	fait	tr
+37ad598421	Ibaraki	Ibaraki	fait	tr
+3ffd70016d	Tochigi	Tochigi	fait	tr
+866d01f72d	Gunma	Gunma	fait	tr
+36f25a0e50	Saitama	Saitama	fait	tr
+26278d2885	Chiba	Chiba	fait	tr
+4ae918a384	Yamanashi	Yamanashi	fait	tr
+71665f3cb9	Niigata	Niigata	fait	tr
+7f8996cbe2	Nagano	Nagano	fait	tr
+7eaf990a9b	Toyama	Toyama	fait	tr
+3c3f0d5334	Ishikawa	Ishikawa	fait	tr
+55d9c55a72	Fukui	Fukui	fait	tr
+f71f9c2c93	Gifu	Gifu	fait	tr
+c5d344ad70	Shizuoka	Shizuoka	fait	tr
+1714851d6a	Aichi	Aichi	fait	tr
+fc8a4098cb	Mie	Mie	fait	tr
+13e61c6c47	Shiga	Shiga	fait	tr
+b8534c80ad	Kyoto	Kyoto	fait	tr
+385a3b0262	Osaka	Osaka	fait	tr
+3470a85ac6	Hyogo	Hyogo	fait	tr
+788722227b	Nara	Nara	fait	tr
+3f44faf281	Wakayama	Wakayama	fait	tr
+379ea2e2fb	Tottori	Tottori	fait	tr
+11f05b25a3	Shimane	Shimane	fait	tr
+491fd54de8	Okayama	Okayama	fait	tr
+6600a62f1a	Hiroshima	Hiroshima	fait	tr
+128c6dc9d2	Yamaguchi	Yamaguchi	fait	tr
+c2c1eecb46	Tokushima	Tokushima	fait	tr
+e0b392a0e0	Kagawa	Kagawa	fait	tr
+dba2aab927	Ehime	Ehime	fait	tr
+1d20fb0ba1	Kochi	Kochi	fait	tr
+fd8583543e	Fukuoka	Fukuoka	fait	tr
+649bd7eb6e	Saga	Saga	fait	tr
+bf01d39506	Nagasaki	Nagasaki	fait	tr
+1637900390	Kumamoto	Kumamoto	fait	tr
+e254e04610	Oita	Oita	fait	tr
+4bb311e74d	Miyazaki	Miyazaki	fait	tr
+07e50bbbb6	Kagoshima	Kagoshima	fait	tr
+ca76589403	Okinawa	Okinawa	fait	tr
+53f2ddc757	Yes	Oui	fait	jeu
+e953a49d40	No	Non	fait	jeu
+1acc3bd177	00 coins needed	00 pieces requises	fait	tr
+dcf57f1c3f	Tune it your way!	Preparez-la a votre gout !	fait	tr
+c777b797a2	Build the fastest machine!	Creez la plus rapide !	fait	tr
+0890d697c7	"""National Battle"" opens too. (online)"	"""Duel national"" ouvert. (en ligne)"	fait	tr
+6820c1d844	Battle racers from all over!	Duel contre tout le pays !	fait	tr
+5c94fe6f84	With a license, your data is saved and you can go on.	Avec un permis, vos donnees sont gardees.	fait	tr
+3e27b93121	Choose an item.	Choisissez.	fait	id8
+c666c749a7	Battle record, event results, Time Attack	Duels, events, records Time Attack	fait	id8
+92e958db3e	records, and all settings.	et tous les reglages.	fait	id8
+24ebd0e543	Change the settings.	Modifier les reglages.	fait	id8
+43888cc181	Press [VIEW CHANGE] to finish.	[VIEW CHANGE] pour terminer.	fait	id8
+ba52d97122	Get an Initial D license.	Creer un permis Initial D.	fait	id8
+32327509fb	Choose your My Chara for the game.	Choisissez votre perso.	fait	id8
+9fc51b7b65	Enter your driver name for the game.	Entrez votre nom de pilote.	fait	id8
+0db439e5a4	Choose your home area.	Choisissez votre zone.	fait	id8
+bef09a769e	Carry over your Initial D license.	Transferer votre permis Initial D.	fait	id8
+ab8549c3bf	By playing National Battle mode,	En jouant au Duel national,	fait	id8
+767ba6894a	Choose whether to get one.	Choisissez : creer ou non.	fait	id8
+8d576bee9f	Choose whether to upgrade.	Choisissez : mettre a jour ou non.	fait	id8
+c121ebea4d	Choose whether to renew.	Choisissez : renouveler ou non.	fait	id8
+d482bc2084	A license costs XX coins.	Le permis coute XX pieces.	fait	id8
+618420ad8b	It will no longer work in Ver EXP.	Il ne marchera plus sur Ver EXP.	fait	id8
+ecd8a4e975	Renewal costs XX coins.	Le renouvellement coute XX pieces.	fait	id8
+3c43c54594	Items	Equip.	fait	id8
+0e5c44b578	Muffler	Echapp.	fait	id8
+ddec97c4a3	Wheels	Jantes	fait	id8
+07cf2d0cf6	Mirrors	Retros	fait	id8
+ecbf5ef40d	Stickers	Stickers	fait	id8
+7c2281ce71	Other	Autres	fait	id8
+a6fe849c2b	Body color	Couleur	fait	id8
+018b21f24a	Transmission	Transmission	fait	id8
+e86b49e13f	Aero	Aero	fait	id8
+2436ce7f1b	Aero set	Kit aero	fait	id8
+6906da04ec	Front spoiler	Lame avant	fait	id8
+ddbc19b1eb	Side / Fender	Cote / Ailes	fait	id8
+28352d325e	Rear bumper	Pare-chocs ar.	fait	id8
+7c8e4ee41c	Rear spoiler	Aileron	fait	id8
+4dc83a6f5c	Hood	Capot	fait	id8
+ec092a4eff	Maker	Marque	fait	id8
+9d8622f58f	Part	Piece	fait	id8
+b38a69d848	Price (pts.)	Prix (pts.)	fait	id8
+d6a2fa0607	Driver's points total	Total Driver's points	fait	id8
+355949d6d2	Your parts stocker is full.	Votre stock de pieces est plein.	fait	id8
+df83de9b38	If you buy a part, the fitted one will be scrapped.	La piece montee sera perdue si vous en achetez une.	fait	id8
+375c1f034f	Please tidy your stocker on Initial D.NET.	Rangez votre stock sur Initial D.NET.	fait	id8
+0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces de Takumi Fujiwara (Projet D, fin)	fait	id8
+e579074fa7	As an Initial D.NET member,	Membre Initial D.NET :	fait	tr
+61c4a8b270	buy as many parts as you like in time!	pieces a volonte dans le temps donne !	fait	tr
+5a50b4786e	You can stock and swap parts too.	Pieces en reserve et echanges possibles.	fait	tr
+6c9b4e3bab	Choose a part to buy	Choisissez une piece	fait	id8
+492c73392e	Tag Battle	Duel en duo	fait	tr
+722aedb695	Take it!	A prendre !	fait	tr
+94dd0f99c1	Just take the panels!	Prends les panneaux !	fait	tr
+4250c07cff	Happogahara Beginner	Happogahara Debutant	fait	tr
+cf2f0e8ce0	Got it!	Pris !	fait	tr
+f8f8ea6f8f	Double Ace!	Double Ace !	fait	tr
+e16bd43b40	Got the ace!	Ace pris !	fait	tr
+99ef863262	Double Ace!	Double Ace !	fait	tr
+51c6ed0e17	Partner	Partenaire	fait	tr
+043f42812b	If your partner	Si ton partenaire	fait	tr
+1bab9fdd5b	takes it too: bonus!	le prend : bonus !	fait	tr
+53e8e8c766	Network error	Erreur reseau	fait	id8
+1ba1de13bd	Switching to a COM battle	Passage en duel contre COM	fait	id8
+4675321ec2	(vide)	(vide)	fait	id8
+6258b6766e	(vide)	(vide)	fait	id8
+ae901f6aa8			ignorer	tr
+8e386b50f0			ignorer	tr
+be4579ab05	Fake Project D	Faux Projet D	fait	id8
+4c73ab710d	Got it!	Je l'ai !	fait	id8
+5dc0c43589	Got it!	Je l'ai !	fait	id8
+8705f4f890	Missed it...	Rate...	fait	id8
+475265ac4e	Ahead of your partner at the checkpoint	Devant votre partenaire au checkpoint	fait	tr
+a11750d8c0	Behind your partner at the checkpoint	Derriere votre partenaire au checkpoint	fait	tr
+b38083fffa	Take it for a Double Ace!	Prenez-le : Double Ace !	fait	id8
+093c8e5bee	Take it to stop their Double Ace!	Prenez-le et bloquez leur Double Ace !	fait	id8
+5049538602	Victory is certain! Finish before your rival!	Victoire assuree ! Finissez avant le rival !	fait	tr
+4201bbbdb1	In a prefecture event	Tournoi de prefecture	fait	tr
+de107d2dce	Tag score this month	Score duo du mois	fait	tr
+486f259cdf	Store rank UP!	Rang en salle UP !	fait	tr
+91ba4a208e	Checkpoint	Checkpoint	fait	id8
+8346505d9a	relative to your partner	par rapport au partenaire	fait	id8
+82d45ef210	Ahead	Av.	fait	id8
+a1a8cfd1de	Behind	Ar.	fait	id8
+4ef8aa5f10	Victory is near!	La victoire est proche !	fait	id8
+46eb95936d	Aim for a higher score!	Visez un meilleur score !	fait	id8
+c3bca11337	Take it	Prenez-le	fait	id8
+80d616a9ff	and seal the win!	et gagnez !	fait	id8
+5261982997	New personal best time!!	Nouveau record perso !!	fait	tr
+c4d3978b57	New event best!!	Nouveau record de l'event !!	fait	tr
+fcc5a11b37			ignorer	id8
+bac8b4cc97			ignorer	id8
+c9965bed00	Your tag partner is still racing	Votre partenaire roule encore	fait	id8
+92b3277483	Please wait	Patientez	fait	id8
+730cf8d732	[as of 11.30 20:30]	[au 11.30 20:30]	fait	id8
+d1dad218df	Prize line	Barre des prix	fait	id8
+5f2e23475f	Ranking line	Barre du classement	fait	id8
+f5f98ffa85	Top score	Meilleur score	fait	id8
+bbb66ab9b0	Top time	Meilleur temps	fait	id8
+716fc51cae			ignorer	id8
+1c3347c507	Qualified	Qualifie	fait	id8
+d23e288964	Event day one!	Premier jour !	fait	id8
+f1c8e5f8c9	Go for a flying start!!	Partez en trombe !!	fait	id8
+78c8363dc1	Qualifying line	Barre de qualif.	fait	id8
+70728b724e	Event score:	Score event :	fait	id8
+cb85afcfbf	Event best:	Record event :	fait	id8
+c9d36fea91	Event ends in	Fin de l'event dans	fait	id8
+bed7e1605c	Finals: 09.15 - 09.20	Finale : 09.15 - 09.20	fait	id8
+eca31c93a2	The True Fastest Legend	La vraie legende	fait	tr
+89ef1f8ca2	Lake Akina CCW Clear Night	Lac Akina Gauche Sec Nuit	fait	tr
+00f867353c	Side story	Hors-serie	fait	tr
+a073c105e0	Fake Project D	Faux Projet D	fait	tr
+dc27982ead	Pride	Fierte	fait	id8
+6e4880c981			ignorer	tr
+9cae1e2b32	Lake Akina CCW	Lac Akina Gauche	fait	tr
+c664ee88d2	Event results	Resultats	fait	jeu
+8b1fda1139	Kyushu/Okinawa Winner	Kyushu/Okinawa Gagnant	fait	tr
+ea614d7c64	Opening Challenge <Akina>	Opening Challenge <Akina>	fait	tr
+b3c9b8ec7e	To PLATINUM:	Avant PLATINUM :	fait	tr
+891584b960	(Defending for 123 days)	(Tenant depuis 123 jours)	fait	tr
+fe837ba65f	Location	Lieu	fait	id8
+fbf10f5aa5	Store name	Nom de la salle	fait	id8
+56ab2060db			ignorer	id8
+fe8456560d	Challenger	Challenger	fait	id8
+e68999eb20	99 wins in a row	99 victoires de suite	fait	id8
+3a5ce78b76	You choose the course	Vous choisissez le circuit	fait	id8
+83975fb6ea	Your partner chooses the course	Votre partenaire choisit le circuit	fait	id8
+09a062cce6	Your rival chooses the course	Votre rival choisit le circuit	fait	id8
+3ff8f91d1c	Akina/Downhill/Sunny/Night	Akina/Descente/Sec/Nuit	fait	id8
+37a135f2dc	If both hold the brake here,	Si les deux freinent ici,	fait	id8
+82b6e5a8ec	the battle has no boost assist for the car behind	le duel se fait sans Boost Assist pour le suiveur	fait	id8
+5c46351bf5	Choose your route	Choisissez la route	fait	jeu
+f4c8ccce47	Your partner is	Votre partenaire	fait	id8
+c9d8cb3697	choosing	choisit	fait	id8
+c07b221c54	Choose a game mode	Choisissez le mode de jeu	fait	jeu
+ba7e05b4f0	Your partner is choosing	Votre partenaire choisit	fait	id8
+0691b299c2	Share out the boost	Repartissez le boost	fait	id8
+2580a2ddcc	Your partner is sharing out the boost	Votre partenaire repartit le boost	fait	id8
+c5835eed58	Boost shares are set	Boost reparti	fait	id8
+946aa24fe8	Your partner is	Votre partenaire	fait	id8
+75124d1d25			ignorer	id8
+25fb954601	Play your partner's Kanto's Fastest Project	Avancez le Projet Kanto du partenaire	fait	id8
+14a1a3511f	for a bonus on cross marks.	pour un bonus de Cross Marks.	fait	id8
+956dc83edb			ignorer	id8
+5ef9741084			ignorer	id8
+48bc684b7a	Project of	Projet de	fait	id8
+6665b4e929	Try National Tag Battle for free	Essayez le Duel en duo national gratuitement	fait	id8
+9c11f0858c	Your partner is choosing	Votre partenaire choisit	fait	id8
+1ee51cc950	The key to victory:	La cle du succes :	fait	id8
+a99e1354bb	Cornering	Virages	fait	id8
+dd04188d92	Fighting spirit	Combativite	fait	id8
+e8469d1ec6			ignorer	id8
+8bc0613f9b	Akina SpeedStars	Akina SpeedStars	fait	id8
+c711701797	Mako Sato & Sayuki	Mako Sato & Sayuki	fait	id8
+095884bf95			ignorer	id8
+3f88344b02			ignorer	id8
+1ea5a39ee6			ignorer	id8
+e56c2f9383	Battle points (Legend)	Points de duel (Legende)	fait	tr
+95b38b4a40	Drift bonus	Bonus de drift	fait	tr
+0e1c4ccf78	Initial D.NET bonus	Bonus Initial D.NET	fait	jeu
+13d6668dbc	Driver's points won	Driver's points gagnes	fait	tr
+d1f54abec5	You got a screenshot of this race	Capture de cette course obtenue	fait	tr
+6a3c6eabf6	Wins	Victoires	fait	tr
+1bdad99f0e	Store wins	Vict. salle	fait	jeu
+0a86e03f3d	Side story bonus	Bonus hors-serie	fait	tr
+28e62881b6			ignorer	tr
+f1ef94f5c0	Tag score won	Score duo gagne	fait	tr
+d425a2339c	Total tag score	Score duo total	fait	tr
+58ea171f92	Happo	Happo	fait	id8
+e59f27c1c7	Store ranking	Classement salle	fait	tr
+9bf40e282d	National rank	Rang national	fait	jeu
+49c938115e	EXP won	Gain EXP	fait	jeu
+401a2b6e1e	Total EXP	EXP tot.	fait	jeu
+db4459a79f	To racer level 99	Jusqu'au niveau 99	fait	tr
+ba52cbf0a3	Suspension	Chassis	fait	tr
+4be8822572	Radiator cooling plate	Plaque de radiateur	fait	id8
+2cf2cf019c	Parts	Pieces	fait	id8
+ae22899ae7	Waiting bonus!	Bonus d'attente !	fait	tr
+a0b9bd0be4	Special color	Couleur speciale	fait	tr
+f7cf20c49c	Change the body color at the accessory shop in the garage.	La couleur se change au garage, boutique Accessoires.	fait	tr
+5a4f6cb34a	$o[2:1B5050FF]Green/Purple	$o[2:1B5050FF]Vert/Violet	fait	tr
+4a41344265	$o[2:9900FFFF]Red/Purple	$o[2:9900FFFF]Rouge/Violet	fait	tr
+f382558f76	$o[2:002BAAFF]Blue	$o[2:002BAAFF]Bleu	fait	tr
+6e90a75240	$o[2:808000FF]Yellow	$o[2:808000FF]Jaune	fait	tr
+36412e6f19	and you	et vous	fait	tr
+72fbfd0a2c	First tag together this month!	Premier duo ensemble ce mois-ci !	fait	tr
+553b79e5c4	<13th this month>	<13e ce mois-ci>	fait	tr
+fa46b40d70	* NEW COMERs are counted per store	* NEW COMER compte par salle	fait	tr
+69408cac2a	Win/loss score	Score du duel	fait	tr
+3ec3a399cb	Win streak bonus	Bonus de serie	fait	tr
+a585c8061e	Section score	Score secteur	fait	tr
+91f2bf8b91	Win/loss score (Lv.99)	Score du duel (Lv.99)	fait	tr
+c6dfcb0429	New event best!!	Record de l'event !!	fait	tr
+9cbfd72b04	Prize line	Barre des prix	fait	tr
+0d0416e238	Ranking line	Barre du classement	fait	tr
+f4699f0ac8	Top score	Meilleur score	fait	tr
+f6496469d3	Top time	Meilleur temps	fait	tr
+af1a614d96			ignorer	tr
+5832436756			ignorer	tr
+9718a119d2	$o[2:1B5050FF]SP Green Gradation	$o[2:1B5050FF]SP Degrade vert	fait	tr
+7d18303c40	$o[2:9900FFFF]SP Red Gradation	$o[2:9900FFFF]SP Degrade rouge	fait	tr
+99655970dc	$o[2:002BAAFF]SP Blue Gradation	$o[2:002BAAFF]SP Degrade bleu	fait	tr
+7bb80a34ef	$o[2:808000FF]SP Yellow Gradation	$o[2:808000FF]SP Degrade jaune	fait	tr
+207855a67c	Takumi Fujiwara parts (early Project D)	Pieces de Takumi Fujiwara (Projet D, debut)	fait	id8
+a16d68e40b	Battle with boost ON!	Duel avec boost ON !	fait	tr
+07d6fc9b72	Battle with boost OFF!	Duel avec boost OFF !	fait	tr
+e016de763c	If both players brake, the battle runs without boost assist for the car behind.	Si les deux joueurs freinent, le duel se fait sans boost pour l'auto de derriere.	fait	tr
+6405035607			ignorer	tr
+e5844964bd			ignorer	tr
+eeb2e8040b	Searching for a rival	Recherche d'un rival	fait	id8
+d5b2410a2f	Initial D.NET	Initial D.NET	fait	id8
+d873d27b1c	Team	Equipe	fait	id8
+209e7a0464	Team rank	Rang equipe	fait	id8
+b440e3c021	Matching group: CHALLENGE	Groupe : CHALLENGE	fait	id8
+14de867971	You choose the course	Vous choisissez le circuit	fait	id8
+c7450d3919	Your rival chooses the course	Votre rival choisit le circuit	fait	id8
+0f795efd52	Happogahara/CW/Sunny/Night	Happogahara/Droite/Sec/Nuit	fait	id8
+8ca9e93d75			ignorer	id8
+9ae9f6598d			ignorer	id8
+220cc00e83	Happogahara/Outbound	Happogahara/Aller	fait	id8
+0217ab6da2			ignorer	id8
+765f48bf23			ignorer	id8
+cf5812a20b	ACE (of 20)	ACE (sur 20)	fait	id8
+95b65521e9	L.Akina	L.Akina	fait	id8
+9db7f2d5bb	Usui	Usui	fait	id8
+07c4ff0efd	Myogi	Myogi	fait	id8
+dc5b0b5e36	Akagi	Akagi	fait	id8
+2e23178702	Akina	Akina	fait	id8
+e1489a235f	Iroha	Iroha	fait	id8
+ebd2e03899	Tsukuba	Tsukuba	fait	id8
+be5d4962a5	Nagao	Nagao	fait	id8
+b494df656f	Tsubaki	Tsubaki	fait	id8
+ed029d7467	Sadamine	Sadamine	fait	id8
+55c52dd4cc	Tsuchisaka	Tsuchisaka	fait	id8
+5606338374	Akina$t[-12:0] Snow	Akina$t[-12:0] Neige	fait	id8
+48b22ecb47	Tsuchi$t[-12:0] Snow	Tsuchi$t[-12:0] Neige	fait	id8
+88529a6425	Tsukuba$t[-12:0] Snow	Tsukuba$t[-12:0] Neige	fait	id8
+1db118371c	Total	Total	fait	id8
+00561be373	200 W	200 V	fait	id8
+5cc44464c6	2000 W	2000 V	fait	id8
+8852c06db6	National record	Bilan national	fait	id8
+adc1ed7573	In-store record	Bilan en salle	fait	id8
+8625c449dc	Last month: store No. 60000	Mois passe : salle 60000e	fait	tr
+74c77a8ab0	.	.	fait	tr
+a1503819ab	Usui	Usui	fait	tr
+2ffb83dad1	Searching for a partner	Recherche d'un partenaire	fait	tr
+a6462ce457	Happogahara!	Happogahara !	fait	tr
+715b3fcc6c	Route choice	Choix route	fait	jeu
+5625e7e3b3	National	National	fait	tr
+87f77cf7b7	Store	Salle	fait	tr
+438a7dca04	Rival:	Rival :	fait	tr
+1fcbcf3d5f	challenge	defi	fait	tr
+378b4dba4d	Your partner is choosing	Le partenaire choisit	fait	tr
+1bb5e3e300			ignorer	tr
+d84ea0a115			ignorer	tr
+7b1972c0ea	Press the start button	Appuyez sur START	fait	tr
+4aa36c4506	Your rival is choosing	Le rival choisit	fait	tr
+41dc9cd987	Happogahara Day Sunny	Happogahara Jour Sec	fait	tr
+09d097ef94	CCW	Gauche	fait	tr
+d6a131f259	CW	Droite	fait	tr
+7e044a9d50	Practice against COM characters from the manga	Entrainement contre les persos du manga (COM)	fait	tr
+c249230baa	Happogahara/Downhill/Sunny/Day	Happogahara/Descente/Sec/Jour	fait	id8
+9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. Alors, tu cours sur plein de cols...	fait	id8
+c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets vraiment toute ta vie, hein ?	fait	id8
+8cc172d3ef	I can't fall behind either... How about a battle?	Je ne peux pas rester derriere... On fait un duel ?	fait	id8
+ce3e352b40	Challenger	Challenger	fait	id8
+28b387d091	Battle course	Circuit	fait	id8
+ec99b65ead	Choose a parts shop.	Choisissez un magasin.	fait	id8
+1d06190dbf	Skip	Passer	fait	id8
+21b40ca699	Special body colors in stock!	Couleurs speciales en stock !	fait	id8
+4a11393c24	Go to mode select.	Vers le choix du mode.	fait	id8
+d3472dc814	Driver's points	Driver's points	fait	id8

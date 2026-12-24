@@ -1,0 +1,251 @@
+id	en	fr	statut	note
+a1313c			ignorer	tr
+a13158			ignorer	tr
+a1316c			ignorer	tr
+a1319c			ignorer	tr
+a131ec			ignorer	tr
+a13250			ignorer	tr
+a132a0			ignorer	tr
+a132b8			ignorer	tr
+a1369c			ignorer	tr
+a136cc			ignorer	tr
+a136fc			ignorer	tr
+a13728			ignorer	tr
+a13770			ignorer	tr
+a13788			ignorer	tr
+a137cc			ignorer	tr
+a13810			ignorer	tr
+a13824			ignorer	tr
+a1383c			ignorer	tr
+a13868			ignorer	tr
+a138ac			ignorer	tr
+a138dc			ignorer	tr
+a1390c			ignorer	tr
+a13924			ignorer	tr
+a1393c			ignorer	tr
+a13950			ignorer	tr
+a13980			ignorer	tr
+a139c8			ignorer	tr
+a139e0			ignorer	tr
+a13a10			ignorer	tr
+a13a54			ignorer	tr
+a13a6c			ignorer	tr
+a13ae4			ignorer	tr
+a13b40			ignorer	tr
+a13b70			ignorer	tr
+a13ba0			ignorer	tr
+a13c14			ignorer	tr
+a13c40			ignorer	tr
+a13c58			ignorer	tr
+a13d04			ignorer	tr
+a13d1c			ignorer	tr
+a13d5c			ignorer	tr
+a13d74			ignorer	tr
+a13e34			ignorer	tr
+a13e4c			ignorer	tr
+a13ea0			ignorer	tr
+a13ed0			ignorer	tr
+a13efc			ignorer	tr
+a13f2c			ignorer	tr
+a13f5c			ignorer	tr
+a13f74			ignorer	tr
+a13fb8			ignorer	tr
+a13ffc			ignorer	tr
+a14014			ignorer	tr
+a1402c			ignorer	tr
+a14044			ignorer	tr
+a140cc			ignorer	tr
+a14114			ignorer	tr
+a14174			ignorer	tr
+a15c5c			ignorer	id8
+a15c80			ignorer	id8
+a15ca0			ignorer	id8
+a15cc8			ignorer	id8
+a15cf0			ignorer	id8
+a15d18			ignorer	id8
+a15d34			ignorer	id8
+a15d60			ignorer	id8
+a15d90			ignorer	id8
+a15dd8			ignorer	id8
+a15e24			ignorer	id8
+a16464			ignorer	id8
+a17064			ignorer	id8
+a174dc	Missing resource (%s).	Ressource manquante (%s).	fait	id8
+a179d8	Sports catalyst	Catalyseur sport	fait	id8
+a179e8	Sports catalyst owned	Catalyseur sport possede	fait	id8
+a179fc	Sports catalyst	Catalyseur sport	fait	id8
+a17a0c	Sports catalyst owned	Catalyseur sport possede	fait	id8
+a18030	Sapporo	Sapporo	fait	id8
+a18038	Hakodate	Hakodate	fait	id8
+a18040	Asahikawa	Asahikawa	fait	id8
+a18048	Muroran	Muroran	fait	id8
+a18050	Kushiro	Kushiro	fait	id8
+a18058	Obihiro	Obihiro	fait	id8
+a18060	Kitami	Kitami	fait	id8
+a18068	Aomori	Aomori	fait	id8
+a18070	Hachinohe	Hachinohe	fait	id8
+a18078	Iwate	Iwate	fait	id8
+a18080	Miyagi	Miyagi	fait	id8
+a18088	Sendai	Sendai	fait	id8
+a18090	Fukushima	Fukushima	fait	id8
+a18098	Iwaki	Iwaki	fait	id8
+a180a0	Aizu	Aizu	fait	id8
+a180a8	Yamagata	Yamagata	fait	id8
+a180b0	Shonai	Shonai	fait	id8
+a180b8	Akita	Akita	fait	id8
+a180c0	Mito	Mito	fait	id8
+a180c8	Tsuchiura	Tsuchiura	fait	id8
+a180d0	Tsukuba	Tsukuba	fait	id8
+a180d8	Tochigi	Tochigi	fait	id8
+a180e0	Utsunomiya	Utsunomiya	fait	id8
+a180e8	Tochigi	Tochigi	fait	id8
+a180f0	Nasu	Nasu	fait	id8
+a180f8	Gunma	Gunma	fait	id8
+a18100	Takasaki	Takasaki	fait	id8
+a18108	Chiba	Chiba	fait	id8
+a18110	Noda	Noda	fait	id8
+a18118	Narashino	Narashino	fait	id8
+a18120	Sodegaura	Sodegaura	fait	id8
+a18128	Narita	Narita	fait	id8
+a18134	Omiya	Omiya	fait	id8
+a1813c	Kumagaya	Kumagaya	fait	id8
+a18144	Kasukabe	Kasukabe	fait	id8
+a1814c	Tokorozawa	Tokorozawa	fait	id8
+a18154	Kawagoe	Kawagoe	fait	id8
+a1815c	Shinagawa	Shinagawa	fait	id8
+a18164	Adachi	Adachi	fait	id8
+a1816c	Nerima	Nerima	fait	id8
+a18174	Tama	Tama	fait	id8
+a1817c	Hachioji	Hachioji	fait	id8
+a18184	Yokohama	Yokohama	fait	id8
+a1818c	Kawasaki	Kawasaki	fait	id8
+a18194	Sagami	Sagami	fait	id8
+a1819c	Shonan	Shonan	fait	id8
+a181a4	Yamanashi	Yamanashi	fait	id8
+a181ac	Niigata	Niigata	fait	id8
+a181b4	Nagaoka	Nagaoka	fait	id8
+a181bc	Nagano	Nagano	fait	id8
+a181c4	Matsumoto	Matsumoto	fait	id8
+a181cc	Suwa	Suwa	fait	id8
+a181d4	Toyama	Toyama	fait	id8
+a181dc	Ishikawa	Ishikawa	fait	id8
+a181e4	Kanazawa	Kanazawa	fait	id8
+a181ec	Nagoya	Nagoya	fait	id8
+a181f4	Mikawa	Mikawa	fait	id8
+a181fc	Owari Komaki	Owari Komaki	fait	id8
+a18208	Toyohashi	Toyohashi	fait	id8
+a18210	Toyota	Toyota	fait	id8
+a18218	Okazaki	Okazaki	fait	id8
+a18220	Ichinomiya	Ichinomiya	fait	id8
+a18228	Shizuoka	Shizuoka	fait	id8
+a18230	Numazu	Numazu	fait	id8
+a18238	Hamamatsu	Hamamatsu	fait	id8
+a18240	Izu	Izu	fait	id8
+a18248	Gifu	Gifu	fait	id8
+a18250	Hida	Hida	fait	id8
+a18258	Mie	Mie	fait	id8
+a18260	Suzuka	Suzuka	fait	id8
+a18268	Fukui	Fukui	fait	id8
+a18270	Osaka	Osaka	fait	id8
+a18278	Naniwa	Naniwa	fait	id8
+a18280	Izumi	Izumi	fait	id8
+a1828c	Kyoto	Kyoto	fait	id8
+a18294	Nara	Nara	fait	id8
+a1829c	Shiga	Shiga	fait	id8
+a182a4	Wakayama	Wakayama	fait	id8
+a182ac	Kobe	Kobe	fait	id8
+a182b4	Himeji	Himeji	fait	id8
+a182bc	Hiroshima	Hiroshima	fait	id8
+a182c4	Fukuyama	Fukuyama	fait	id8
+a182cc	Tottori	Tottori	fait	id8
+a182d4	Shimane	Shimane	fait	id8
+a182dc	Okayama	Okayama	fait	id8
+a182e4	Kurashiki	Kurashiki	fait	id8
+a182ec	Yamaguchi	Yamaguchi	fait	id8
+a182f4	Shimonoseki	Shimonoseki	fait	id8
+a182fc	Tokushima	Tokushima	fait	id8
+a18304	Kagawa	Kagawa	fait	id8
+a1830c	Ehime	Ehime	fait	id8
+a18314	Kochi	Kochi	fait	id8
+a1831c	Fukuoka	Fukuoka	fait	id8
+a18324	Kitakyushu	Kitakyushu	fait	id8
+a1832c	Chikuho	Chikuho	fait	id8
+a18334	Kurume	Kurume	fait	id8
+a1833c	Saga	Saga	fait	id8
+a18344	Nagasaki	Nagasaki	fait	id8
+a1834c	Sasebo	Sasebo	fait	id8
+a18354	Kumamoto	Kumamoto	fait	id8
+a1835c	Oita	Oita	fait	id8
+a18364	Miyazaki	Miyazaki	fait	id8
+a1836c	Kagoshima	Kagoshima	fait	id8
+a18374	Okinawa	Okinawa	fait	id8
+a1837c	Mount Fuji	Mount Fuji	fait	id8
+a18518			ignorer	id8
+a19ed0	Init. D	Init. D	fait	copie en ligne : 7 lettres max
+a19ed8	Offline	Hors ligne	fait	id8
+a1d824			ignorer	tr
+a2def8			ignorer	tr
+a49644	GENKI-7 (FD3S)	GENKI-7 (FD3S)	fait	tr
+a49bd4	Peaky	Nerveux	fait	id8
+a49be0	Balance	Equilibre	fait	id8
+a49bec	Stability	Stabilite	fait	id8
+a49bfc	Mild	Doux	fait	id8
+a49c08			ignorer	tr
+a49c10			ignorer	tr
+a49c18			ignorer	tr
+a49c20			ignorer	tr
+a4c770	Player	Joueur	fait	id8
+a4d4b4	No. 1 by car! 	1er par voiture ! 	fait	id8
+a4d4c4	No. 1 by car! 	1er par voiture ! 	fait	id8
+a4d884			ignorer	id8
+a50010			ignorer	id8
+a50068			ignorer	id8
+a50098			ignorer	id8
+a500f0			ignorer	id8
+a50128			ignorer	id8
+a50158			ignorer	id8
+a50180			ignorer	id8
+a501b0			ignorer	id8
+a501e4			ignorer	id8
+a50244			ignorer	id8
+a51624			ignorer	id8
+a5165c			ignorer	id8
+a52db8			ignorer	id8
+a52dc4			ignorer	id8
+a52e00			ignorer	id8
+a52e20			ignorer	id8
+a52e44			ignorer	id8
+a52ebc			ignorer	id8
+a52ed8			ignorer	id8
+a52f34			ignorer	id8
+a53be8			ignorer	id8
+a53d00			ignorer	id8
+a55ecc	Yellow	Jaune	fait	id8
+a55ef0			ignorer	id8
+a56990	Regional Qualifier	Qualif. regionale	fait	id8
+a5699c			ignorer	id8
+a57e30	Street Legend	Leg. des routes	fait	id8
+a57e40	Time Attack	Time Attack	fait	id8
+a57e50	National Battle Mode	Mode Duel national	fait	id8
+a57e60	Racer Event	Evenement	fait	id8
+a57e70	TAG Streets   	DUO Routes   	fait	id8
+a57e80	TAG National  	DUO National 	fait	id8
+a57e90	TAG Store     	DUO Salle    	fait	id8
+a57ea0	Store Battle Mode	Mode Duel en salle	fait	id8
+a5812c	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
+a5820c	Card uses left: %d 	Utilisations restantes : %d 	fait	id8
+a584f0			ignorer	id8
+a5897c			ignorer	id8
+a58a84			ignorer	id8
+a58b04			ignorer	id8
+a59cb8	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	fait	id8
+a59d84	Player Name	Nom du joueur	fait	id8
+a59da8	Rival Name	Nom du rival	fait	id8
+a59dc8	Partner Name	Nom du partenaire	fait	id8
+a59dec	Fake Project D	Faux Projet D	fait	id8
+a59e04	Awakening	Eveil	fait	id8
+a59e14	Awakening	Eveil	fait	id8
+a59e30	Akina Snow %s	Akina neige %s	fait	id8
+a59e3c	Tsukuba Snow %s	Tsukuba neige %s	fait	tr
+a59e48	Tsuchisaka Snow %s	Tsuchisaka neige %s	fait	tr
+a59e70	%5d beaten!	%5d battus !	fait	id8

@@ -1,0 +1,336 @@
+id	en	fr	statut	note
+TAKUMI_BEHIND.mlg:0	This opponent... is pretty fast.	L'adversaire... est plutôt rapide.	fait	id8
+TAKUMI_BEHIND.mlg:1	At this rate... I'm in trouble...	Si ça continue comme ça... ça va mal tourner...	fait	id8
+TAKUMI_BEHIND.mlg:2	I'll have to find an opening somewhere...	Il faut que je tente quelque chose quelque part...	fait	id8
+TAKUMI_BEHIND.mlg:3	So fast... I'm really in a tight spot.	Trop rapide... Je n'ai vraiment aucune marge.	fait	id8
+TAKUMI_BEHIND.mlg:4	Damn... so fast...	Merde... Il est trop rapide...	fait	id8
+TAKUMI_BEHIND.mlg:5	So fast... Can I keep up?	Trop rapide... Est-ce que je vais pouvoir le suivre ?	fait	id8
+TAKUMI_BEHIND.mlg:6	So that's how it is...	Ah, c'est comme ça...	fait	id8
+TAKUMI_BEHIND.mlg:7	They're pretty good, but not someone I can't overtake.	C'est un bon pilote, mais il n'est pas impossible de le doubler.	fait	id8
+TAKUMI_BEHIND.mlg:8	What's with this car... its movement is so strange...!! I get it... this is... 4WD...!!	C'est quoi cette voiture... ses mouvements sont bizarres... !! Je vois... c'est donc... une 4WD... !!	fait	id8
+TAKUMI_BEHIND.mlg:9	Fine, I guess I'll do it...	Pas le choix, je vais faire ce truc...	fait	id8
+TAKUMI_BEHIND.mlg:10	Alright... guess I have no choice.	Allez... pas le choix.	fait	id8
+TAKUMI_BEHIND.mlg:11	This is tough... without a doubt, this is the most dangerous zone I've faced yet.	C'est coriace... C'est sans aucun doute la zone la plus dangereuse jusqu'ici.	fait	id8
+TAKUMI_BEHIND.mlg:12	If they can take this corner... I should be able to take it at the same speed too...!!	S'il peut prendre ce virage... je devrais pouvoir le prendre à la même vitesse moi aussi... !!	fait	id8
+TAKUMI_BEHIND.mlg:13	It feels like I'm struggling against a thick iron wall... This is a nasty sensation!!	C'est comme si je me débattais contre un mur de fer épais... quelle sensation désagréable !!	fait	id8
+TAKUMI_BEHIND.mlg:14	There are fewer openings than before... This driver has gotten a lot better...	Il n'y a plus de failles comme avant... Ce pilote est devenu vraiment doué...	fait	id8
+TAKUMI_BEHIND.mlg:15	How can I... with this car... drive well enough to not lose to that car!?	Comment faire... avec cette voiture... pour ne pas perdre face à celle-là !?	fait	id8
+TAKUMI_BEHIND.mlg:16	This person... has gotten a whole different level of good!!	Il est devenu incroyablement fort... ce type !!	fait	id8
+TAKUMI_BEHIND.mlg:17	This is seriously tough... I'm getting dragged right into their pace...	C'est vraiment dur... Je me laisse entraîner par son rythme...	fait	id8
+TAKUMI_BEHIND.mlg:18	This is insane!! I can really tell just by watching...	C'est pas croyable !! En le voyant de près, j'ai bien compris...	fait	id8
+TAKUMI_BEHIND.mlg:19	I had my reasons for choosing to follow you...	Si j'ai choisi de rester derrière, j'avais mes raisons...	fait	id8
+TAKUMI_BEHIND.mlg:20	His cornering isn't especially fast, but his acceleration out of the exit is...	Il n'est pas vraiment rapide en virage, mais son accélération en sortie est fulgurante...	fait	id8
+TAKUMI_BEHIND.mlg:21	So fast...!!	Trop rapide... !!	fait	id8
+TAKUMI_BEHIND.mlg:22	Whoa... that corner entry was insane!!	C'est dingue... une entrée en virage de malade !!	fait	id8
+TAKUMI_BEHIND.mlg:23	Incredible... so good...	C'est incroyable... Il est trop fort...	fait	id8
+TAKUMI_BEHIND.mlg:24	Ugh... so... fast...	Argh... il est trop rapide...	fait	id8
+TAKUMI_BEHIND.mlg:25	I'll definitely catch you!!	Je vais le rattraper, c'est sûr !!	fait	id8
+TAKUMI_BEHIND.mlg:26	This is tough...!!	C'est un adversaire coriace... !!	fait	id8
+TAKUMI_BEHIND.mlg:27	The gap isn't closing, but he's not pulling away either...	L'écart ne se réduit pas, mais il ne s'agrandit pas non plus...	fait	id8
+TAKUMI_BEHIND.mlg:28	So... fast. He's definitely fast.	Trop... rapide. Il est vraiment trop rapide.	fait	id8
+TAKUMI_BEHIND.mlg:29	The pace is picking up... He's fast!!	Le rythme s'accélère... Il est rapide !!	fait	id8
+TAKUMI_BEHIND.mlg:30	If I let my guard down even for a second... I'll be left behind...!!	Si je baisse la garde ne serait-ce qu'un instant... je vais me faire distancer... !!	fait	id8
+TAKUMI_BEHIND.mlg:31	If I hang back too long, my brakes will be shot...	Si je traîne trop, mes freins vont lâcher...	fait	id8
+TAKUMI_BEHIND.mlg:32	I've got no choice but to push this car to its absolute limit!!	Je n'ai pas d'autre choix que de pousser cette voiture dans ses derniers retranchements !!	fait	id8
+TAKUMI_BEHIND.mlg:33	I can't catch up...!!	Je n'arrive pas à l'accrocher... !!	fait	id8
+TAKUMI_BEHIND.mlg:34	I'll try to make my move with one single, insane braking maneuver...	Je vais tenter un freinage ultra risqué, une seule fois...	fait	id8
+TAKUMI_BEHIND.mlg:35	That's a fast car... I can't get close!!	C'est une voiture rapide... Je n'arrive pas à l'accrocher !!	fait	id8
+TAKUMI_BEHIND.mlg:36	To make up for the difference in acceleration... I have no choice but to exit the corner at a much higher speed than that car...	Pour compenser la différence d'accélération... je n'ai pas d'autre choix que de ressortir du virage à une vitesse bien plus élevée que cette voiture...	fait	id8
+TAKUMI_BEHIND.mlg:37	I guess I have no choice... I'll try that move. The one my old man taught me a long time ago...	Pas le choix... Je vais tenter ça. La technique que mon vieux m'a apprise autrefois...	fait	id8
+TAKUMI_BEHIND.mlg:38	Now I see why 4WD accelerates so fast. Power two tires can't handle is easy for four.	En le voyant de près, j'ai compris pourquoi la 4WD accélère si vite. Une puissance que deux roues ne peuvent pas passer, quatre roues la passent sans mal.	fait	id8
+TAKUMI_BEHIND.mlg:39	If he can make it... there's no reason I can't!!	S'il y arrive... y a pas de raison que je n'y arrive pas !!	fait	id8
+TAKUMI_BEHIND.mlg:40	That's insane... Can I make it too!?	C'est trop dingue... Je peux y arriver moi aussi !?	fait	id8
+TAKUMI_BEHIND.mlg:41	I've gotta find it... a chance!!	Je dois trouver... une opportunité !!	fait	id8
+TAKUMI_BEHIND.mlg:42	Pushing any harder from here is a life-or-death gamble... but man, I love this thrill!!	Si je pousse encore plus loin, je joue ma vie... Ça me donne des frissons !!	fait	id8
+TAKUMI_BEHIND.mlg:43	Whether it's one meter or two meters... I have to close this gap, even if just a little!!	Que ce soit un mètre ou deux mètres... je dois réduire cet écart, même un tout petit peu !!	fait	id8
+TAKUMI_BEHIND.mlg:44	So incredibly good... I can really tell when I look at them from behind.	Il est incroyablement doué... On le voit bien quand on regarde par l'arrière.	fait	id8
+TAKUMI_BEHIND.mlg:45	I'll do whatever it takes...!!	Je ferai n'importe quoi... !!	fait	id8
+TAKUMI_BEHIND.mlg:46	The line is different... There are so many parts that aren't the perfect line I had in mind...?	La trajectoire est différente... Il y a plein d'endroits où elle ne correspond pas à la ligne idéale que j'avais imaginée... ?	fait	id8
+TAKUMI_BEHIND.mlg:47	If I lift off the gas, it's over... It'd be so much easier... but the other me says never lift!!	Si je lâche l'accélérateur, c'est fini... Ce serait plus facile... mais une autre part de moi dit de ne surtout pas lâcher !!	fait	id8
+TAKUMI_BEHIND.mlg:48	The tires are losing their grip... I've gotta find a way to pull ahead somewhere.	L'adhérence des pneus diminue... Il faut que je passe devant quelque part.	fait	id8
+TAKUMI_BEHIND.mlg:49	If you lose your focus, you'll either cling to the cliffside or plummet to the bottom of the valley!!	Si je perds ma concentration, je vais finir dans la paroi ou au fond du ravin !!	fait	id8
+TAKUMI_BEHIND.mlg:50	I thought I was going to be left in the dust... but I can't pull away?	Je pensais que j'allais me faire distancer d'un coup... mais l'écart ne se creuse pas ?	fait	id8
+TAKUMI_BEHIND.mlg:51	Whatever it takes, I'll hang on for dear life and not lose...!!	Quoi qu'il arrive, je m'accroche à mort, je ne perdrai pas... !!	fait	id8
+TAKUMI_BEHIND.mlg:52	I'll catch up no matter what and put the pressure on...!!	Je vais le rattraper coûte que coûte et lui mettre la pression... !!	fait	id8
+TAKUMI_BEHIND.mlg:53	It's like he can see every single move I make...	Ce type arrive à lire chacun de mes mouvements...	fait	id8
+TAKUMI_BEHIND.mlg:53.2	He's never going to leave me an opening...!!	Il ne me laissera jamais d'ouverture... !!	fait	id8
+TAKUMI_BEHIND.mlg:54	Seriously, it's neck and neck!! This pace is definitely faster than last time...!!	C'est vraiment serré !! C'est nettement plus rapide que la dernière fois... !!	fait	id8
+TAKUMI_BEHIND.mlg:55	If I lose focus for even a second, it'll be all over!!	Si je perds ne serait-ce qu'un instant ma concentration, ça va être la catastrophe !!	fait	id8
+TAKUMI_BEHIND.mlg:56	This guy is incredible... He's insanely dangerous!!	Ce type est incroyable... complètement dingue !!	fait	id8
+TAKUMI_BEHIND.mlg:57	I'm getting closer... the gap is closing bit by bit...	Je me rapproche... l'écart se réduit petit à petit...	fait	id8
+TAKUMI_BEHIND.mlg:58	It's not my imagination... his corner entry has suddenly gotten sluggish...	Ce n'est pas une impression... ses entrées de virage sont soudain beaucoup plus molles...	fait	id8
+TAKUMI_BEHIND.mlg:59	I won't give up... If there's even a chance, I'm definitely going!!	Je n'abandonnerai pas... S'il y a une ouverture, j'y vais absolument !!	fait	id8
+TAKUMI_BEHIND.mlg:60	There might still be a chance... It's too early to give up!!	Il y a peut-être encore une chance... Il est trop tôt pour abandonner !!	fait	id8
+TAKUMI_BEHIND.mlg:61	This battle isn't over yet!!	Ce combat n'est pas encore terminé !!	fait	id8
+TAKUMI_BEHIND.mlg:62	I've come this far, I can't lose... No matter what, I'm sticking to you!!	Maintenant que j'en suis là, je ne veux pas perdre... Je vais m'accrocher coûte que coûte !!	fait	id8
+TAKUMI_BEHIND.mlg:63	If he gets away here, I'll never catch him!! Hang in there!!	Si je le laisse filer ici, je ne le rattraperai jamais !! Tiens bon !!	fait	id8
+TAKUMI_BEHIND.mlg:64	Damn it... I won't let you get the better of me!?	Merde... Pas question qu'il me distance !!	fait	id8
+TAKUMI_BEHIND.mlg:65	Even so... am I... getting tired...?	N'empêche... je commence... à fatiguer... ?	fait	id8
+TAKUMI_BEHIND.mlg:66	I'm sticking to you no matter what... When it's tough for me, it's just as tough for you...	Je ne vais pas le lâcher, quoi qu'il arrive... Si c'est dur pour moi, ça l'est aussi pour lui...	fait	id8
+TAKUMI_BEHIND.mlg:67	The finish line is getting closer... If this keeps up, I'm going to lose... I have to do something... I'll do whatever it takes!!	La ligne d'arrivée approche... Si ça continue, je vais perdre... Je dois faire quelque chose... Je ferai tout ce qui est possible !!	fait	id8
+TAKUMI_BEHIND.mlg:68	Alright, I've got it!! His weakness is... braking!!	C'est bon, j'ai compris !! Sa faiblesse, c'est... le freinage !!	fait	id8
+TAKUMI_BEHIND.mlg:69	The outside is wide open...!! Time for... that move...!!	L'extérieur est grand ouvert... !! Allez... ce truc... !!	fait	id8
+TAKUMI_BEHIND.mlg:70	I thought I was already pushing it to the limit... but there's no choice but for me to drag out every last bit of this car's true potential... If I can't do that, then... I don't deserve to be a driver for Project D...!!	Je pensais déjà avoir tout donné jusqu'ici... mais je n'ai pas d'autre choix que de tirer de cette voiture tout son potentiel... Si je n'y arrive pas, je... je ne mérite pas d'être un pilote du Projet D... !!	fait	id8
+TAKUMI_BEHIND.mlg:71	The tires on the car in front are overheating... This is my chance!!	Les pneus de la voiture devant surchauffent... C'est ma chance !!	fait	id8
+TAKUMI_BEHIND.mlg:72	I just have to focus on following the line Ryosuke showed me!!	Je dois me concentrer sur la trajectoire que Ryosuke m'a apprise !!	fait	id8
+TAKUMI_BEHIND.mlg:73	It's a pretty simple idea... but let's just give it everything we've got!!	C'est une idée super simple, mais... on tente le tout pour le tout !!	fait	id8
+TAKUMI_BEHIND.mlg:74	Even if I know it's impossible, if I don't push past the physical limits, I'm going to lose!!	Même si je sais que c'est impossible, si je ne pousse pas la voiture au-delà de ses limites physiques, je vais perdre !!	fait	id8
+TAKUMI_BEHIND.mlg:75	The finish line is right there...!! I've gotta do something!!	La ligne d'arrivée est juste là... !! Il faut que je fasse quelque chose !!	fait	id8
+TAKUMI_BEHIND.mlg:76	The finish line is close!! If I get dropped here, I'll never get another chance!!	L'arrivée est proche !! Si je me fais décrocher ici, je n'aurai plus jamais de chance !!	fait	id8
+TAKUMI_BEHIND.mlg:77	Don't look at the... taillights of the car in front!! Look at the road illuminated by their headlights!! Burn that image into your mind!!	Ne regarde pas les... feux arrière de la voiture devant toi !! Regarde la route éclairée par ses phares !! Grave cette image dans ta mémoire !!	fait	id8
+TAKUMI_BEHIND.mlg:78	I'm doing everything I can just to keep up... There's no way I can find a chance to overtake...!!	Je fais déjà tout mon possible juste pour le suivre... alors une chance de doubler... !!	fait	id8
+TAKUMI_BEHIND.mlg:79	It's no use... that car is faster...	C'est pas possible... sa voiture est plus rapide...	fait	id8
+TAKUMI_BEHIND.mlg:80	Can I catch up in the second half...?	Est-ce que je pourrai le rattraper dans la deuxième partie... ?	fait	id8
+TAKUMI_BEHIND.mlg:81	Am I not driving well...?	Je ne suis pas dans le rythme, on dirait...	fait	id8
+TAKUMI_BEHIND.mlg:82	I can't close the gap... he's pulling away from me.	Je n'arrive pas à le rattraper... Il s'éloigne de plus en plus.	fait	id8
+TAKUMI_BEHIND.mlg:83	He's... he's incredibly good...	Il est vraiment trop fort...	fait	id8
+TAKUMI_BEHIND.mlg:84	It doesn't look like I can catch up easily...!!	Je n'arrive pas à le rattraper, même en forçant... !!	fait	id8
+TAKUMI_BEHIND.mlg:85	The gap is just getting wider...	L'écart ne fait que se creuser...	fait	id8
+TAKUMI_BEHIND.mlg:86	I'm just gonna drive with everything I've got...!!	De mon côté, je n'ai qu'à foncer de toutes mes forces... !!	fait	id8
+TAKUMI_BEHIND.mlg:87	His acceleration is better than mine...	Il a une meilleure accélération que moi...	fait	id8
+TAKUMI_BEHIND.mlg:88	I can't let my guard down against this opponent.	C'est un adversaire qu'on ne peut pas sous-estimer.	fait	id8
+TAKUMI_BEHIND.mlg:89	This opponent is incredibly fast...!!	C'est un adversaire vraiment rapide... !!	fait	id8
+TAKUMI_BEHIND.mlg:90	So fast...!!	Il est trop rapide... !!	fait	id8
+TAKUMI_BEHIND.mlg:91	This opponent is incredibly good...!!	C'est un adversaire incroyablement fort... !!	fait	id8
+TAKUMI_BEHIND.mlg:92	Of everyone I've faced on Akina so far... this guy... might be the strongest!!	De tous ceux que j'ai croisés à Akina jusqu'à présent... celui-là... c'est peut-être le plus fort !!	fait	id8
+TAKUMI_BEHIND.mlg:93	No way... I can't catch up!!	C'est mort, je ne peux pas le rattraper !!	fait	id8
+TAKUMI_BEHIND.mlg:94	I can't believe I'm being left this far behind... on the Akina downhill...!?	Se faire distancer autant dans la descente d'Akina... !?	fait	id8
+TAKUMI_BEHIND.mlg:95	Of all places, I got left in the dust on Akina's downhill... What the hell was that?	C'est pas possible... Je me suis fait distancer en pleine descente d'Akina... C'est quoi ce truc ?	fait	id8
+TAKUMI_BEHIND.mlg:96	Even the gutter run won't work...!!	Même le passage dans le caniveau ne marche pas... !!	fait	id8
+TAKUMI_BEHIND.mlg:97	This guy... he's incredibly good...	Ce type... il est incroyablement fort...	fait	id8
+TAKUMI_BEHIND.mlg:98	If I let my guard down even for a second, I'm seriously dead.	Si je baisse la garde, même un tout petit peu, c'est vraiment la fin.	fait	id8
+TAKUMI_BEHIND.mlg:99	Incredibly fast... I don't have any breathing room!!	C'est incroyablement rapide... Je n'ai aucune marge de manœuvre !!	fait	id8
+TAKUMI_BEHIND.mlg:100	Damn, so fast!! What am I supposed to do...!?	Putain, il est trop rapide !! Qu'est-ce que je fais... !?	fait	id8
+TAKUMI_BEHIND.mlg:101	He's picking up the pace again!! If he goes any faster, my car's gonna hit its limit!!	Il accélère encore !! S'il va plus vite, ma voiture va dépasser ses limites !!	fait	id8
+TAKUMI_BEHIND.mlg:102	What am I supposed to do? There's no way I can beat someone I can't even catch up to!!	Qu'est-ce que je peux faire ? Face à un adversaire que je ne peux même pas rattraper... c'est impossible de gagner !!	fait	id8
+TAKUMI_BEHIND.mlg:103	I can't see any way to dive in... What now!?	Je ne vois vraiment pas comment plonger... Qu'est-ce que je fais !?	fait	id8
+TAKUMI_BEHIND.mlg:104	This is tough... I'm pushed to my absolute limit...	C'est dur... Je suis à la limite de mes capacités...	fait	id8
+TAKUMI_BEHIND.mlg:105	Can I really keep up...? With this guy!!	Est-ce que je peux vraiment le suivre !? Un type comme lui !!	fait	id8
+TAKUMI_BEHIND.mlg:106	This is bad... Is he slowly pulling away...?	C'est pas bon... Il prend peu à peu de l'avance... ?	fait	id8
+TAKUMI_BEHIND.mlg:107	I can't close the gap in the braking zones...!!	Je n'arrive pas à réduire l'écart au freinage... !!	fait	id8
+TAKUMI_BEHIND.mlg:108	I'm not giving up...!!	Je n'abandonnerai pas... !!	fait	id8
+TAKUMI_BEHIND.mlg:109	No matter what I do, they're just one step ahead of me...!!	Peu importe l'aspect, il a une longueur d'avance sur moi... !!	fait	id8
+TAKUMI_BEHIND.mlg:110	Why...!? Where am I losing time? What's the difference!?	Pourquoi... !? Où est-ce que je me fais distancer ? Qu'est-ce qui cloche !?	fait	id8
+TAKUMI_BEHIND.mlg:111	As long as there's even a slight chance... I won't give up until the very end!!	Tant qu'il y a une chance... je n'abandonnerai pas avant la fin !!	fait	id8
+TAKUMI_BEHIND.mlg:112	Even a gutter run focused on corner exit won't work!!	Même le passage dans le caniveau, axé sur la sortie, ne marche pas !!	fait	id8
+TAKUMI_BEHIND.mlg:113	Does this guy even have a weakness...!?	Est-ce que ce type a vraiment un point faible... !?	fait	id8
+TAKUMI_BEHIND.mlg:114	This is so hard to drive... Seriously!! I feel like I'm just dancing to their tune.	C'est trop difficile... Sérieux !! J'ai l'impression d'être complètement mené à la baguette.	fait	id8
+TAKUMI_BEHIND.mlg:115	If I can't even close the gap with my braking... then there's nothing I can do...	Si je ne peux même pas réduire l'écart au freinage... je suis impuissant...	fait	id8
+TAKUMI_BEHIND.mlg:116	That's truly amazing... To be so inspired just by watching someone else drive...	C'est vraiment incroyable... Être stimulé en regardant quelqu'un d'autre conduire...	fait	id8
+TAKUMI_BEHIND.mlg:117	I guess there are plenty of fast drivers out there...	Il y a vraiment plein de types rapides dans ce monde...	fait	id8
+TAKUMI_BEHIND.mlg:118	...I mean, this is just too much... What am I even supposed to do with this...?	... Enfin, c'est trop injuste. Comment je suis censé faire... ?	fait	id8
+TAKUMI_BEHIND.mlg:119	I wonder if I'm really getting any better since joining Project D...	Est-ce que je progresse vraiment depuis que j'ai rejoint le Projet D ?	fait	id8
+TAKUMI_BEHIND.mlg:120	This isn't a joke... I'm being pushed to my absolute limit here...!!	Sérieux, il m'oblige à rouler à fond, moi... !!	fait	id8
+TAKUMI_BEHIND.mlg:121	Something is different about this opponent... I'm looking at something incredible...!!	C'est différent de tous mes adversaires jusqu'ici... Je suis en train de voir quelque chose d'incroyable... !!	fait	id8
+TAKUMI_BEHIND.mlg:122	Guh!!	Argh !!	fait	id8
+TAKUMI_BEHIND.mlg:123	Ugh...!	Argh... !	fait	id8
+TAKUMI_BEHIND.mlg:124	Tch!!	Merde !!	fait	id8
+TAKUMI_BEHIND.mlg:125	Dammit!!	Argh !!	fait	id8
+TAKUMI_BEHIND.mlg:126	Ngh...!!	Nngh... !!	fait	id8
+TAKUMI_BEHIND.mlg:127	So fast...	Trop rapide...	fait	id8
+TAKUMI_BEHIND.mlg:128	Damn it...	Merde...	fait	id8
+TAKUMI_BEHIND.mlg:129	What should I do... There's no way they'll follow me into a disadvantageous corner...	Qu'est-ce que je vais faire... Il ne va sûrement pas se mettre du côté où il est désavantagé...	fait	id8
+TAKUMI_BEHIND.mlg:130	So, if I try to battle him head-on, the odds are against me...	Ça veut dire que si je me bats à la régulière, je suis désavantagé...	fait	id8
+TAKUMI_BEHIND.mlg:131	I pushed it to the limit in practice... This is a real shock...!!	Pourtant, à l'entraînement, j'avais poussé au maximum... ça me fait un sacré choc... !!	fait	id8
+TAKUMI_BEHIND.mlg:132	I really think he's incredibly fast... but still!!	Pour ce qui est d'être rapide, il est vraiment rapide... mais !!	fait	id8
+TAKUMI_BEHIND.mlg:133	I don't know if this is gonna work... but I'm gonna give it everything I've got!!	Je ne sais pas si ça va marcher... mais je tente le tout pour le tout !!	fait	id8
+TAKUMI_BEHIND.mlg:134	Honestly, I've got no room to spare... This opponent is on another level...	Franchement, je n'ai aucune marge... Un adversaire d'un niveau monstrueux...	fait	id8
+TAKUMI_BEHIND.mlg:135	All I can do is play a thrilling mind game and bet on one huge comeback...!!	Il ne me reste qu'à tenter un coup risqué capable de tout renverser... !!	fait	id8
+TAKUMI_BEHIND.mlg:136	Damn... He's the real deal...!!	Wow... C'est le vrai de vrai... !!	fait	id8
+TAKUMI_BEHIND.mlg:137	Something big... is probably about to happen...!!	Quelque chose d'incroyable... va probablement commencer... !!	fait	id8
+TAKUMI_BEHIND.mlg:138	If I hadn't listened to the simulation before starting to drive, I definitely would've panicked...	Si je n'avais pas écouté la simulation avant de partir, j'aurais forcément paniqué...	fait	id8
+TAKUMI_BEHIND.mlg:139	He's been leading me by the nose all along... I have to catch up!!	Il me mène par le bout du nez depuis le début... Il faut que je le rattrape !!	fait	id8
+TAKUMI_BEHIND.mlg:140	I thought I wouldn't lose in the braking... but I can't catch up at all...!!	Je pensais ne pas perdre au freinage... mais je n'arrive pas du tout à le rattraper... !!	fait	id8
+TAKUMI_LEADER.mlg:0	Can I keep this up...?	Est-ce que je peux continuer comme ça... ?	fait	id8
+TAKUMI_LEADER.mlg:1	Alright... I think I can do this.	Allez... avec ça, je peux y arriver.	fait	id8
+TAKUMI_LEADER.mlg:2	He's catching up...	Il a fini par me rattraper...	fait	id8
+TAKUMI_LEADER.mlg:3	I can't shake him...	Je n'arrive pas à le semer...	fait	id8
+TAKUMI_LEADER.mlg:4	I can't afford to lose!!	Je ne peux pas me permettre de perdre !!	fait	id8
+TAKUMI_LEADER.mlg:5	This pressure... it's just like that damn old man's... it's enough to make me sick...!!	Cette pression... elle ressemble tellement à celle de ce vieux con... ça en devient exaspérant... !!	fait	id8
+TAKUMI_LEADER.mlg:6	I've been getting better since I joined Project D, too...!!	Moi aussi, j'ai progressé depuis que j'ai rejoint le Projet D... !!	fait	id8
+TAKUMI_LEADER.mlg:7	That constant tapping on my rear... it's driving me crazy.	Derrière, ça pétarade sans arrêt... c'est insupportable.	fait	id8
+TAKUMI_LEADER.mlg:8	That car... looks like it'll be a real handful.	Cette voiture... ça va être coriace.	fait	id8
+TAKUMI_LEADER.mlg:9	His presence is so overwhelming, it's suffocating!!	Sa présence est tellement écrasante que j'en ai le souffle coupé !!	fait	id8
+TAKUMI_LEADER.mlg:10	I want to put a bit more distance between us...	J'aimerais bien mettre un peu plus de distance...	fait	id8
+TAKUMI_LEADER.mlg:11	These tires won't last much longer... I have to find a way to pull away.	Avec ces pneus, ça ne tiendra pas longtemps... Il faut que je trouve un moyen de creuser l'écart.	fait	id8
+TAKUMI_LEADER.mlg:12	If I take it too easy, my brakes will be done for... I have to make my move early.	Si je traîne trop, mes freins vont lâcher... Je dois attaquer plus tôt.	fait	id8
+TAKUMI_LEADER.mlg:13	They're fast too... they're keeping up!!	Il est rapide lui aussi... il me suit !!	fait	id8
+TAKUMI_LEADER.mlg:14	He's pretty good, but he's not unbeatable.	Il est vraiment doué, mais il n'est pas imbattable.	fait	id8
+TAKUMI_LEADER.mlg:15	He's catching up...!!	Il me rattrape... !!	fait	id8
+TAKUMI_LEADER.mlg:16	Tch, he's right on my tail!!	Merde, il est collé à mon pare-chocs !!	fait	id8
+TAKUMI_LEADER.mlg:17	I can control it... I can drive my own way...	Je peux le contrôler... Je peux conduire à ma façon...	fait	id8
+TAKUMI_LEADER.mlg:18	The pressure from behind is getting stronger and stronger...!!	La pression derrière moi devient de plus en plus forte... !!	fait	id8
+TAKUMI_LEADER.mlg:19	This opponent is tough...!!	C'est un adversaire redoutable... !!	fait	id8
+TAKUMI_LEADER.mlg:20	I guess they're not going to let me win this easily...	Évidemment, il ne va pas me laisser gagner si facilement...	fait	id8
+TAKUMI_LEADER.mlg:21	Time to pick up the pace...!!	Je vais augmenter le rythme... !!	fait	id8
+TAKUMI_LEADER.mlg:22	I don't feel the pressure like I used to...	Je ne ressens plus la même pression qu'avant...	fait	id8
+TAKUMI_LEADER.mlg:23	It's so easy to drive... the front end bites so hard, I can really commit to the line...!!	C'est facile à conduire... l'avant mord tellement bien que je peux prendre mes trajectoires sans hésiter... !!	fait	id8
+TAKUMI_LEADER.mlg:24	Since I know this course so well, my corner entry is superior!!	Comme je connais bien ce parcours, je suis meilleur en entrée de virage !!	fait	id8
+TAKUMI_LEADER.mlg:25	My tires still have bite right now!!	Mes pneus ont encore du mordant pour l'instant !!	fait	id8
+TAKUMI_LEADER.mlg:26	Can I get away...?	Est-ce que je vais tenir jusqu'au bout... ?	fait	id8
+TAKUMI_LEADER.mlg:27	I can feel it... a real electric sensation... something's coming!!	Je sens des frissons... Quelque chose arrive !!	fait	id8
+TAKUMI_LEADER.mlg:28	He won't back off... He's right on my tail!!	Il ne me lâche pas... Il me colle à la carrosserie !!	fait	id8
+TAKUMI_LEADER.mlg:29	I can feel the pressure on my back, like a sharp, stinging pain.	Je sens une pression si forte dans mon dos que ça me fait mal.	fait	id8
+TAKUMI_LEADER.mlg:30	I can't tell for sure... but I can feel them making a move!!	Je ne sais pas trop ce qui se passe... mais je sens qu'il va tenter quelque chose !!	fait	id8
+TAKUMI_LEADER.mlg:31	You're really going that far...? If that's how you want to play it...!!	Il va jusque-là... S'il le prend comme ça... !!	fait	id8
+TAKUMI_LEADER.mlg:32	The rear wheels aren't digging in enough... The grip on the rear tires is definitely dropping...	L'arrière manque d'adhérence... l'accroche des pneus arrière diminue, c'est certain...	fait	id8
+TAKUMI_LEADER.mlg:33	The gap is closing... Is he faster than me...!?	L'écart diminue... Est-ce qu'il est plus rapide que moi... !?	fait	id8
+TAKUMI_LEADER.mlg:34	I won't let you overtake me that easily!!	Je ne te laisserai pas me dépasser si facilement !!	fait	id8
+TAKUMI_LEADER.mlg:35	I've got a bad feeling... Something's coming!!	J'ai un mauvais pressentiment... Quelque chose arrive !!	fait	id8
+TAKUMI_LEADER.mlg:36	I'm going for the win in this battle!!	Je vais gagner cette bataille !!	fait	id8
+TAKUMI_LEADER.mlg:37	My tires still have plenty of grip!! Here I go... I'm ending this battle!!	Mes pneus ont encore de l'accroche pour l'instant !! On y va... Je vais mettre fin à ce combat !!	fait	id8
+TAKUMI_LEADER.mlg:38	Turn!! Please, just turn, my Hachi-Roku!!	Tourne !! Tourne, ma Hachi-Roku !!	fait	id8
+TAKUMI_LEADER.mlg:39	Almost at the goal... Can I... keep this up...!?	Je vais bientôt arriver... Est-ce que je peux... continuer comme ça... !?	fait	id8
+TAKUMI_LEADER.mlg:40	I won't lose... I'm not letting my guard down until the very end...!!	Je ne veux pas perdre... Je ne relâcherai absolument pas ma vigilance jusqu'au bout... !!	fait	id8
+TAKUMI_LEADER.mlg:41	If it comes to this, I'll pull out my secret weapon and shake him off no matter what...!!	Dans ce cas, je sors mon atout et je le sème coûte que coûte... !!	fait	id8
+TAKUMI_LEADER.mlg:42	This has never happened before...	Ça ne m'est jamais arrivé comme ça jusqu'à présent...	fait	id8
+TAKUMI_LEADER.mlg:42.2	No matter what!! I want to win with this car!!	Quoi qu'il arrive !! Je veux gagner avec cette voiture !!	fait	id8
+TAKUMI_LEADER.mlg:43	No way!? They can do the same thing we can!!	C'est pas vrai !? Lui aussi peut faire la même chose que moi !!	fait	id8
+TAKUMI_LEADER.mlg:44	This is such a drag... I just want to go home.	C'est la flemme, je veux vite rentrer...	fait	id8
+TAKUMI_LEADER.mlg:45	I won't go all out. About 90 percent should do...	Pas besoin d'être à fond, 90 %, ça suffira...	fait	id8
+TAKUMI_LEADER.mlg:46	I guess I did something a little unfortunate.	J'ai peut-être été un peu dur avec lui...	fait	id8
+TAKUMI_LEADER.mlg:47	There really isn't any special technique at all...	En réalité, je n'ai aucune technique spéciale...	fait	id8
+TAKUMI_LEADER.mlg:47.2	I just drive well here because I'm used to this place...	Je roule bien ici juste parce que j'y suis habitué...	fait	id8
+TAKUMI_LEADER.mlg:48	I wonder why... I'm picking up so much speed... it feels amazing...	Je me demande pourquoi... j'ai une sensation incroyable, la vitesse augmente toute seule...	fait	id8
+TAKUMI_LEADER.mlg:49	I take pride in the skills I've built up through five years of driving alone...	Je suis fier de la technique que j'ai accumulée en roulant seul pendant cinq ans...	fait	id8
+TAKUMI_LEADER.mlg:50	I guess it's no contest here on Akina...	Comme prévu, à Akina, il n'y a pas match...	fait	id8
+TAKUMI_LEADER.mlg:51	Drifting downhill without a cup... it's so easy, I'm getting sleepy...	Drifter en descente sans le gobelet d'eau, c'est tellement facile que ça m'endort...	fait	id8
+TAKUMI_LEADER.mlg:52	They're not as fast as I thought.	Ce n'est pas un adversaire aussi rapide que je le pensais.	fait	id8
+TAKUMI_LEADER.mlg:53	On the Akina downhill, the outcome is already decided...	Dans la descente d'Akina, le résultat est couru d'avance...	fait	id8
+TAKUMI_LEADER.mlg:54	Maybe I went a little too hard...	J'ai peut-être un peu trop forcé...	fait	id8
+TAKUMI_LEADER.mlg:55	If I can pull this much ahead, they shouldn't be able to recover that easily...	Avec une telle avance, il ne devrait pas pouvoir me rattraper si facilement...	fait	id8
+TAKUMI_LEADER.mlg:56	I'm handling this well... I can win like this...	Je me sens bien au volant... À ce rythme, je peux gagner...	fait	id8
+TAKUMI_LEADER.mlg:57	I can do this... I can win!!	J'y arrive... avec ça, je peux gagner !!	fait	id8
+TAKUMI_LEADER.mlg:58	I'm not holding anything back... I'm going all out to win!!	Je ne vais pas te ménager... Je vais gagner de toutes mes forces !!	fait	id8
+TAKUMI_LEADER.mlg:59	I'm not bad... and they're not an opponent I can't beat!!	Il n'est pas mauvais... mais c'est un adversaire que je peux battre !!	fait	id8
+TAKUMI_LEADER.mlg:60	If I decide not to look behind me, I can focus strangely well!!	Si je décide de ne plus regarder derrière moi, j'arrive étrangement à me concentrer parfaitement !!	fait	id8
+TAKUMI_LEADER.mlg:61	The tires are still okay... I just have to keep going like this!!	Les pneus tiennent encore le coup... Je n'ai plus qu'à continuer comme ça !!	fait	id8
+TAKUMI_LEADER.mlg:62	I'm starting to get the rhythm of this pass!! I can do this!! I'm driving at my own pace!!	Je commence à comprendre le rythme de ce col !! J'y arrive !! Je roule à mon propre rythme !!	fait	id8
+TAKUMI_LEADER.mlg:63	With this, there's no doubt I'll win!!	Avec ça, je gagne sans discussion !!	fait	id8
+TAKUMI_LEADER.mlg:64	I won't let my guard down... until the very end..!!	Je ne baisserai pas ma garde jusqu'à la toute fin... !!	fait	id8
+TAKUMI_LEADER.mlg:65	I'm gonna keep pushing all the way to the finish line!!	Je vais continuer à foncer comme ça jusqu'à l'arrivée !!	fait	id8
+TAKUMI_LEADER.mlg:66	I still need to put in more miles with this Hachi-Roku... I'm far from 100%.	Avec cette Hachi-Roku, je dois encore m'entraîner... Je suis loin d'être à 100 %.	fait	id8
+TAKUMI_LEADER.mlg:67	I can do this!!	J'y arrive !!	fait	id8
+TAKUMI_LEADER.mlg:68	Goooo!!	Vas-yyy !!	fait	id8
+TAKUMI_LEADER.mlg:69	Alright...	Allez...	fait	id8
+TAKUMI_LEADER.mlg:70	Alright...	Allez...	fait	id8
+TAKUMI_LEADER.mlg:71	I'm not losing...	Je ne perds pas...	fait	id8
+TAKUMI_LEADER.mlg:72	I'm faster!!	Je suis plus rapide !!	fait	id8
+TAKUMI_LEADER.mlg:73	Compared to before, I feel like the pressure has gotten a little lighter...	J'ai l'impression que la pression est un peu moins forte que d'habitude...	fait	id8
+TAKUMI_LEADER.mlg:74	It feels... strange... like I'm sitting inside a sturdy box... If it's like this, I can do it!	C'est comme si j'étais assis dans une boîte ultra résistante... C'est une sensation étrange... Mais avec ça, je peux y arriver !	fait	id8
+TAKUMI_LEADER.mlg:75	I don't know why, but I suddenly have goosebumps...!!	Je ne sais pas pourquoi, mais j'ai soudainement des frissons... !!	fait	id8
+TAKUMI_LEADER.mlg:76	I worked hard on that braking in practice... but man, he's still incredible.	J'avais bossé ce freinage en priorité à l'entraînement... Il est vraiment fort.	fait	id8
+TAKUMI_LEADER.mlg:77	There are plenty of spots where I lose out under braking...!!	Il y a des endroits où je perds carrément au freinage... !!	fait	id8
+TAKUMI_LEADER.mlg:78	He's really closing in on me...!!	Il me met de plus en plus la pression... !!	fait	id8
+TAKUMI_LEADER.mlg:79	I'm getting seriously shaken... losing my speed right when it matters most...!!	Ça me déstabilise complètement... Perdre en vitesse pile au moment crucial... !!	fait	id8
+TAKUMI_LEADER.mlg:80	I'm desperately sprinting at 100 percent... and I'm still the one being cornered...!!	Je sprinte à 100 %, à fond... et c'est moi qui suis acculé... !!	fait	id8
+TAKUMI_LEADER.mlg:81	I need to focus... It's all or nothing now.	Je dois me concentrer... Je n'ai plus d'autre choix que de tenter le tout pour le tout...	fait	id8
+TAKUMI_LEADER.mlg:82	I've got no choice but to keep running!!	Je n'ai plus qu'à rester devant !!	fait	id8
+TAKUMI_LEADER.mlg:83	Ryosuke's reading is spot on...!!	L'analyse de Ryosuke est hyper précise... !!	fait	id8
+TAKUMI_LEADER.mlg:84	I managed to pull away for now...	J'ai réussi à prendre un peu de distance pour l'instant...	fait	id8
+TAKUMI_LEADER.mlg:85	I'm starting to think racing Keisuke might be even tougher than facing you.	Je me dis que... ce serait peut-être plus dur de courir contre Keisuke que contre toi.	fait	id8
+TAKUMI_LEADER.mlg:86	A little bad condition actually helps me focus...	Des conditions un peu moins bonnes, ça aide à se concentrer...	fait	id8
+TAKUMI_LEADER.mlg:87	I don't mind a wet, slippery road... I can always tell how much I'll slide before I enter the corner... I just drive normally...	Une route mouillée et glissante, ça ne me dérange pas... Je sais toujours avant le virage à quel point ça va glisser... Je roule normalement...	fait	id8
+TAKUMI_PASSBEHIND.mlg:0	The point to make my move is... these next five consecutive hairpin turns!!	Le point d'attaque, c'est... la série de cinq épingles juste après !!	fait	id8
+TAKUMI_PASSBEHIND.mlg:1	As long as they can't see me... If I can just disappear from their sight... I've thought of a way!!	Si je ne suis pas visible... si je disparais de sa vue... j'ai trouvé une méthode !!	fait	id8
+TAKUMI_PASSBEHIND.mlg:2	As long as they can't see me... If I vanish from their sight... Time for... that move...!!	Tant qu'il ne me voit pas... si je disparais de sa vue... Allez... on sort ça... !!	fait	id8
+TAKUMI_PASSBEHIND.mlg:3	I didn't really want to do this... but the battle ends just before the corner on the bridge!!	Je n'avais pas vraiment envie de le faire... mais ça se jouera un virage avant celui du pont !!	fait	id8
+TAKUMI_PASSBEHIND.mlg:3.2	Secret move: gutter run, part 2!!	Botte secrète : le passage dans le caniveau, deuxième partie !!	fait	id8
+TAKUMI_PASSLEADER.mlg:0	This opponent is no pushover... Time for... that move...!!	C'est un adversaire coriace... Allez... on sort ça... !!	fait	id8
+TAKUMI_START.mlg:0	No intention of letting you pass, huh?	Pas envie de céder, hein...	fait	id8
+TAKUMI_START.mlg:1	I'm getting pumped... Don't let me down, Hachi-Roku...!!	Ça devient électrisant... Je compte sur toi, Hachi-Roku... !!	fait	id8
+TAKUMI_START.mlg:2	I won't hold back... 100 percent, flat-out mode...!!	Je ne vais pas me retenir... Mode plein gaz, à 100 %... !!	fait	id8
+TAKUMI_START.mlg:3	No matter who shows up... as the ace of Project D, I can't afford to lose!!	Peu importe l'adversaire... en tant qu'as du Projet D, je ne peux pas me permettre de perdre !!	fait	id8
+TAKUMI_START.mlg:4	I can't just lose easily... not with my whole team counting on me!!	Je ne peux pas perdre si facilement... pas devant toute l'équipe !	fait	id8
+TAKUMI_START.mlg:5	I want to win... I've never felt this determined before...	Je veux gagner... C'est la première fois que j'y pense aussi intensément...	fait	id8
+TAKUMI_START.mlg:6	I want to win... I've never felt this determined before... Is it because we're both driving a Hachi-Roku...?	Je veux gagner... C'est la première fois que j'y pense aussi intensément... Est-ce parce qu'en face, c'est aussi une Hachi-Roku... ?	fait	id8
+TAKUMI_START.mlg:7	I can feel it... It's coming from the entire body of the Hachi-Roku...	Je comprends... Je le ressens à travers toute la carrosserie de la Hachi-Roku...	fait	id8
+TAKUMI_START.mlg:7.2	The feel of the tires on the wet asphalt right at the edge of sliding... I can sense it as if it were in my hands. Even the amount of rainwater running over the asphalt... with this car, I feel like I can tell...	La sensation des pneus collés à l'asphalte mouillé, juste avant qu'ils glissent... je la sens comme si je l'avais en main. Même la quantité d'eau qui ruisselle sur la route... avec cette voiture, j'ai l'impression de la sentir...	fait	id8
+TAKUMI_START.mlg:8	Doing what I can on Akina... and doing it somewhere else. That's all there is to it.	Ce que je peux faire à Akina... je le fais ailleurs. C'est tout ce qu'il y a à savoir.	fait	id8
+TAKUMI_START.mlg:9	I've been hoping for another chance to race you... This time, I'm gonna win.	J'espérais pouvoir te défier à nouveau si l'occasion se présentait... Cette fois, c'est moi qui vais gagner !	fait	id8
+TAKUMI_START.mlg:10	The faster the opponent, the better... Maybe I'll be able to grasp something through that.	Plus l'adversaire est rapide, mieux c'est... C'est peut-être comme ça que je pourrai apprendre quelque chose.	fait	id8
+TAKUMI_START.mlg:11	Come on, Hachi-Roku!! You're the only one I can count on!!	Allez, Hachi-Roku !! Ton cœur est mon seul espoir !!	fait	id8
+TAKUMI_START.mlg:12	I want to become a driver who stands at the very top... someone who won't lose to anyone.	Je veux devenir un pilote qui ne perd contre personne... un pilote au sommet.	fait	id8
+TAKUMI_START.mlg:13	Of all things, an Impreza... Guess I've got no choice but to go all out.	Une Impreza, justement... Pas le choix, faut y aller.	fait	id8
+TAKUMI_START.mlg:14	An Evo, huh... I've just gotta go all out.	L'adversaire est une Lan Evo... Je n'ai plus qu'à me décider.	fait	id8
+TAKUMI_START.mlg:15	To become even faster than I am now... I'm going to overtake you!!	Pour devenir encore plus rapide... je vais te surpasser... !!	fait	id8
+TAKUMI_START.mlg:16	I've got my pride too... I'm gonna push my power to the limit and beat you!!	J'ai aussi ma fierté... Je vais tirer tout ce que j'ai pour te battre !!	fait	id8
+TAKUMI_START.mlg:17	As a member of Project D... I'm gonna drive with everything I've got.	En tant que membre du Projet D... je vais faire la meilleure course possible.	fait	id8
+TAKUMI_START.mlg:18	I can clearly... see the aura of a true pro coming from you...!! But that doesn't mean I'm gonna let you win!!	Je vois... une aura de très haut niveau émaner de toi... !! Mais ça ne veut pas dire que je vais te laisser gagner !!	fait	id8
+TAKUMI_START.mlg:19	Racing against you is such a rush... I can't help but get caught up in the excitement.	Quand je fais la course contre toi, ça me booste énormément... Je me laisse entraîner sans m'en rendre compte et l'adrénaline monte !	fait	id8
+TAKUMI_START.mlg:20	I'm about to show you something I've been dying to show you!!	Je vais maintenant te montrer ce que je voulais absolument te faire voir !!	fait	id8
+TAKUMI_START.mlg:21	I want to see just how far I can go against the top street racer...!!	Je veux voir jusqu'où je peux tenir face au meilleur pilote de rue... !!	fait	id8
+TAKUMI_START.mlg:22	Whoa... how...? That damn old man... how is this so practical and easy to use...!?	C'est dingue... Où est-ce que c'est une voiture pratique et tranquille, vieux con... !?	fait	id8
+TAKUMI_START.mlg:23	No kidding... To me, it's like a flying saucer...	Tu parles... Pour moi, c'est carrément une soucoupe volante...	fait	id8
+TAKUMI_START.mlg:24	The pros and cons of 4WD, huh... I wonder if it even has a real weakness...!?	Les avantages et défauts d'une 4WD... A-t-elle seulement un vrai point faible... !?	fait	id8
+TAKUMI_START.mlg:25	Driving an Impreza really gets me down...	Ça me fiche le moral à zéro quand je conduis l'Impreza...	fait	id8
+TAKUMI_STRIDE.mlg:0	Hyaaaa!	Yaaaah !	fait	id8
+TAKUMI_STRIDE.mlg:1	Goooo!!	Vas-yyy !!	fait	id8
+TAKUMI_STRIDE.mlg:2	Alright... I think I can do this.	Allez... avec ça, je peux y arriver.	fait	id8
+TAKUMI_STRIDE.mlg:3	I'm not losing... I'm faster!!	Je ne perds pas... Je suis plus rapide !!	fait	id8
+TAKUMI_STRIDE.mlg:4	This is it!!	C'est le moment !!	fait	id8
+TAKUMI_STRIDE.mlg:5	Alright...	Allez...	fait	id8
+TAKUMI_STRIDE.mlg:6	Alright!!	Ouais !!	fait	id8
+TAKUMI_STRIDE.mlg:7	Alright, this is it!!	C'est bon, c'est ici !!	fait	id8
+TAKUMI_STRIDE.mlg:8	Alright, I got you!!	C'est bon, je t'ai eu !!	fait	id8
+TAKUMI_STRIDE.mlg:9	I passed him... but can I win!?	Je l'ai dépassé... Est-ce que je peux gagner !?	fait	id8
+TAKUMI_STRIDE.mlg:10	Goooo!!	Vas-yyy !!	fait	id8
+TAKUMI_STRIDE.mlg:11	Yeeessss!!	Ouaaais !!	fait	id8
+TAKUMI_STRIDE.mlg:12	This is it... I'm going for it!!	C'est le moment... je le fais !	fait	id8
+TAKUMI_STRIDE.mlg:13	Yes...! I got him!!	C'est bon... Je l'ai eu !!	fait	id8
+TAKUMI_STRIDE.mlg:14	Yessssss! Let's gooooo!!	C'est çaaaaa ! Allez, en avant !!	fait	id8
+TAKUMI_STRIDE.mlg:15	Last chance!! This is my only shot!!	Dernière chance !! C'est maintenant ou jamais !!	fait	id8
+TAKUMI_STRIDE.mlg:16	Let's... gooooo!!	Allez... c'est parti !!	fait	id8
+TAKUMI_STRIDE.mlg:17	...Gooooo!!	... Vas-yyy !!	fait	id8
+TAKUMI_STRIDE.mlg:18	With me and this car right now... I'm not losing...!!	Avec moi et cette voiture en ce moment... je ne suis pas battu... !!	fait	id8
+TAKUMI_STRIDE.mlg:19	With me and the Hachi-Roku right now... we can win!!	Avec moi et la Hachi-Roku en ce moment... je peux gagner !!	fait	id8
+TAKUMI_STRIDE.mlg:20	This is... my opening!!	La brèche est... ici !!	fait	id8
+TAKUMI_STRIDE.mlg:21	This guy's weakness is... his braking!!	Le point faible de ce type... c'est le freinage !!	fait	id8
+TAKUMI_STRIDE.mlg:22	Got it!!	Je l'ai eu !!	fait	id8
+TAKUMI_STRIDE.mlg:23	Now!!	C'est maintenant !!	fait	id8
+TAKUMI_STRIDE.mlg:24	I've just gotta give it everything!! There it is!!	Je n'ai pas d'autre choix que de tenter le coup !! C'est là !!	fait	id8
+TAKUMI_STRIDE.mlg:25	By a hair!! I managed to pull ahead!!	À un cheveu !! J'ai réussi à le doubler de justesse !!	fait	id8
+TAKUMI_STRIDE.mlg:26	Nice... my body reacted on its own...!!	Bien... mon corps a réagi tout seul... !!	fait	id8
+TAKUMI_STRIDE.mlg:27	Right or left... This is it!!	À droite ou à gauche... c'est par ici !!	fait	id8
+TAKUMI_STRIDE.mlg:28	Total focus... here goes...!!	Concentration totale... c'est parti... !!	fait	id8
+TAKUMI_STRIDE.mlg:29	I did it... now I just have to shake him off!!	C'est fait... il ne me reste plus qu'à le semer !!	fait	id8
+TAKUMI_STRIDE.mlg:30	There's only one thing I'm aiming for... I see it!!	Je n'ai qu'un seul objectif... Je l'ai vu !!	fait	id8
+TAKUMI_TAKEN.mlg:0	Incredible...	C'est... incroyable.	fait	id8
+TAKUMI_TAKEN.mlg:1	Gah! What the hell was that...!?	C'est quoi ce bordel... ?!	fait	id8
+TAKUMI_TAKEN.mlg:2	When we scraped past each other... that was a huge impact!!	Quand on s'est croisés... j'ai ressenti un sacré impact !!	fait	id8
+TAKUMI_TAKEN.mlg:3	Damn it, I can't get any grip on these tires!!	Merde, les pneus ne mordent pas !!	fait	id8
+TAKUMI_TAKEN.mlg:4	Damn!!	Zut !!	fait	id8
+TAKUMI_TAKEN.mlg:5	Damn...!! Not here...!?	Zut... !! Pas à cet endroit... !?	fait	id8
+TAKUMI_TAKEN.mlg:6	Ngh, no good!?	Grrr, c'est raté ?!	fait	id8
+TAKUMI_TAKEN.mlg:7	Damn, so fast!!	Putain, il est trop rapide !!	fait	id8
+TAKUMI_TAKEN.mlg:8	Damn, he's fast!!	Merde, il est trop rapide !!	fait	id8
+TAKUMI_TAKEN.mlg:9	Tch, I can't catch up!!	Tch, je n'arrive pas à le rattraper !!	fait	id8
+TAKUMI_TAKEN.mlg:10	I've... been beaten...!!	Je me suis fait... avoir... !!	fait	id8
+TAKUMI_TAKEN.mlg:11	Whoa... what was that...!?	Wha... c'était quoi ça... !?	fait	id8
+TAKUMI_TAKEN.mlg:12	What the...!?	C'est quoi ça... !?	fait	id8
+TAKUMI_TAKEN.mlg:13	He passed me... No way, how is that even possible!?	Il m'a dépassé... C'est pas possible, quoi !?	fait	id8
+TAKUMI_TAKEN.mlg:14	I can't hold it back any longer...!!	Je ne peux plus le contenir... !!	fait	id8
+TAKUMI_TAKEN.mlg:15	I... got beat...!!	Je me suis fait... avoir... !!	fait	id8
+TAKUMI_TAKEN.mlg:16	So fast... No way... Is he really this fast!?	Trop rapide... C'est pas possible... Il est aussi rapide que ça !?	fait	id8
+TAKUMI_TAKEN.mlg:17	He's gotten faster than before...!!	Il est plus rapide qu'avant... !!	fait	id8
+TAKUMI_TAKEN.mlg:18	This is on a whole different level from last time...!!	C'est d'un tout autre niveau que la dernière fois... !!	fait	id8
+TAKUMI_TAKEN.mlg:19	Damn... so fast...!!	Merde... il est trop rapide... !!	fait	id8
+TAKUMI_TAKEN.mlg:20	I couldn't see him... He passed me in the blink of an eye...!?	Je n'ai rien vu... Il m'a dépassé en un instant... !?	fait	id8
+TAKUMI_TAKEN.mlg:21	No way... I can't see the bottom of this guy's skill...!!	C'est pas vrai... Je n'arrive pas à voir la limite de son talent... !!	fait	id8
+TAKUMI_TAKEN.mlg:22	!! I blew it...!!	... !! J'ai foiré... !!	fait	id8
+TAKUMI_TAKEN.mlg:23	I... can't keep up...!!	Je n'arrive... pas à le suivre... !!	fait	id8
+TAKUMI_TAKEN.mlg:24	Damn...!!	Zut... !!	fait	id8
+TAKUMI_TAKEN.mlg:25	No way!! He passed me so easily!!	C'est pas possible !! Il m'a dépassé sans effort !!	fait	id8
+TAKUMI_TAKEN.mlg:26	No way...	C'est pas vrai...	fait	id8
+TAKUMI_TAKEN.mlg:27	Damn... is it no good!?	Merde... c'est pas possible !?	fait	id8
+TAKUMI_TAKEN.mlg:28	This is bad... I'm cornered!!	C'est... la cata... !! Je suis dos au mur !!	fait	id8
+TAKUMI_TAKEN.mlg:29	I've been beaten... and the finish line was right there...!!	Je me suis fait avoir... Pourtant la ligne d'arrivée est si proche... !!	fait	id8
+TAKUMI_TAKEN.mlg:30	I can't believe... I got passed at the very last second...!!	Se faire doubler... juste à la toute fin... !!	fait	id8
+TAKUMI_TAKEN.mlg:31	Damn it! I can't get any grip on these tires!!	Merde, je n'arrive pas à accrocher les pneus !!	fait	id8
+TAKUMI_TAKEN.mlg:32	Damn... my tires are at their limit...!!	Merde... mes pneus sont déjà à la limite... !!	fait	id8
+TAKUMI_TAKEN.mlg:33	I'm in shock... to be overtaken by my own technique...!?	C'est un choc... Se faire doubler par ma propre technique... !?	fait	id8
+TAKUMI_TAKEN.mlg:34	Not here!? I'm not kidding!!	Ici !? C'est pas une blague !!	fait	id8
+TAKUMI_TAKEN.mlg:35	I can't believe this!! What the hell was that!?	C'est pas possible !! C'est quoi ce truc !?	fait	id8
+TAKUMI_TAKEN.mlg:36	He's too fast!! Damn it...!!	Le rythme est trop rapide !! Merde... !!	fait	id8
+TAKUMI_TAKEN.mlg:37	I don't want to lose... but I'm gonna lose!!	Je ne veux pas perdre, mais... je vais perdre !!	fait	id8
+TAKUMI_TAKEN.mlg:38	Whoa... what was that!? No way...!!	C'est dingue... C'est quoi ça !? C'est pas possible... !!	fait	id8

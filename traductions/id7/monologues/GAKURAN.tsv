@@ -1,0 +1,65 @@
+id	en	fr	statut	note
+GAKURAN_BEHIND.mlg:0	What's so great about going out just to drive?	Quel intérêt de sortir juste pour rouler ?	fait	tr
+GAKURAN_BEHIND.mlg:1	I'll try that thing Dad taught me the other day...	Je vais tenter le truc que papa m'a appris l'autre jour...	fait	tr
+GAKURAN_BEHIND.mlg:2	Wait... that's it... I can still do that!!	Attends... mais oui... il me reste ce coup-là !!	fait	tr
+GAKURAN_BEHIND.mlg:3	Uh... I think I'm... getting kinda tired...?	Euh... je crois que... je commence à fatiguer...	fait	tr
+GAKURAN_BEHIND.mlg:4	Hmm...	Hmm...	fait	tr
+GAKURAN_BEHIND.mlg:5	He's... he's insanely good...	Il est trop, trop fort...	fait	id8
+GAKURAN_BEHIND.mlg:6	I wonder if Dad could beat this guy.	Papa arriverait à battre ce type ?	fait	tr
+GAKURAN_BEHIND.mlg:7	That's truly amazing... To be so inspired just by watching someone else drive...	C'est vraiment incroyable... Être stimulé en regardant quelqu'un d'autre conduire...	fait	id8
+GAKURAN_BEHIND.mlg:8	I guess the world's full of fast drivers...	Des gens rapides, il y en a plein, en fait...	fait	tr
+GAKURAN_BEHIND.mlg:9	Come on... that kills all my hopes and dreams.	Pfff... adieu les rêves et l'espoir...	fait	tr
+GAKURAN_BEHIND.mlg:10	So that's how it is...	Ah, c'est comme ça...	fait	id8
+GAKURAN_BEHIND.mlg:11	Incredible... so good...	C'est incroyable... Il est trop fort...	fait	id8
+GAKURAN_BEHIND.mlg:12	That's insane... Can I make it too!?	C'est trop dingue... Je peux y arriver moi aussi !?	fait	id8
+GAKURAN_BEHIND.mlg:13	The outside is wide open...!! Time for... that move...!!	L'extérieur est grand ouvert... !! Allez... ce truc... !!	fait	id8
+GAKURAN_BEHIND.mlg:14	It's no use... that car is faster...	C'est pas possible... sa voiture est plus rapide...	fait	id8
+GAKURAN_BEHIND.mlg:15	I can't close the gap... he's pulling away from me.	Je n'arrive pas à le rattraper... Il s'éloigne de plus en plus.	fait	id8
+GAKURAN_BEHIND.mlg:16	So fast...!!	Il est trop rapide... !!	fait	id8
+GAKURAN_BEHIND.mlg:17	Gah!!	Grrr !!	fait	id8
+GAKURAN_BEHIND.mlg:18	Ugh...!	Argh... !	fait	id8
+GAKURAN_BEHIND.mlg:19	Tch!!	Tch !!	fait	id8
+GAKURAN_BEHIND.mlg:20	Ngh... ugh...!!	Nngh... !!	fait	id8
+GAKURAN_BEHIND.mlg:21	So fast...	Trop rapide...	fait	id8
+GAKURAN_BEHIND.mlg:22	Damn it...	Merde...	fait	id8
+GAKURAN_LEADER.mlg:0	Can I keep this up...?	Je vais pouvoir tenir comme ça... ?	fait	tr
+GAKURAN_LEADER.mlg:1	He's just like Dad... so much it's annoying...	On dirait papa... c'en est même agaçant...	fait	tr
+GAKURAN_LEADER.mlg:2	I don't drive because I like it... I'm just stuck helping with the family shop...	Je ne roule pas par plaisir... Je donne un coup de main à la boutique, c'est tout...	fait	tr
+GAKURAN_LEADER.mlg:3	There's nothing fun about it.	Ça n'a rien d'amusant.	fait	tr
+GAKURAN_LEADER.mlg:4	Then I'll use that trick Dad taught me and shake you off, no matter what...!!	Puisque c'est ça, je vais te semer avec la technique de papa, coûte que coûte... !!	fait	tr
+GAKURAN_LEADER.mlg:5	What a drag. I wanna get home...	Quelle corvée. Je veux rentrer...	fait	tr
+GAKURAN_LEADER.mlg:6	The tires slipped...	Les pneus ont glissé...	fait	tr
+GAKURAN_LEADER.mlg:7	Hmm...	Hmm...	fait	id8
+GAKURAN_LEADER.mlg:8	I'll quit going flat out. About 90 percent is enough...	J'arrête d'être à fond. 90 pour cent, ça suffira...	fait	tr
+GAKURAN_LEADER.mlg:9	I guess I did something a little unfortunate.	J'ai peut-être été un peu dur avec lui...	fait	id8
+GAKURAN_LEADER.mlg:10	Drifting without the cup is so easy, it's putting me to sleep...	Drifter sans le gobelet, c'est si facile que ça m'endort...	fait	tr
+GAKURAN_LEADER.mlg:11	This is so boring...	Qu'est-ce que je m'ennuie...	fait	tr
+GAKURAN_LEADER.mlg:12	I don't get it... All I think about is getting home sooner.	Je ne comprends pas... Moi, je ne pense qu'à rentrer plus vite.	fait	tr
+GAKURAN_LEADER.mlg:13	Haah...	Haaa...	fait	tr
+GAKURAN_LEADER.mlg:14	Yeah, this is no fun...	Non, vraiment, ce n'est pas drôle...	fait	tr
+GAKURAN_LEADER.mlg:15	This opponent... is pretty fast.	L'adversaire... est plutôt rapide.	fait	id8
+GAKURAN_LEADER.mlg:16	I can't shake him...	Je n'arrive pas à le semer...	fait	id8
+GAKURAN_LEADER.mlg:17	Is it faster... to turn the wheel as little as possible...!?	On va plus vite... en braquant le moins possible... !?	fait	tr
+GAKURAN_LEADER.mlg:18	They're not as fast as I thought.	Ce n'est pas un adversaire aussi rapide que je le pensais.	fait	id8
+GAKURAN_LEADER.mlg:19	Maybe I went a little too hard...	J'ai peut-être un peu trop forcé...	fait	id8
+GAKURAN_LEADER.mlg:20	Incredible...	C'est... incroyable.	fait	id8
+GAKURAN_START.mlg:0	Driving a car isn't fun at all...	Conduire, ça n'a vraiment rien d'amusant...	fait	tr
+GAKURAN_START.mlg:1	Helping with work is just... so boring.	Aider au boulot... c'est d'un ennui...	fait	tr
+GAKURAN_START.mlg:2	I'm only here because Dad told me to come... I don't belong here, so I'm going home.	Je suis là parce que papa me l'a demandé... Je n'ai rien à faire ici, je rentre.	fait	tr
+GAKURAN_START.mlg:3	Perfect. Dad's out, and the car's right here...	Parfait. Papa n'est pas là, et la voiture est dispo...	fait	tr
+GAKURAN_STRIDE.mlg:0	Alright...	Allez...	fait	id8
+GAKURAN_STRIDE.mlg:1	Better get going...	Bon, j'y vais...	fait	tr
+GAKURAN_STRIDE.mlg:2	So boring...	C'est nul...	fait	tr
+GAKURAN_STRIDE.mlg:3	That was close...	C'est dangereux, ça...	fait	tr
+GAKURAN_STRIDE.mlg:4	Oh... it's open ahead...	Ah... la voie est libre...	fait	tr
+GAKURAN_STRIDE.mlg:5	Alright... I think I can do this.	Allez... avec ça, je peux y arriver.	fait	id8
+GAKURAN_TAKEN.mlg:0	This is getting on my nerves...	Ça commence à m'énerver...	fait	tr
+GAKURAN_TAKEN.mlg:1	Whoa... what was that...!?	Ouah... c'était quoi, ça... !?	fait	tr
+GAKURAN_TAKEN.mlg:2	What is that...!?	C'est quoi, ça... !?	fait	tr
+GAKURAN_TAKEN.mlg:3	Sorry... Dad...	Pardon... papa...	fait	tr
+GAKURAN_TAKEN.mlg:4	No way...!!	C'est pas possible... !!	fait	tr
+GAKURAN_TAKEN.mlg:5	Gah! What the hell was that...!?	C'est quoi ce bordel... ?!	fait	id8
+GAKURAN_TAKEN.mlg:6	He passed me... No way, how is that even possible!?	Il m'a dépassé... C'est pas possible, quoi !?	fait	id8
+GAKURAN_TAKEN.mlg:7	I... got beat...!!	Je me suis fait... avoir... !!	fait	id8
+GAKURAN_TAKEN.mlg:8	I couldn't see him... He passed me in the blink of an eye...!?	Je n'ai rien vu... Il m'a dépassé en un instant... !?	fait	id8
+GAKURAN_TAKEN.mlg:9	No way...	C'est pas vrai...	fait	id8

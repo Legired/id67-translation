@@ -1,0 +1,251 @@
+id	en	fr	statut	note
+9d1fc0			ignorer	tr
+9d1ff4			ignorer	tr
+9d200c			ignorer	tr
+9d204c			ignorer	tr
+9d2074			ignorer	tr
+9d20a8			ignorer	tr
+9d20d0			ignorer	tr
+9d20f0			ignorer	tr
+9d2108			ignorer	tr
+9d2138			ignorer	tr
+9d2158			ignorer	tr
+9d2170			ignorer	tr
+9d2198			ignorer	tr
+9d21d0			ignorer	tr
+9d21f8			ignorer	tr
+9d2230			ignorer	tr
+9d2258			ignorer	tr
+9d2290			ignorer	tr
+9d22b8			ignorer	tr
+9d22f0			ignorer	tr
+9d2318			ignorer	tr
+9d2338			ignorer	tr
+9d234c			ignorer	tr
+9d2374			ignorer	tr
+9d23a8			ignorer	tr
+9d23d0			ignorer	tr
+9d2404			ignorer	tr
+9d242c			ignorer	tr
+9d2464			ignorer	tr
+9d3f40			ignorer	id8
+9d3f64			ignorer	id8
+9d3f84			ignorer	id8
+9d3fac			ignorer	id8
+9d3fd4			ignorer	id8
+9d3ffc			ignorer	id8
+9d4018			ignorer	id8
+9d4044			ignorer	id8
+9d4070			ignorer	id8
+9d40b8			ignorer	id8
+9d4104			ignorer	id8
+9d4744			ignorer	id8
+9d533c			ignorer	id8
+9d57b4	Missing resource (%s).	Ressource manquante (%s).	fait	id8
+9d5c60	Sports catalyst	Catalyseur sport	fait	id8
+9d5c70	Sports catalyst owned	Catalyseur sport possede	fait	id8
+9d5c84	Sports catalyst	Catalyseur sport	fait	id8
+9d5c94	Sports catalyst owned	Catalyseur sport possede	fait	id8
+9d62b8	Sapporo	Sapporo	fait	id8
+9d62c0	Hakodate	Hakodate	fait	id8
+9d62c8	Asahikawa	Asahikawa	fait	id8
+9d62d0	Muroran	Muroran	fait	id8
+9d62d8	Kushiro	Kushiro	fait	id8
+9d62e0	Obihiro	Obihiro	fait	id8
+9d62e8	Kitami	Kitami	fait	id8
+9d62f0	Aomori	Aomori	fait	id8
+9d62f8	Hachinohe	Hachinohe	fait	id8
+9d6300	Iwate	Iwate	fait	id8
+9d6308	Miyagi	Miyagi	fait	id8
+9d6310	Sendai	Sendai	fait	id8
+9d6318	Fukushima	Fukushima	fait	id8
+9d6320	Iwaki	Iwaki	fait	id8
+9d6328	Aizu	Aizu	fait	id8
+9d6330	Yamagata	Yamagata	fait	id8
+9d6338	Shonai	Shonai	fait	id8
+9d6340	Akita	Akita	fait	id8
+9d6348	Mito	Mito	fait	id8
+9d6350	Tsuchiura	Tsuchiura	fait	id8
+9d6358	Tsukuba	Tsukuba	fait	id8
+9d6360	Tochigi	Tochigi	fait	id8
+9d6368	Utsunomiya	Utsunomiya	fait	id8
+9d6370	Tochigi	Tochigi	fait	id8
+9d6378	Nasu	Nasu	fait	id8
+9d6380	Gunma	Gunma	fait	id8
+9d6388	Takasaki	Takasaki	fait	id8
+9d6390	Chiba	Chiba	fait	id8
+9d6398	Noda	Noda	fait	id8
+9d63a0	Narashino	Narashino	fait	id8
+9d63a8	Sodegaura	Sodegaura	fait	id8
+9d63b0	Narita	Narita	fait	id8
+9d63bc	Omiya	Omiya	fait	id8
+9d63c4	Kumagaya	Kumagaya	fait	id8
+9d63cc	Kasukabe	Kasukabe	fait	id8
+9d63d4	Tokorozawa	Tokorozawa	fait	id8
+9d63dc	Kawagoe	Kawagoe	fait	id8
+9d63e4	Shinagawa	Shinagawa	fait	id8
+9d63ec	Adachi	Adachi	fait	id8
+9d63f4	Nerima	Nerima	fait	id8
+9d63fc	Tama	Tama	fait	id8
+9d6404	Hachioji	Hachioji	fait	id8
+9d640c	Yokohama	Yokohama	fait	id8
+9d6414	Kawasaki	Kawasaki	fait	id8
+9d641c	Sagami	Sagami	fait	id8
+9d6424	Shonan	Shonan	fait	id8
+9d642c	Yamanashi	Yamanashi	fait	id8
+9d6434	Niigata	Niigata	fait	id8
+9d643c	Nagaoka	Nagaoka	fait	id8
+9d6444	Nagano	Nagano	fait	id8
+9d644c	Matsumoto	Matsumoto	fait	id8
+9d6454	Suwa	Suwa	fait	id8
+9d645c	Toyama	Toyama	fait	id8
+9d6464	Ishikawa	Ishikawa	fait	id8
+9d646c	Kanazawa	Kanazawa	fait	id8
+9d6474	Nagoya	Nagoya	fait	id8
+9d647c	Mikawa	Mikawa	fait	id8
+9d6484	Owari Komaki	Owari Komaki	fait	id8
+9d6490	Toyohashi	Toyohashi	fait	id8
+9d6498	Toyota	Toyota	fait	id8
+9d64a0	Okazaki	Okazaki	fait	id8
+9d64a8	Ichinomiya	Ichinomiya	fait	id8
+9d64b0	Shizuoka	Shizuoka	fait	id8
+9d64b8	Numazu	Numazu	fait	id8
+9d64c0	Hamamatsu	Hamamatsu	fait	id8
+9d64c8	Izu	Izu	fait	id8
+9d64d0	Gifu	Gifu	fait	id8
+9d64d8	Hida	Hida	fait	id8
+9d64e0	Mie	Mie	fait	id8
+9d64e8	Suzuka	Suzuka	fait	id8
+9d64f0	Fukui	Fukui	fait	id8
+9d64f8	Osaka	Osaka	fait	id8
+9d6500	Naniwa	Naniwa	fait	id8
+9d6508	Izumi	Izumi	fait	id8
+9d6514	Kyoto	Kyoto	fait	id8
+9d651c	Nara	Nara	fait	id8
+9d6524	Shiga	Shiga	fait	id8
+9d652c	Wakayama	Wakayama	fait	id8
+9d6534	Kobe	Kobe	fait	id8
+9d653c	Himeji	Himeji	fait	id8
+9d6544	Hiroshima	Hiroshima	fait	id8
+9d654c	Fukuyama	Fukuyama	fait	id8
+9d6554	Tottori	Tottori	fait	id8
+9d655c	Shimane	Shimane	fait	id8
+9d6564	Okayama	Okayama	fait	id8
+9d656c	Kurashiki	Kurashiki	fait	id8
+9d6574	Yamaguchi	Yamaguchi	fait	id8
+9d657c	Shimonoseki	Shimonoseki	fait	id8
+9d6584	Tokushima	Tokushima	fait	id8
+9d658c	Kagawa	Kagawa	fait	id8
+9d6594	Ehime	Ehime	fait	id8
+9d659c	Kochi	Kochi	fait	id8
+9d65a4	Fukuoka	Fukuoka	fait	id8
+9d65ac	Kitakyushu	Kitakyushu	fait	id8
+9d65b4	Chikuho	Chikuho	fait	id8
+9d65bc	Kurume	Kurume	fait	id8
+9d65c4	Saga	Saga	fait	id8
+9d65cc	Nagasaki	Nagasaki	fait	id8
+9d65d4	Sasebo	Sasebo	fait	id8
+9d65dc	Kumamoto	Kumamoto	fait	id8
+9d65e4	Oita	Oita	fait	id8
+9d65ec	Miyazaki	Miyazaki	fait	id8
+9d65f4	Kagoshima	Kagoshima	fait	id8
+9d65fc	Okinawa	Okinawa	fait	id8
+9d6604	Mount Fuji	Mount Fuji	fait	id8
+9d67a0			ignorer	id8
+9d7e9c	Init. D	Init. D	fait	copie en ligne : 7 lettres max
+9d7ea4	Offline	Hors ligne	fait	id8
+9d9c4c			ignorer	tr
+9ded30			ignorer	tr
+9eaee4	Peaky	Nerveux	fait	id8
+9eaef0	Balance	Equilibre	fait	id8
+9eaefc	Stability	Stabilite	fait	id8
+9eaf0c	Mild	Doux	fait	id8
+9eaf18			ignorer	tr
+9eaf20			ignorer	tr
+9eaf28			ignorer	tr
+9eaf30			ignorer	tr
+9ed46c	Player	Joueur	fait	id8
+9effc8			ignorer	id8
+9f0020			ignorer	id8
+9f0050			ignorer	id8
+9f00a8			ignorer	id8
+9f00e0			ignorer	id8
+9f0110			ignorer	id8
+9f0138			ignorer	id8
+9f0168			ignorer	id8
+9f019c			ignorer	id8
+9f01fc			ignorer	id8
+9f15d8			ignorer	id8
+9f1610			ignorer	id8
+9f2d70			ignorer	id8
+9f2d7c			ignorer	id8
+9f2db8			ignorer	id8
+9f2dd8			ignorer	id8
+9f2dfc			ignorer	id8
+9f2e74			ignorer	id8
+9f2e90			ignorer	id8
+9f2eec			ignorer	id8
+9f50d0	Yellow	Jaune	fait	id8
+9f50f4			ignorer	id8
+9f5b6c	Regional Qualifier	Qualif. regionale	fait	id8
+9f5b78			ignorer	id8
+9f6e78	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
+9f7188			ignorer	id8
+9f7498			ignorer	id8
+9f75a0			ignorer	id8
+9f86e0	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	fait	id8
+9f8718	Fake Project D	Faux Projet D	fait	id8
+9f873c	Sunny	Sec	fait	id8
+9f8754	Sunny	Sec	fait	id8
+9f876c	Akina %s Snow	Akina %s neige	fait	tr
+9f8778	Tsukuba %s Snow	Tsukuba %s neige	fait	tr
+9f8784	Tsuchisaka %s Snow	Tsuchisaka %s neige	fait	tr
+9f8790	Fake Project D	Faux Projet D	fait	id8
+9f87b8			ignorer	tr
+9f87f4	Store Battle	Duel en salle	fait	tr
+9f8810	Store %5d wins	Salle %5d vict.	fait	tr
+9f881c	Event	Evenement	fait	tr
+9f8840	Score %5d	Score %5d	fait	id8
+9f8858	Awakening	Eveil	fait	id8
+9f8874	Score %5d.	Score %5d.	fait	tr
+9f8880	Score %5d.	Score %5d.	fait	tr
+9fa4fc	Silver: Gold	Argent : or	fait	id8
+9fa504	Gold: Silver	Or : argent	fait	id8
+9fac20			ignorer	id8
+9fac3c			ignorer	id8
+9fac54			ignorer	id8
+9fb25c			ignorer	id8
+9fb26c			ignorer	id8
+9fb284			ignorer	id8
+9fb294			ignorer	id8
+9fb2a4			ignorer	id8
+9fb2bc			ignorer	id8
+9fb2cc			ignorer	id8
+9fb2dc			ignorer	id8
+9fb2f4			ignorer	id8
+a00408	Offline	Hors ligne	fait	id8
+a00418	Offline	Hors ligne	fait	id8
+a00428	Unknown	Inconnu	fait	id8
+a00434			ignorer	id8
+a00440			ignorer	id8
+a0044c	Unknown	Inconnu	fait	id8
+a010a8	Initial D	Initial D	fait	id8
+a03a20			ignorer	id8
+a0ae00			ignorer	id8
+a0ae58			ignorer	id8
+a0af28			ignorer	id8
+a0b768			ignorer	id8
+a0c438			ignorer	id8
+a0dd20			ignorer	id8
+a0e788	Malaysia	Malaisie	fait	id8
+a0e794	$x[18]Malaysia$x	$x[18]Malaisie$x	fait	tr
+a0e7a8	Singapore	Singapour	fait	id8
+a0e7b8	$x[17]Singapore$x	$x[17]Singapour$x	fait	tr
+a0e7d0	Malaysia	Malaisie	fait	id8
+a0e7dc	$x[18]Malaysia$x	$x[18]Malaisie$x	fait	tr
+a0e7f0	Singapore	Singapour	fait	id8
+a0e800	$x[17]Singapore$x	$x[17]Singapour$x	fait	tr
+a0e818	National	National	fait	id8
+a0e914			ignorer	tr
+a0f628	Car 3	Auto 3	fait	tr
+a0f630	Car 2	Voiture 2	fait	id8

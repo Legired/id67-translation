@@ -1,0 +1,251 @@
+id	en	fr	statut	note
+a7d430			ignorer	id8
+a7d474			ignorer	id8
+a7d690	None	Aucun	fait	id8
+a7d698	Bronze	Bronze	fait	id8
+a7d6a4	Silver	Argent	fait	id8
+a7d6b0	Gold	Or	fait	id8
+a7d6bc	Platinum	Platine	fait	id8
+a7d6c8	Specialist	Specialiste	fait	id8
+a7d730			ignorer	id8
+a7d738	No	Non	fait	id8
+a7d8a0	Player 1	Joueur 1	fait	id8
+a7d8b0	Player 2	Joueur 2	fait	id8
+a7da2c			ignorer	id8
+a7de44	%3d cleared %s	%3d termine %s	fait	id8
+a7de50			ignorer	id8
+a7de68			ignorer	id8
+a7e100			ignorer	tr
+a7e5e4	On	Oui	fait	id8
+a7e5ec	Off	Non	fait	id8
+a7e8b8	Ending	Fin	fait	id8
+a7ebec	%s %s & %s [%c] Pro D	%s %s & %s [%c] Pro D	fait	id8
+a7eda4	Uphill	Montee	fait	id8
+a7edac	Downhill	Descente	fait	id8
+a7fffc	Yes	Oui	fait	id8
+a80004	No	Non	fait	id8
+a8000c	Mode Select	Choix du mode	fait	id8
+a80238			ignorer	id8
+a8027c			ignorer	id8
+a802c0			ignorer	id8
+a80308			ignorer	id8
+a8034c			ignorer	id8
+a80384			ignorer	id8
+a803c0			ignorer	id8
+a803f4			ignorer	id8
+a8042c			ignorer	id8
+a80468			ignorer	id8
+a804b0			ignorer	id8
+a804f0			ignorer	id8
+a80530			ignorer	id8
+a80580			ignorer	id8
+a805b4			ignorer	id8
+a80674			ignorer	id8
+a806ac	Yes	Oui	fait	id8
+a806b4	No	Non	fait	id8
+a80848	Downhill	Descente	fait	id8
+a80850	Uphill	Montee	fait	id8
+a80860	National	National	fait	id8
+a80868	Store	Salle	fait	id8
+a809e4			ignorer	id8
+a80a0c	National Tag	Duo national	fait	id8
+a80a20	Store Tag	Duo en salle	fait	id8
+a80a34	National Tag	Duo national	fait	id8
+a80ad8			ignorer	id8
+a80af8	Uphill	Montee	fait	id8
+a80b00	Downhill	Descente	fait	id8
+a80b20	Downhill	Descente	fait	id8
+a80b28	Uphill	Montee	fait	id8
+a80b98	National Tag	Duo national	fait	id8
+a80bac	Store Tag	Duo en salle	fait	id8
+a80bc0	National Tag	Duo national	fait	id8
+a80bd4			ignorer	id8
+a80c90	National	National	fait	id8
+a80c98	Store	Salle	fait	id8
+a811f8	On	Oui	fait	id8
+a81200	Off	Non	fait	id8
+a81378	Win	Gagne	fait	id8
+a81380	Loss	Perdu	fait	id8
+a81388			ignorer	id8
+a8146c	Win	Gagne	fait	id8
+a81474	Loss	Perdu	fait	id8
+a8147c			ignorer	id8
+a81aac			ignorer	id8
+a81ab4	No	Non	fait	id8
+a83454			ignorer	id8
+a83660	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
+a83828			ignorer	id8
+a8384c			ignorer	id8
+a8385c			ignorer	id8
+a83868			ignorer	id8
+a83874			ignorer	id8
+a8388c			ignorer	id8
+a838a4			ignorer	id8
+a838b8			ignorer	id8
+a838c8			ignorer	id8
+a838d8			ignorer	id8
+a838e8			ignorer	id8
+a838f8			ignorer	id8
+a83908			ignorer	id8
+a83918			ignorer	id8
+a83928			ignorer	id8
+a83938			ignorer	id8
+a83944			ignorer	id8
+a83950			ignorer	id8
+a847d4	* Tune *	* Preparation *	fait	id8
+a84820	* Legend of the Streets *	* Legende des routes *	fait	id8
+a84888	* Kanto Project *	* Projet Kanto *	fait	id8
+a84944	* National Tag *	* Duo national *	fait	id8
+a849ac	* National Battle *	* Duel national *	fait	id8
+a84a08	* Store Battle *	* Duel en salle *	fait	id8
+a84a84	* Newcomer *	* Newcomer *	fait	id8
+a84da4			ignorer	tr
+a851e4	Sapporo	Sapporo	fait	id8
+a85224			ignorer	id8
+a856ec			ignorer	id8
+a85708			ignorer	id8
+a85728			ignorer	id8
+a8575c			ignorer	id8
+a857a4			ignorer	id8
+a857c4			ignorer	id8
+a85bfc			ignorer	id8
+a865cc			ignorer	id8
+a86b14			ignorer	id8
+a86b2c			ignorer	id8
+a86b90			ignorer	id8
+a86be0			ignorer	id8
+a86eb0			ignorer	id8
+a86ed4			ignorer	id8
+a86efc			ignorer	id8
+a86f28			ignorer	id8
+a86f48			ignorer	id8
+a86f6c			ignorer	id8
+a86f90			ignorer	id8
+a86fbc			ignorer	id8
+a86fdc			ignorer	id8
+a87010			ignorer	id8
+a87048			ignorer	id8
+a8730c	Mild	Doux	fait	id8
+a87318	Stability	Stabilite	fait	id8
+a87328	Balance	Equilibre	fait	id8
+a87334	Peaky	Nerveux	fait	id8
+a87340			ignorer	id8
+a87354	Skip	Passer	fait	id8
+a8737c	Buy new	Nouvel achat	fait	id8
+a87588			ignorer	id8
+a875a4			ignorer	id8
+a875c0			ignorer	id8
+a878b4			ignorer	id8
+a87924	Don't change	Ne pas changer	fait	id8
+a879b8	%d/%d/%d (%s)	%d/%d/%d (%s)	fait	id8
+a879d4			ignorer	id8
+a87a00			ignorer	id8
+a87a90			ignorer	id8
+a87aa8			ignorer	id8
+a87ac4			ignorer	id8
+a87ae0			ignorer	id8
+a87afc			ignorer	id8
+a87b2c			ignorer	id8
+a87b40			ignorer	id8
+a88420			ignorer	id8
+a88b14			ignorer	id8
+a88ee8			ignorer	id8
+a88f4c			ignorer	id8
+a88f9c			ignorer	id8
+a88fe8			ignorer	id8
+a89030			ignorer	id8
+a89058			ignorer	id8
+a890a4			ignorer	id8
+a890d4			ignorer	id8
+a890e8			ignorer	id8
+a890f4			ignorer	id8
+a8a500	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
+a8a520	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
+a8a610			ignorer	tr
+a8a780			ignorer	id8
+a8a804	Ejecting card	Ejection de la carte	fait	id8
+a8a818	Please wait	Veuillez patienter	fait	id8
+a8a830	No card inserted	Aucune carte inseree	fait	id8
+a8a84c	Please insert your card	Veuillez inserer votre carte	fait	id8
+a8a868			ignorer	id8
+a8a884	Please wait	Veuillez patienter	fait	id8
+a8a89c			ignorer	id8
+a8a8bc	Please wait	Veuillez patienter	fait	id8
+a8a8d4	Writing...	Ecriture en cours...	fait	id8
+a8a8e4	Please wait	Veuillez patienter	fait	id8
+a8a8fc			ignorer	id8
+a8ab44			ignorer	id8
+a8ab50			ignorer	id8
+a8ab5c			ignorer	id8
+a8ab80			ignorer	id8
+a8abd4			ignorer	id8
+a8ac10			ignorer	id8
+a8ac68			ignorer	id8
+a8ac90			ignorer	id8
+a8acb4			ignorer	id8
+a8acd8			ignorer	id8
+a8ad08			ignorer	id8
+a8ad38			ignorer	id8
+a8ad60			ignorer	id8
+a8adb8			ignorer	id8
+a8ae10			ignorer	id8
+a8ae68			ignorer	id8
+a8aec0			ignorer	id8
+a8aef4			ignorer	id8
+a8af34			ignorer	id8
+a8af70			ignorer	id8
+a8b348			ignorer	id8
+a8b350			ignorer	id8
+a8b358			ignorer	id8
+a8b36c			ignorer	id8
+a8b37c			ignorer	id8
+a8b3e4			ignorer	id8
+a8b3f4	Please wait	Veuillez patienter	fait	id8
+a8b424			ignorer	id8
+a8b438			ignorer	id8
+a8b48c			ignorer	id8
+a8b4b0			ignorer	id8
+a8b4e8			ignorer	id8
+a8b518			ignorer	id8
+a8b558			ignorer	id8
+a8b5a8			ignorer	id8
+a8b650	Yellow	Jaune	fait	id8
+a8b65c	Green	Vert	fait	id8
+a8b668	Blue	Bleu	fait	id8
+a8b670	Rainbow	Arc-en-ciel	fait	id8
+a8b67c	Normal	Normal	fait	id8
+a8b684	Inferno	Fournaise	fait	id8
+a8b68c	Whirlwind	Tourbillon	fait	id8
+a8b694	Lightning	Foudre	fait	id8
+a8b69c	Malice	Malefice	fait	id8
+a8b6a4	Overlord	Souverain	fait	id8
+a8b6ac	Soaring	Envol	fait	id8
+a8b728			ignorer	id8
+a8b778			ignorer	id8
+a8b79c			ignorer	id8
+a8b7c8			ignorer	id8
+a8b7f0			ignorer	id8
+a8b894			ignorer	id8
+a8b8bc			ignorer	id8
+a8b8ec			ignorer	id8
+a8bcd0			ignorer	id8
+a8bd00			ignorer	id8
+a8bd14			ignorer	id8
+a8bd60			ignorer	id8
+a8bd74			ignorer	id8
+a8c23c			ignorer	id8
+a8c258			ignorer	id8
+a8c260			ignorer	id8
+a8c26c			ignorer	id8
+a8c278	Tsuchisaka Snow	Tsuchisaka neige	fait	tr
+a8c290	Tsukuba Snow	Tsukuba neige	fait	tr
+a8c29c			ignorer	id8
+a8c620			ignorer	id8
+a8c660			ignorer	id8
+a8c89c	L.Akina	L.Akina	fait	id8
+a8c8a4	Myogi	Myogi	fait	id8
+a8c8ac	Akagi	Akagi	fait	id8
+a8c8b4	Akina	Akina	fait	id8
+a8c8bc	Iroha	Iroha	fait	id8
+a8c8c8	Tsukuba	Tsukuba	fait	id8
+a8c97c			ignorer	id8
