@@ -1,7 +1,7 @@
 id	en	fr	statut	note
 9c87c4	Faint smile	Leger sourire	fait	tr
 9c87d8	Normal	Normal	fait	id8
-9c87ec	Wild Beard	Barbe sauvage	brouillon	id8
+9c87ec	Wild Beard	Barbe fournie	brouillon	id8
 9c8804	Gentleman's mustache	Moustache distinguee	fait	tr
 9c8818	Stubble	Barbe de 3 jours	fait	tr
 9c8830	Mustache & goatee	Moustache et bouc	fait	tr
@@ -14,33 +14,33 @@ id	en	fr	statut	note
 9c88d0	Talking	Parle	fait	tr
 9c88e4	Normal	Normal	fait	id8
 9c88f8	Keisuke's necklace	Collier de Keisuke	fait	id8
-9c891c	Keisuke's crew's necklace	Collier bande a Keisuke	fait	id8
+9c891c	Keisuke's crew's necklace	Collier clan Keisuke	fait	id8
 9c894c	Takumi's necklace	Collier de Takumi	fait	id8
-9c8970	Nobuhiko's glasses	Lunettes de Nobuhiko	fait	id8
+9c8970	Nobuhiko's glasses	Lunettes Nobuhiko	fait	id8
 9c898c	Itsuki's tears	Larmes d'Itsuki	fait	id8
-9c89a4	Shingo Shoji's cast	Platre Shingo Shoji	fait	id8
-9c89c4	Iketani's corset	Corset d'Iketani	fait	id8
+9c89a4	Shingo Shoji's cast	Platre de Shingo	fait	id8
+9c89c4	Iketani's corset	Corset Iketani	fait	id8
 9c89e8	Line 4	Replique 4	fait	tr
 9c8a0c	Line 3	Replique 3	fait	tr
 9c8a30	Line 2	Replique 2	fait	tr
 9c8a54	Line 1	Replique 1	fait	tr
-9c8a78	Blushing	Rougissant	fait	id8
-9c8a88	Freckles	Taches de rousseur	fait	id8
+9c8a78	Blushing	Rougeur	fait	id8
+9c8a88	Freckles	Taches rousses	fait	id8
 9c8aac	Cold sweat	Sueur froide	fait	tr
 9c8ac0	Blushing	Gene	fait	id8
-9c8ad0	Nose Scar	Cicatrice nez	fait	id8
+9c8ad0	Nose Scar	Cicatrice	fait	id8
 9c8ae4	Cheek scar 3	Cicatrice joue 3	fait	tr
 9c8af4	Cheek scar 2	Cicatrice joue 2	fait	tr
 9c8b04	Cheek scar 1	Cicatrice joue 1	fait	tr
 9c8b14	Tape (cheek)	Pansement (joue)	fait	tr
-9c8b30	Tape (nose)	Pansement (nez)	fait	id8
+9c8b30	Tape (nose)	Pansement	fait	id8
 9c8b4c	Patterned	A motifs	fait	id8
 9c8b5c	Plain	Uni	fait	id8
 9c8b6c	Brown	Marron	fait	id8
 9c8b80	Light Brown	Brun clair	fait	id8
 9c8b9c	Red	Rouge	fait	id8
 9c8ba8	Hard rock	Hard rock	fait	id8
-9c8bc4	Short	Short	fait	id8
+9c8bc4	Short	Court	fait	id8
 9c8bd8	Plate	Plaque	fait	id8
 9c8bec	Horn	Corne	fait	id8
 9c8bfc	Ring	Anneau	fait	id8
@@ -60,7 +60,7 @@ id	en	fr	statut	note
 9c8cfc	Slender	Svelte	fait	id8
 9c8d10	Sexy	Sexy	fait	id8
 9c8d24	Round	Rond	fait	id8
-9c8d38	Black frame	Monture noire	fait	id8
+9c8d38	Black frame	Bord noir	fait	id8
 9c8d4c	Hexagon	Hexagone	fait	id8
 9c8d64	Student	Etudiant	fait	id8
 9c8d74	Square	Carre	fait	id8
@@ -76,7 +76,7 @@ id	en	fr	statut	note
 9c8e54	Silver	Argent	fait	id8
 9c8e68	Gold	Or	fait	id8
 9c8e7c	Brown	Marron	fait	id8
-9c8e90	Camouflage pattern	Motif camouflage	brouillon	id8
+9c8e90	Camouflage pattern	Camouflage	brouillon	id8
 9c8ea0	Black	Noir	fait	id8
 9c8eb4	Blue	Bleu	fait	id8
 9c8ec4	Red	Rouge	fait	id8
@@ -98,7 +98,7 @@ id	en	fr	statut	note
 9c8fe8	Beige	Beige	fait	id8
 9c8ffc	Magenta	Magenta	fait	tr
 9c9010	Blue	Bleu	fait	id8
-9c9020	Camouflage pattern	Motif camouflage	brouillon	id8
+9c9020	Camouflage pattern	Camouflage	brouillon	id8
 9c9030	Black	Noir	fait	id8
 9c9044	Beige	Beige	fait	id8
 9c9058	Red	Rouge	fait	id8
@@ -203,12 +203,12 @@ id	en	fr	statut	note
 9c97dc	Girly camisole	Caraco girly	fait	id8
 9c97f8	Dress	Robe	fait	id8
 9c980c	Camisole	Caraco	fait	id8
-9c9824	Sleeveless shirt	Chemise sans m.	fait	id8
-9c984c	Sleeveless polo	Polo sans m.	fait	id8
+9c9824	Sleeveless shirt	Chemise s.m.	fait	id8
+9c984c	Sleeveless polo	Polo s.m.	fait	id8
 9c9870	Tank top	Debardeur	fait	id8
 9c988c	Key neck shirt	Haut key-neck	fait	id8
-9c98b0	Check shirt	Chemise a carreaux	fait	id8
-9c98cc	V-neck shirt	Chemise col V	fait	id8
+9c98b0	Check shirt	A carreaux	fait	id8
+9c98cc	V-neck shirt	Chemise V	fait	id8
 9c98ec	T-shirt	T-shirt	fait	id8
 9c9900	Comic	BD	fait	tr
 9c9914	Special	Special	fait	tr
@@ -221,19 +221,19 @@ id	en	fr	statut	note
 9c999c	Normal	Normal	fait	id8
 9c99b0	Comic	BD	fait	tr
 9c99c4	Special	Special	fait	tr
-9c99d4	Choker	Choker	fait	id8
-9c99e8	Scarf	Echarpe	fait	id8
+9c99d4	Choker	Ras-de-cou	fait	id8
+9c99e8	Scarf	Foulard	fait	id8
 9c99fc	Necklace	Collier	fait	id8
-9c9a14	Sunglasses	Lunettes de soleil	fait	id8
+9c9a14	Sunglasses	Solaires	fait	id8
 9c9a2c	Rimless	Sans monture	fait	id8
 9c9a44	Plastic	Plastique	fait	id8
 9c9a5c	Metal	Metal	fait	id8
-9c9a70	Brimmed beanie	Bonnet a visiere	fait	id8
+9c9a70	Brimmed beanie	Bonnet visiere	fait	id8
 9c9a8c	Sunglasses on head	Lunettes sur la tete	fait	tr
 9c9ab0	Beret	Beret	fait	id8
-9c9ac4	Straw hat	Chapeau de paille	brouillon	id8
+9c9ac4	Straw hat	Paille	brouillon	id8
 9c9adc	Beanie	Bonnet	fait	id8
-9c9aec	Cowboy hat	Chapeau cowboy	fait	id8
+9c9aec	Cowboy hat	Cowboy	fait	id8
 9c9b08	Long hair & cap	Cheveux longs casquette	fait	tr
 9c9b34	Newsboy cap	Gavroche	fait	id8
 9c9b4c	Cap	Casquette	fait	id8
@@ -244,7 +244,7 @@ id	en	fr	statut	note
 9c9bc8	Active style	Style actif	fait	id8
 9c9be4	Braids	Nattes	fait	id8
 9c9bf4	Afro	Afro	fait	id8
-9c9c04	Center part	Raie au milieu	brouillon	id8
+9c9c04	Center part	Raie milieu	brouillon	id8
 9c9c20	Girly wave	Ondule girly	fait	tr
 9c9c3c	Medium wave	Mi-long ondule	fait	id8
 9c9c60	Short wave	Court ondule	fait	tr

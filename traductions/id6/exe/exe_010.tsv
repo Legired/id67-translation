@@ -2,7 +2,7 @@ id	en	fr	statut	note
 a64458	Ejecting card	Ejection de la carte	fait	id8
 a6446c	Please wait	Veuillez patienter	fait	id8
 a64484	No card inserted	Aucune carte inseree	fait	id8
-a644a0	Please insert your card	Veuillez inserer votre carte	fait	id8
+a644a0	Please insert your card	Inserez votre carte	fait	id8
 a644bc			ignorer	id8
 a644d8	Please wait	Veuillez patienter	fait	id8
 a644f0			ignorer	id8
@@ -16,7 +16,7 @@ a65ff8			ignorer	id8
 a66148	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
 a66158	North Kanto	Kanto Nord	fait	id8
 a66160	South Kanto	Kanto Sud	fait	id8
-a66168	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66168	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a66178	Tokai	Tokai	fait	id8
 a66180	Kinki	Kinki	fait	id8
 a66188	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
@@ -54,15 +54,15 @@ a662fc	South Kanto	Kanto Sud	fait	id8
 a66304	Tokyo	Tokyo	fait	id8
 a66310	South Kanto	Kanto Sud	fait	id8
 a66318	Kanagawa	Kanagawa	fait	id8
-a66328	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66328	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a66338	Yamanashi	Yamanashi	fait	id8
-a66344	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66344	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a66354	Niigata	Niigata	fait	id8
-a66360	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66360	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a66370	Nagano	Nagano	fait	id8
-a6637c	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a6637c	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a6638c	Toyama	Toyama	fait	id8
-a66398	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66398	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a663a8	Ishikawa	Ishikawa	fait	id8
 a663b4	Tokai	Tokai	fait	id8
 a663bc	Aichi	Aichi	fait	id8
@@ -72,7 +72,7 @@ a663dc	Tokai	Tokai	fait	id8
 a663e4	Gifu	Gifu	fait	id8
 a663f0	Tokai	Tokai	fait	id8
 a663f8	Mie	Mie	fait	id8
-a66404	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+a66404	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 a66414	Fukui	Fukui	fait	id8
 a66420	Kinki	Kinki	fait	id8
 a66428	Osaka	Osaka	fait	id8

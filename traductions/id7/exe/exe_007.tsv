@@ -72,9 +72,9 @@ a16464			ignorer	id8
 a17064			ignorer	id8
 a174dc	Missing resource (%s).	Ressource manquante (%s).	fait	id8
 a179d8	Sports catalyst	Catalyseur sport	fait	id8
-a179e8	Sports catalyst owned	Catalyseur sport possede	fait	id8
+a179e8	Sports catalyst owned	Catalyseur obtenu	fait	id8
 a179fc	Sports catalyst	Catalyseur sport	fait	id8
-a17a0c	Sports catalyst owned	Catalyseur sport possede	fait	id8
+a17a0c	Sports catalyst owned	Catalyseur obtenu	fait	id8
 a18030	Sapporo	Sapporo	fait	id8
 a18038	Hakodate	Hakodate	fait	id8
 a18040	Asahikawa	Asahikawa	fait	id8
@@ -222,9 +222,9 @@ a53be8			ignorer	id8
 a53d00			ignorer	id8
 a55ecc	Yellow	Jaune	fait	id8
 a55ef0			ignorer	id8
-a56990	Regional Qualifier	Qualif. regionale	fait	id8
+a56990	Regional Qualifier	Regionale	fait	id8
 a5699c			ignorer	id8
-a57e30	Street Legend	Leg. des routes	fait	id8
+a57e30	Street Legend	Legende	fait	id8
 a57e40	Time Attack	Time Attack	fait	id8
 a57e50	National Battle Mode	Mode Duel national	fait	id8
 a57e60	Racer Event	Evenement	fait	id8
@@ -233,12 +233,12 @@ a57e80	TAG National  	DUO National 	fait	id8
 a57e90	TAG Store     	DUO Salle    	fait	id8
 a57ea0	Store Battle Mode	Mode Duel en salle	fait	id8
 a5812c	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
-a5820c	Card uses left: %d 	Utilisations restantes : %d 	fait	id8
+a5820c	Card uses left: %d 	Usages restants : %d 	fait	id8
 a584f0			ignorer	id8
 a5897c			ignorer	id8
 a58a84			ignorer	id8
 a58b04			ignorer	id8
-a59cb8	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	fait	id8
+a59cb8	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]S.Shigeno/Kodansha	fait	id8
 a59d84	Player Name	Nom du joueur	fait	id8
 a59da8	Rival Name	Nom du rival	fait	id8
 a59dc8	Partner Name	Nom du partenaire	fait	id8

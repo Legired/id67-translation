@@ -3,7 +3,7 @@ a086ec	Surprise	Surprise	fait	id8
 a086f4	[Surprise]	[Surprise]	fait	id8
 a086fc	Outraged	Indigne	fait	id8
 a08708	Crying	En pleurs	fait	id8
-a08710	[Crying]	[pleure]	fait	id8
+a08710	[Crying]	[En pleurs]	fait	id8
 a08718	Taunting	Provocant	fait	id8
 a0872c	Normal	Normal	fait	id8
 a0873c	Serious	Serieux	fait	id8
@@ -11,91 +11,91 @@ a0874c	Surprise	Surprise	fait	id8
 a08754	[Surprise]	[Surprise]	fait	id8
 a0875c	Outraged	Indigne	fait	id8
 a08768	Crying	En pleurs	fait	id8
-a08770	[Crying]	[pleure]	fait	id8
+a08770	[Crying]	[En pleurs]	fait	id8
 a08778	Taunting	Provocant	fait	id8
 a0878c	Gentleman	Gentleman	fait	id8
 a08794	[Gentleman]	[Gentleman]	fait	id8
-a0879c	Scarf	Echarpe	fait	id8
+a0879c	Scarf	Foulard	fait	id8
 a087b0	Mask	Masque	fait	id8
 a087c0	Bubblegum	Bubble-gum	fait	id8
 a087d8	Lollipop	Sucette	fait	id8
-a087e4	Lollipop	Sucette	fait	id8
+a087e4	Lollipop	[Sucette]	fait	id8
 a087f0	Sulking	Boudeur	fait	id8
 a08800	Fired Up	Motive	fait	id8
 a08820	Normal	Normal	fait	id8
 a08830	Smile	Sourire	fait	id8
 a08844	Laughing	Rire	fait	id8
-a0884c	[laughs]	[Rires]	fait	id8
+a0884c	[laughs]	[Rire]	fait	id8
 a08854	Frustrated	Depite	fait	id8
-a0885c	[So frustrating!]	[C'est rageant]	fait	id8
+a0885c	[So frustrating!]	[Depite]	fait	id8
 a08868	Startled	Etonne	fait	id8
-a08874	[Surprise]	[Surpris]	fait	id8
+a08874	[Surprise]	[Etonne]	fait	id8
 a08880	Normal	Normal	fait	id8
 a08890	Smile	Sourire	fait	id8
 a088a4	Laughing	Rire	fait	id8
-a088ac	[laughs]	[Rires]	fait	id8
+a088ac	[laughs]	[Rire]	fait	id8
 a088b4	Frustrated	Depite	fait	id8
-a088bc	[So frustrating!]	[C'est rageant]	fait	id8
+a088bc	[So frustrating!]	[Depite]	fait	id8
 a088c8	Startled	Etonne	fait	id8
-a088d4	[Surprise]	[Surpris]	fait	id8
+a088d4	[Surprise]	[Etonne]	fait	id8
 a088e0	Normal	Normal	fait	id8
 a088f0	Smile	Sourire	fait	id8
 a08904	Laughing	Rire	fait	id8
-a0890c	[laughs]	[Rires]	fait	id8
+a0890c	[laughs]	[Rire]	fait	id8
 a08914	Frustrated	Depite	fait	id8
-a0891c	[So frustrating!]	[C'est rageant]	fait	id8
+a0891c	[So frustrating!]	[Depite]	fait	id8
 a08928	Startled	Etonne	fait	id8
-a08934	[Surprise]	[Surpris]	fait	id8
+a08934	[Surprise]	[Etonne]	fait	id8
 a08940	Normal	Normal	fait	id8
 a08950	Smile	Sourire	fait	id8
 a08964	Laughing	Rire	fait	id8
-a0896c	[laughs]	[Rires]	fait	id8
+a0896c	[laughs]	[Rire]	fait	id8
 a08974	Frustrated	Depite	fait	id8
-a0897c	[So frustrating!]	[C'est rageant]	fait	id8
+a0897c	[So frustrating!]	[Depite]	fait	id8
 a08988	Startled	Etonne	fait	id8
-a08994	[Surprise]	[Surpris]	fait	id8
+a08994	[Surprise]	[Etonne]	fait	id8
 a089a0	Normal	Normal	fait	id8
 a089b0	Smile	Sourire	fait	id8
 a089c4	Laughing	Rire	fait	id8
-a089cc	[laughs]	[Rires]	fait	id8
+a089cc	[laughs]	[Rire]	fait	id8
 a089d4	Frustrated	Depite	fait	id8
-a089dc	[So frustrating!]	[C'est rageant]	fait	id8
+a089dc	[So frustrating!]	[Depite]	fait	id8
 a089e8	Startled	Etonne	fait	id8
-a089f4	[Surprise]	[Surpris]	fait	id8
+a089f4	[Surprise]	[Etonne]	fait	id8
 a08a00	Normal	Normal	fait	id8
 a08a10	Smile	Sourire	fait	id8
 a08a24	Laughing	Rire	fait	id8
-a08a2c	[laughs]	[Rires]	fait	id8
+a08a2c	[laughs]	[Rire]	fait	id8
 a08a34	Frustrated	Depite	fait	id8
-a08a3c	[So frustrating!]	[C'est rageant]	fait	id8
+a08a3c	[So frustrating!]	[Depite]	fait	id8
 a08a48	Startled	Etonne	fait	id8
-a08a54	[Surprise]	[Surpris]	fait	id8
+a08a54	[Surprise]	[Etonne]	fait	id8
 a08a60	Normal	Normal	fait	id8
 a08a70	Smile	Sourire	fait	id8
 a08a84	Laughing	Rire	fait	id8
-a08a8c	[laughs]	[Rires]	fait	id8
+a08a8c	[laughs]	[Rire]	fait	id8
 a08a94	Frustrated	Depite	fait	id8
-a08a9c	[So frustrating!]	[C'est rageant]	fait	id8
+a08a9c	[So frustrating!]	[Depite]	fait	id8
 a08aa8	Startled	Etonne	fait	id8
-a08ab4	[Surprise]	[Surpris]	fait	id8
+a08ab4	[Surprise]	[Etonne]	fait	id8
 a08ac0	Keisuke's necklace	Collier de Keisuke	fait	id8
-a08ae4	Keisuke's crew's necklace	Collier bande a Keisuke	fait	id8
+a08ae4	Keisuke's crew's necklace	Collier clan Keisuke	fait	id8
 a08b14	Takumi's necklace	Collier de Takumi	fait	id8
 a08b38	Itsuki's tears	Larmes d'Itsuki	fait	id8
-a08b50	Shingo Shoji's cast	Platre Shingo Shoji	fait	id8
-a08b70	Iketani's corset	Corset d'Iketani	fait	id8
-a08b94	Blushing	Rougissant	fait	id8
-a08ba4	Freckles	Taches de rousseur	fait	id8
+a08b50	Shingo Shoji's cast	Platre de Shingo	fait	id8
+a08b70	Iketani's corset	Corset Iketani	fait	id8
+a08b94	Blushing	Rougeur	fait	id8
+a08ba4	Freckles	Taches rousses	fait	id8
 a08bc8	Blushing	Gene	fait	id8
-a08bd8	Nose Scar	Cicatrice nez	fait	id8
-a08bec	Tape (nose)	Pansement (nez)	fait	id8
+a08bd8	Nose Scar	Cicatrice	fait	id8
+a08bec	Tape (nose)	Pansement	fait	id8
 a08c08	Patterned	A motifs	fait	id8
 a08c18	Plain	Uni	fait	id8
 a08c28	Brown	Marron	fait	id8
 a08c3c	Light Brown	Brun clair	fait	id8
 a08c58	Red	Rouge	fait	id8
 a08c64	Hard rock	Hard rock	fait	id8
-a08c80	Short	Short	fait	id8
+a08c80	Short	Court	fait	id8
 a08c94	Plate	Plaque	fait	id8
 a08ca8	Horn	Corne	fait	id8
 a08cb8	Ring	Anneau	fait	id8
@@ -113,7 +113,7 @@ a08d7c	Green	Vert	fait	id8
 a08d90	Cat	Chat	fait	id8
 a08da0	Dog	Chien	fait	id8
 a08db0	Black	Noir	fait	id8
-a08dc4	Nobuhiko's glasses	Lunettes de Nobuhiko	fait	id8
+a08dc4	Nobuhiko's glasses	Lunettes Nobuhiko	fait	id8
 a08de0	Mirror	Miroir	fait	id8
 a08df0	Bad boy	Bad boy	fait	id8
 a08e04	Round	Rond	fait	id8
@@ -127,10 +127,10 @@ a08e8c	Round	Rond	fait	id8
 a08ea0	Student	Etudiant	fait	id8
 a08eb0	Square	Carre	fait	id8
 a08ec8	Slender	Svelte	fait	id8
-a08edc	Black frame	Monture noire	fait	id8
+a08edc	Black frame	Bord noir	fait	id8
 a08ef0	Hexagon	Hexagone	fait	id8
 a08f08	Foggy	Embuees	fait	id8
-a08f10	[Cloudy]	[Nuageux]	fait	id8
+a08f10	[Cloudy]	[Embuees]	fait	id8
 a08f18	Camo	Camouflage	fait	id8
 a08f20	[Camo]	[Camouflage]	fait	id8
 a08f28	Motorbike	Moto	fait	id8
@@ -242,7 +242,7 @@ a0999c	Black	Noir	fait	id8
 a099b0	Brown	Marron	fait	id8
 a099c4	Plump	Rond	fait	id8
 a099d8	Skinny	Maigre	fait	id8
-a099e4	[Slim]	[Mince]	fait	id8
+a099e4	[Slim]	[Maigre]	fait	id8
 a099f0	Sharp	Percant	fait	id8
 a09a0c	Round	Rond	fait	id8
 a09a1c	Slim	Mince	fait	id8

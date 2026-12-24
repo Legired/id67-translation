@@ -5,11 +5,11 @@ id	en	fr	statut	note
 4a8f998d1c	(vide)	$f[0]$x[14]$y[14]Centrez le volant, puis appuyez sur START. 	fait	id8
 73053fb630			ignorer	id8
 0650f3c197	(vide)	(vide)	fait	id8
-9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. Pour recommencer : TEST MODE, INPUT ASSIGNMENTS.	fait	id8
+9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. A refaire via INPUT ASSIGNMENTS (TEST MODE).	fait	id8
 c1447c54c3			ignorer	id8
 7b86a59215			ignorer	tr
 15d2cd2f64	(vide)	(vide)	fait	id8
-f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez ni au volant, ni au frein, ni a l'accelerateur !	fait	id8
+f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez pas au volant ni aux pedales !	fait	id8
 ef87267aa3	(vide)	$f[0]$x[14]$y[14]S'il reste une carte dans le lecteur, retirez-la.	fait	id8
 5c5d5c321f			ignorer	id8
 0be981ee92			ignorer	id8
@@ -94,7 +94,7 @@ d710b7a0f9	Let's be the fastest together!	Visons le sommet ensemble !	fait	tr
 8eee433307	Play data, event news and much more!	Donnees de jeu, infos events et bien plus !	fait	id8
 8c209fc929	Access Initial D.NET	Acces a Initial D.NET	fait	id8
 3d753c027b	and service details here	et infos du service ici	fait	id8
-d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connectez-vous a Initial D.NET avec le mot de passe sous 3 jours	fait	id8
+d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connexion a Initial D.NET sous 3 jours	fait	id8
 be67692be1			ignorer	tr
 d6d2af60c7			ignorer	tr
 e4ffd7b39b			ignorer	tr
@@ -122,7 +122,7 @@ f352bbd1b9	Parts on	Pieces	fait	tr
 96585e9419	Tuning	Preparation	fait	tr
 999e547f04	Setup	Reglage	fait	tr
 6e9b09c1af	6MT	BV6	fait	id8
-7f1f921f59	Add new car	Ajouter auto	fait	id8
+7f1f921f59	Add new car	Nouvelle auto	fait	id8
 269b0f92e4	Cancel	Annuler	fait	id8
 8129b21f9b	Dark Brownish Gray Mica Metallic	Dark Brownish Gray Mica Metallic	fait	id8
 615b9a6893	CBY Rear Gate TYPE 2 + CUSCO GT Wing	CBY Rear Gate TYPE 2 + CUSCO GT Wing	fait	id8
@@ -158,9 +158,9 @@ ec99b65ead	Choose a parts shop.	Choisissez un magasin.	fait	id8
 e86b49e13f	Aero	Aero	fait	id8
 3c43c54594	Items	Equip.	fait	id8
 1d06190dbf	Skip	Passer	fait	id8
-21b40ca699	Special body colors in stock!	Couleurs speciales en stock !	fait	id8
+21b40ca699	Special body colors in stock!	Couleurs speciales !	fait	id8
 4a11393c24	Go to mode select.	Vers le choix du mode.	fait	id8
-d3472dc814	Driver's points	Driver's points	fait	id8
+d3472dc814	Driver's points	Points pilote	fait	id8
 0e5c44b578	Muffler	Echapp.	fait	id8
 ddec97c4a3	Wheels	Jantes	fait	id8
 07cf2d0cf6	Mirrors	Retros	fait	id8
@@ -169,19 +169,19 @@ ecbf5ef40d	Stickers	Stickers	fait	id8
 a6fe849c2b	Body color	Couleur	fait	id8
 018b21f24a	Transmission	Transmission	fait	id8
 2436ce7f1b	Aero set	Kit aero	fait	id8
-6906da04ec	Front spoiler	Lame avant	fait	id8
-ddbc19b1eb	Side / Fender	Cote / Ailes	fait	id8
-28352d325e	Rear bumper	Pare-chocs ar.	fait	id8
+6906da04ec	Front spoiler	Avant	fait	id8
+ddbc19b1eb	Side / Fender	Cotes	fait	id8
+28352d325e	Rear bumper	Arriere	fait	id8
 7c8e4ee41c	Rear spoiler	Aileron	fait	id8
 4dc83a6f5c	Hood	Capot	fait	id8
 ec092a4eff	Maker	Marque	fait	id8
 9d8622f58f	Part	Piece	fait	id8
 b38a69d848	Price (pts.)	Prix (pts.)	fait	id8
-d6a2fa0607	Driver's points total	Total Driver's points	fait	id8
-355949d6d2	Your parts stocker is full.	Votre stock de pieces est plein.	fait	id8
-df83de9b38	If you buy a part, the fitted one will be scrapped.	La piece montee sera perdue si vous en achetez une.	fait	id8
+d6a2fa0607	Driver's points total	Total points pilote	fait	id8
+355949d6d2	Your parts stocker is full.	Stock de pieces plein.	fait	id8
+df83de9b38	If you buy a part, the fitted one will be scrapped.	A l'achat, la piece montee est perdue.	fait	id8
 375c1f034f	Please tidy your stocker on Initial D.NET.	Rangez votre stock sur Initial D.NET.	fait	id8
-0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces de Takumi Fujiwara (Projet D, fin)	fait	id8
+0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces Takumi Fujiwara (D, fin)	fait	id8
 e579074fa7	As an Initial D.NET member,	Membre Initial D.NET :	fait	tr
 61c4a8b270	buy as many parts as you like in time!	pieces a volonte dans le temps donne !	fait	tr
 5a50b4786e	You can stock and swap parts too.	Pieces en reserve et echanges possibles.	fait	tr
@@ -205,11 +205,11 @@ c92b4cda8b	Yes	Oui	fait	id8
 f901585367	No	Non	fait	id8
 f3926a90f4	Away	Voyage	fait	id8
 8d70c0d7f2	Retry	Encore	fait	id8
-856fa4bd00	n plays until license renewal	Permis a renouveler dans n parties	fait	id8
+856fa4bd00	n plays until license renewal	A renouveler dans n parties	fait	id8
 22aedac02f	Renew soon	A renouveler	fait	jeu
-81ae7b9b13	Initial D AA Tips	Initial D AA Conseils	fait	id8
+81ae7b9b13	Initial D AA Tips	Astuces ID AA	fait	id8
 573f05813a	Accept the challenge?	Accepter le defi ?	fait	id8
-f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece de perso !!	fait	id8
+f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece d'avatar !!	fait	id8
 df24cd35a2	$x[38]$y[36]Yes$t[10:0]	$x[38]$y[36]Oui$t[10:0]	fait	id8
 2a178f9b3e	$x[38]$y[36]No$t[2:0]$t[2:0]	$x[38]$y[36]Non$t[2:0]$t[2:0]	fait	id8
 249527c6ce	$x[38]$y[36]Again$t[10:0]	$x[38]$y[36]Encore$t[10:0]	fait	id8
@@ -378,7 +378,7 @@ f5f1b6b17b	Hokkaido/Tohoku No. 6000	Hokkaido/Tohoku 6000e	fait	id8
 a4eedf4fcb	Choose one sticker	Choisissez un sticker	fait	id8
 82f9095366	It will be put on your car at the end of the game	Il sera pose a la fin de la partie	fait	id8
 e748463d4f	Play the battle modes:	Jouez en duel :	fait	tr
-e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces de perso.	fait	id8
+e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces d'avatar.	fait	id8
 98fdfc0a74			ignorer	id8
 d164bf2aee	What you enter is used for rankings, profiles and replays,	Ces donnees servent au classement, au profil et aux replays,	fait	tr
 60ef549f99	and is shown in game, on related sites and in magazines.	et paraissent en jeu, sur les sites lies et en magazine.	fait	tr
@@ -445,9 +445,9 @@ dc27982ead	Pride	Fierte	fait	id8
 d873d27b1c	Team	Equipe	fait	id8
 209e7a0464	Team rank	Rang equipe	fait	id8
 b440e3c021	Matching group: CHALLENGE	Groupe : CHALLENGE	fait	id8
-14de867971	You choose the course	Vous choisissez le circuit	fait	id8
-c7450d3919	Your rival chooses the course	Votre rival choisit le circuit	fait	id8
-0f795efd52	Happogahara/CW/Sunny/Night	Happogahara/Droite/Sec/Nuit	fait	id8
+14de867971	You choose the course	Vous choisissez	fait	id8
+c7450d3919	Your rival chooses the course	Le rival choisit	fait	id8
+0f795efd52	Happogahara/CW/Sunny/Night	Happogahara/Droite/Nuit	fait	id8
 8ca9e93d75			ignorer	id8
 9ae9f6598d			ignorer	id8
 220cc00e83	Happogahara/Outbound	Happogahara/Aller	fait	id8
@@ -475,12 +475,12 @@ d0799cf941	* Your old license still works in Initial D5.	* L'ancien permis march
 2d24493064	- A limited My Frame as a gift! (online)	- Un cadre exclusif offert ! (en ligne)	fait	tr
 d803b487a0	"- Race BGM ""BURN INSIDE"" unlocked!"	"- BGM ""BURN INSIDE"" disponible !"	fait	tr
 fc9e6a1b97	- 200.0km of mileage as a gift!	- 200.0km de mileage offerts !	fait	tr
-415c901631	- Driver name, My Frame, tuning, parts on, home area, driver's points, records (wins, times), pride	- Nom, cadre, preparation, pieces montees, region, Driver's points, bilans (duels, temps), fierte	fait	tr
+415c901631	- Driver name, My Frame, tuning, parts on, home area, driver's points, records (wins, times), pride	- Nom, cadre, preparation, pieces montees, region, points pilote, bilans (duels, temps), fierte	fait	tr
 f4b97def22	<<Initial D.NET members>> - Parts stocker, My Chara closet, racer team	<<Membres Initial D.NET>> - Reserve de pieces, armoire de l'avatar, equipe	fait	tr
 e56c2f9383	Battle points (Legend)	Points de duel (Legende)	fait	tr
 95b38b4a40	Drift bonus	Bonus de drift	fait	tr
 0e1c4ccf78	Initial D.NET bonus	Bonus Initial D.NET	fait	jeu
-13d6668dbc	Driver's points won	Driver's points gagnes	fait	tr
+13d6668dbc	Driver's points won	Points pilote gagnes	fait	tr
 d1f54abec5	You got a screenshot of this race	Capture de cette course obtenue	fait	tr
 028acbb693	Screenshot taken	Capture prise	fait	id8
 e9f6f66bdd	(choose at the end of the game)	(choix en fin de partie)	fait	id8
@@ -539,18 +539,18 @@ be4579ab05	Fake Project D	Faux Projet D	fait	id8
 8705f4f890	Missed it...	Rate...	fait	id8
 475265ac4e	Ahead of your partner at the checkpoint	Devant votre partenaire au checkpoint	fait	tr
 a11750d8c0	Behind your partner at the checkpoint	Derriere votre partenaire au checkpoint	fait	tr
-b38083fffa	Take it for a Double Ace!	Prenez-le : Double Ace !	fait	id8
-093c8e5bee	Take it to stop their Double Ace!	Prenez-le et bloquez leur Double Ace !	fait	id8
+b38083fffa	Take it for a Double Ace!	pour Double Ace !	fait	id8
+093c8e5bee	Take it to stop their Double Ace!	bloque leur Double Ace !	fait	id8
 5049538602	Victory is certain! Finish before your rival!	Victoire assuree ! Finissez avant le rival !	fait	tr
 4201bbbdb1	In a prefecture event	Tournoi de prefecture	fait	tr
 de107d2dce	Tag score this month	Score duo du mois	fait	tr
 486f259cdf	Store rank UP!	Rang en salle UP !	fait	tr
 91ba4a208e	Checkpoint	Checkpoint	fait	id8
-8346505d9a	relative to your partner	par rapport au partenaire	fait	id8
+8346505d9a	relative to your partner	contre votre partenaire	fait	id8
 82d45ef210	Ahead	Av.	fait	id8
 a1a8cfd1de	Behind	Ar.	fait	id8
-4ef8aa5f10	Victory is near!	La victoire est proche !	fait	id8
-46eb95936d	Aim for a higher score!	Visez un meilleur score !	fait	id8
+4ef8aa5f10	Victory is near!	Victoire proche !	fait	id8
+46eb95936d	Aim for a higher score!	Visez plus haut !	fait	id8
 c3bca11337	Take it	Prenez-le	fait	id8
 80d616a9ff	and seal the win!	et gagnez !	fait	id8
 3c6c656c70	Throttle ON	Gaz ON	fait	tr
@@ -627,16 +627,16 @@ a6462ce457	Happogahara!	Happogahara !	fait	tr
 378b4dba4d	Your partner is choosing	Le partenaire choisit	fait	tr
 1bb5e3e300			ignorer	tr
 d84ea0a115			ignorer	tr
-3a5ce78b76	You choose the course	Vous choisissez le circuit	fait	id8
+3a5ce78b76	You choose the course	Vous choisissez	fait	id8
 7b1972c0ea	Press the start button	Appuyez sur START	fait	tr
 4aa36c4506	Your rival is choosing	Le rival choisit	fait	tr
 41dc9cd987	Happogahara Day Sunny	Happogahara Jour Sec	fait	tr
 09d097ef94	CCW	Gauche	fait	tr
 d6a131f259	CW	Droite	fait	tr
 7e044a9d50	Practice against COM characters from the manga	Entrainement contre les persos du manga (COM)	fait	tr
-c249230baa	Happogahara/Downhill/Sunny/Day	Happogahara/Descente/Sec/Jour	fait	id8
-9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. Alors, tu cours sur plein de cols...	fait	id8
-c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets vraiment toute ta vie, hein ?	fait	id8
-8cc172d3ef	I can't fall behind either... How about a battle?	Je ne peux pas rester derriere... On fait un duel ?	fait	id8
+c249230baa	Happogahara/Downhill/Sunny/Day	Happogahara/Descente	fait	id8
+9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. T'es de tous les cols...	fait	id8
+c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets toute ta vie, hein ?	fait	id8
+8cc172d3ef	I can't fall behind either... How about a battle?	Je dois pas trainer... On fait un duel ?	fait	id8
 ce3e352b40	Challenger	Challenger	fait	id8
 28b387d091	Battle course	Circuit	fait	id8

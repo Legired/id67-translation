@@ -22,20 +22,20 @@ a09c28	Hoodie	Sweat	fait	id8
 a09c3c	Girly camisole	Caraco girly	fait	id8
 a09c58	Dress	Robe	fait	id8
 a09c6c	Camisole	Caraco	fait	id8
-a09c84	Sleeveless shirt	Chemise sans m.	fait	id8
-a09cac	Sleeveless polo	Polo sans m.	fait	id8
+a09c84	Sleeveless shirt	Chemise s.m.	fait	id8
+a09cac	Sleeveless polo	Polo s.m.	fait	id8
 a09cd0	Tank top	Debardeur	fait	id8
 a09cec	Sports mix	Mix sport	fait	id8
 a09d0c	Key neck shirt	Haut key-neck	fait	id8
-a09d30	Check shirt	Chemise a carreaux	fait	id8
-a09d4c	V-neck shirt	Chemise col V	fait	id8
+a09d30	Check shirt	A carreaux	fait	id8
+a09d4c	V-neck shirt	Chemise V	fait	id8
 a09d6c	Shirt	Chemise	fait	id8
 a09d7c	T-shirt	T-shirt	fait	id8
 a09d90	Special	Special	fait	id8
 a09da4	Gyaru eyes	Yeux gyaru	fait	id8
-a09dbc	Red contacts	Lentilles rouges	fait	id8
-a09dd4	Yellow contacts	Lentilles jaunes	fait	id8
-a09dec	Blue contacts	Lentilles bleues	fait	id8
+a09dbc	Red contacts	Yeux rouges	fait	id8
+a09dd4	Yellow contacts	Yeux jaunes	fait	id8
+a09dec	Blue contacts	Yeux bleus	fait	id8
 a09e04	Sharp	Percant	fait	id8
 a09e20	Cool	Cool	fait	id8
 a09e30	Narrow	Plisses	fait	id8
@@ -50,37 +50,37 @@ a09ec8	Small	Petite	fait	id8
 a09ed0	[Small]	[Petite]	fait	id8
 a09ed8	Normal	Normal	fait	id8
 a09eec	Special	Special	fait	id8
-a09f00	Choker	Choker	fait	id8
-a09f14	Scarf	Echarpe	fait	id8
+a09f00	Choker	Ras-de-cou	fait	id8
+a09f14	Scarf	Foulard	fait	id8
 a09f28	Necklace	Collier	fait	id8
 a09f40	Headphones	Casque	fait	id8
 a09f5c	Muffler	Echarpe	fait	id8
 a09f70	Goggles (neck)	Goggles (cou)	fait	id8
-a09f98	Sunglasses	Lunettes de soleil	fait	id8
+a09f98	Sunglasses	Solaires	fait	id8
 a09fb0	Rimless	Sans monture	fait	id8
 a09fc8	Plastic	Plastique	fait	id8
 a09fe0	Metal	Metal	fait	id8
 a09ff4	Goggles	Goggles	fait	id8
 a0a00c	Special	Special	fait	id8
-a0a020	Ponytail	Queue-de-cheval	fait	id8
-a0a03c	Brimmed beanie	Bonnet a visiere	fait	id8
+a0a020	Ponytail	Queue cheval	fait	id8
+a0a03c	Brimmed beanie	Bonnet visiere	fait	id8
 a0a058	Beanie	Bonnet	fait	id8
-a0a068	Cowboy hat	Chapeau cowboy	fait	id8
+a0a068	Cowboy hat	Cowboy	fait	id8
 a0a084	Hat	Chapeau	fait	id8
-a0a094	Golf Cap	Casquette de golf	fait	id8
+a0a094	Golf Cap	Casq. golf	fait	id8
 a0a0b0	Newsboy cap	Gavroche	fait	id8
 a0a0c8	Cap	Casquette	fait	id8
-a0a0d8	Santa hat	Bonnet Pere Noel	fait	id8
+a0a0d8	Santa hat	Bonnet Noel	fait	id8
 a0a0ec	Ear muffs	Cache-oreilles	fait	id8
-a0a108	Fur hat	Toque fourrure	fait	id8
+a0a108	Fur hat	Toque	fait	id8
 a0a120	Earflap beanie	Bonnet peruvien	fait	id8
-a0a134	[Earflap Knit Cap]	[Bonnet avec cache-oreilles]	fait	id8
+a0a134	[Earflap Knit Cap]	[Bonnet peruvien]	fait	id8
 a0a144	Hairband short	Court serre-tete	fait	id8
 a0a16c	Hairband long	Long serre-tete	fait	id8
 a0a190	Headband	Bandeau	fait	id8
 a0a1a8	Updo	Chignon	fait	id8
 a0a1bc	Rough updo	Chignon flou	fait	id8
-a0a1d4	Hairpin	Epingle kanzashi	fait	id8
+a0a1d4	Hairpin	Kanzashi	fait	id8
 a0a1e0	[Kanzashi]	[Kanzashi]	fait	id8
 a0a1ec	Active style	Style actif	fait	id8
 a0a208	Scarf style	Style foulard	fait	id8
@@ -110,8 +110,8 @@ a0a47c	Boyish	Garconne	fait	id8
 a0a498	Braids	Nattes	fait	id8
 a0a4a8	Twin tails	Couettes	fait	id8
 a0a4c4	Ponytail (ribbon)	Queue (ruban)	fait	id8
-a0a4ec	Side tail	Queue laterale	fait	id8
-a0a508	Wavy braids	Nattes ondulees	fait	id8
+a0a4ec	Side tail	Queue cote	fait	id8
+a0a508	Wavy braids	Nattes ondul.	fait	id8
 a0a528	Medium wave	Mi-long ondule	fait	id8
 a0a54c	Long wave	Long ondule	fait	id8
 a0a568	Long style	Long style	fait	id8
@@ -120,16 +120,16 @@ a0a5a8	Long layers	Long degrade	fait	id8
 a0a5c0	Long straight	Long lisse	fait	id8
 a0a5e0	Short bob	Carre court	fait	id8
 a0a5fc	Beret	Beret	fait	id8
-a0a628	Freckles	Taches de rousseur	fait	id8
+a0a628	Freckles	Taches rousses	fait	id8
 a0a640	Fair	Claire	fait	id8
 a0a650	Normal	Normal	fait	id8
 a0a660	Dark	Foncee	fait	id8
 a0a670	Fair	Claire	fait	id8
 a0a680	Normal	Normal	fait	id8
-a0a690	Freckles	Taches de rousseur	fait	id8
+a0a690	Freckles	Taches rousses	fait	id8
 a0a6a8	Fair	Claire	fait	id8
 a0a6b8	Normal	Normal	fait	id8
-a0a6c8	Freckles	Taches de rousseur	fait	id8
+a0a6c8	Freckles	Taches rousses	fait	id8
 a0a6e0	Fair	Claire	fait	id8
 a0a6f0	Normal	Normal	fait	id8
 a0a700	Dark	Foncee	fait	id8
@@ -141,28 +141,28 @@ a0a750	Normal	Normal	fait	id8
 a0a760	Mika's camisole	Caraco de Mika	fait	id8
 a0a784	Kyoko's logo T-shirt	T-shirt logo Kyoko	fait	id8
 a0a7b0	Kyoko's overalls	Combi de Kyoko	fait	id8
-a0a7d4	Natsuki's turtleneck	Col roule de Natsuki	fait	id8
-a0a804	Natsuki's coat	Manteau de Natsuki	fait	id8
-a0a814	[Natsuki's Court]	[Le code de Natsuki]	fait	id8
-a0a824	Natsuki's uniform (winter)	Uniforme Natsuki (hiver)	fait	id8
+a0a7d4	Natsuki's turtleneck	Col roule Natsuki	fait	id8
+a0a804	Natsuki's coat	Manteau Natsuki	fait	id8
+a0a814	[Natsuki's Court]	[Manteau Natsuki]	fait	id8
+a0a824	Natsuki's uniform (winter)	Natsuki (hiver)	fait	id8
 a0a84c	Kazumi Work Wear	Tenue de Kazumi	fait	id8
-a0a868	Kazumi's twinset	Ensemble de Kazumi	fait	id8
-a0a89c	Natsuki's uniform (fall)	Uniforme Natsuki (automne)	fait	id8
-a0a8c4	Sayuki's swimsuit	Maillot de Sayuki	fait	id8
+a0a868	Kazumi's twinset	Ensemble Kazumi	fait	id8
+a0a89c	Natsuki's uniform (fall)	Natsuki (automne)	fait	id8
+a0a8c4	Sayuki's swimsuit	Maillot Sayuki	fait	id8
 a0a8e4	Mako's dress 1	Robe de Mako 1	fait	id8
 a0a908	Mako's swimsuit	Maillot de Mako	fait	id8
 a0a924	Mako's dress 2	Robe de Mako 2	fait	id8
 a0a948	Mako's dress 3	Robe de Mako 3	fait	id8
-a0a96c	Natsuki's swimsuit 2	Maillot de Natsuki 2	fait	id8
-a0a994	Natsuki's swimsuit 1	Maillot de Natsuki 1	fait	id8
-a0a9bc	Natsuki's uniform (summer)	Uniforme Natsuki (ete)	fait	id8
+a0a96c	Natsuki's swimsuit 2	Maillot Natsuki 2	fait	id8
+a0a994	Natsuki's swimsuit 1	Maillot Natsuki 1	fait	id8
+a0a9bc	Natsuki's uniform (summer)	Natsuki (ete)	fait	id8
 a0a9e4	Apron	Tablier	fait	id8
-a0a9f8	Mika's uniform (summer)	Uniforme Mika (ete)	fait	id8
-a0aa08	[Mika's Uniform (Summer)]	[Uniforme de Mika (Ete)]	fait	id8
-a0aa1c	Kaori's cardigan	Cardigan de Kaori	fait	id8
+a0a9f8	Mika's uniform (summer)	Uniforme Mika	fait	id8
+a0aa08	[Mika's Uniform (Summer)]	[Uniforme Mika]	fait	id8
+a0aa1c	Kaori's cardigan	Cardigan Kaori	fait	id8
 a0aa44	Kaori's dress	Robe de Kaori	fait	id8
 a0aa68	Mika's swimsuit	Maillot de Mika	fait	id8
-a0aa74	[Mika's Swimsuit]	[Maillot de bain de Mika]	fait	id8
+a0aa74	[Mika's Swimsuit]	[Maillot de Mika]	fait	id8
 a0aa84	White	Blanc	fait	id8
 a0aa98	Blue	Bleu	fait	id8
 a0aaa8	Blue	Bleu	fait	id8

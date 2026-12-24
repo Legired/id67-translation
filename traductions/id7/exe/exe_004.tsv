@@ -3,7 +3,7 @@ a0b0cc	Dejected	Abattu	fait	id8
 a0b0d4	[Dejected]	[Abattu]	fait	id8
 a0b0dc	Smile	Sourire	fait	id8
 a0b0f0	Fed up	Blase	fait	id8
-a0b0f8	[Sigh]	[Decourage]	fait	id8
+a0b0f8	[Sigh]	[Blase]	fait	id8
 a0b100	Shocked	Choque	fait	id8
 a0b108	[Shocked]	[Choque]	fait	id8
 a0b110	Normal	Normal	fait	id8
@@ -21,7 +21,7 @@ a0b1b8	Surprise	Surprise	fait	id8
 a0b1c0	[Surprise]	[Surprise]	fait	id8
 a0b1c8	Outraged	Indigne	fait	id8
 a0b1d4	Crying	En pleurs	fait	id8
-a0b1dc	[Crying]	[pleure]	fait	id8
+a0b1dc	[Crying]	[En pleurs]	fait	id8
 a0b1e4	Wink	Clin d'oeil	fait	id8
 a0b1f8	Normal	Normal	fait	id8
 a0b208	Serious	Serieux	fait	id8
@@ -29,7 +29,7 @@ a0b218	Surprise	Surprise	fait	id8
 a0b220	[Surprise]	[Surprise]	fait	id8
 a0b228	Outraged	Indigne	fait	id8
 a0b234	Crying	En pleurs	fait	id8
-a0b23c	[Crying]	[pleure]	fait	id8
+a0b23c	[Crying]	[En pleurs]	fait	id8
 a0b244	Wink	Clin d'oeil	fait	id8
 a0b258	Normal	Normal	fait	id8
 a0b268	Serious	Serieux	fait	id8
@@ -37,7 +37,7 @@ a0b278	Surprise	Surprise	fait	id8
 a0b280	[Surprise]	[Surprise]	fait	id8
 a0b288	Outraged	Indigne	fait	id8
 a0b294	Crying	En pleurs	fait	id8
-a0b29c	[Crying]	[pleure]	fait	id8
+a0b29c	[Crying]	[En pleurs]	fait	id8
 a0b2a4	Wink	Clin d'oeil	fait	id8
 a0b2b8	Normal	Normal	fait	id8
 a0b2c8	Serious	Serieux	fait	id8
@@ -45,7 +45,7 @@ a0b2d8	Surprise	Surprise	fait	id8
 a0b2e0	[Surprise]	[Surprise]	fait	id8
 a0b2e8	Outraged	Indigne	fait	id8
 a0b2f4	Crying	En pleurs	fait	id8
-a0b2fc	[Crying]	[pleure]	fait	id8
+a0b2fc	[Crying]	[En pleurs]	fait	id8
 a0b304	Wink	Clin d'oeil	fait	id8
 a0b318	Normal	Normal	fait	id8
 a0b328	Serious	Serieux	fait	id8
@@ -53,7 +53,7 @@ a0b338	Surprise	Surprise	fait	id8
 a0b340	[Surprise]	[Surprise]	fait	id8
 a0b348	Outraged	Indigne	fait	id8
 a0b354	Crying	En pleurs	fait	id8
-a0b35c	[Crying]	[pleure]	fait	id8
+a0b35c	[Crying]	[En pleurs]	fait	id8
 a0b364	Wink	Clin d'oeil	fait	id8
 a0b378	Normal	Normal	fait	id8
 a0b388	Serious	Serieux	fait	id8
@@ -61,62 +61,62 @@ a0b398	Surprise	Surprise	fait	id8
 a0b3a0	[Surprise]	[Surprise]	fait	id8
 a0b3a8	Outraged	Indigne	fait	id8
 a0b3b4	Crying	En pleurs	fait	id8
-a0b3bc	[Crying]	[pleure]	fait	id8
+a0b3bc	[Crying]	[En pleurs]	fait	id8
 a0b3c4	Wink	Clin d'oeil	fait	id8
 a0b3d8	Mask	Masque	fait	id8
-a0b3e8	Scarf	Echarpe	fait	id8
+a0b3e8	Scarf	Foulard	fait	id8
 a0b3fc	Bubblegum	Bubble-gum	fait	id8
 a0b414	Lollipop	Sucette	fait	id8
-a0b420	Lollipop	Sucette	fait	id8
+a0b420	Lollipop	[Sucette]	fait	id8
 a0b42c	Displeased	Mecontent	fait	id8
 a0b444	Sulking	Boudeur	fait	id8
 a0b454	Normal	Normal	fait	id8
 a0b464	Smile	Sourire	fait	id8
 a0b478	Laughing	Rire	fait	id8
-a0b480	[laughs]	[Rires]	fait	id8
+a0b480	[laughs]	[Rire]	fait	id8
 a0b488	Duck lips	Moue	fait	id8
 a0b49c	Surprise	Surprise	fait	id8
 a0b4a4	[Surprise]	[Surprise]	fait	id8
 a0b4ac	Normal	Normal	fait	id8
 a0b4bc	Smile	Sourire	fait	id8
 a0b4d0	Laughing	Rire	fait	id8
-a0b4d8	[laughs]	[Rires]	fait	id8
+a0b4d8	[laughs]	[Rire]	fait	id8
 a0b4e0	Frustrated	Depite	fait	id8
-a0b4e8	[So frustrating!]	[C'est rageant]	fait	id8
+a0b4e8	[So frustrating!]	[Depite]	fait	id8
 a0b4f4	Surprise	Surprise	fait	id8
 a0b4fc	[Surprise]	[Surprise]	fait	id8
 a0b504	Normal	Normal	fait	id8
 a0b514	Smile	Sourire	fait	id8
 a0b528	Laughing	Rire	fait	id8
-a0b530	[laughs]	[Rires]	fait	id8
+a0b530	[laughs]	[Rire]	fait	id8
 a0b538	Duck lips	Moue	fait	id8
 a0b54c	Surprise	Surprise	fait	id8
 a0b554	[Surprise]	[Surprise]	fait	id8
 a0b55c	Normal	Normal	fait	id8
 a0b56c	Smile	Sourire	fait	id8
 a0b580	Laughing	Rire	fait	id8
-a0b588	[laughs]	[Rires]	fait	id8
+a0b588	[laughs]	[Rire]	fait	id8
 a0b590	Frustrated	Depite	fait	id8
-a0b598	[So frustrating!]	[C'est rageant]	fait	id8
+a0b598	[So frustrating!]	[Depite]	fait	id8
 a0b5a4	Surprise	Surprise	fait	id8
 a0b5ac	[Surprise]	[Surprise]	fait	id8
 a0b5b4	Normal	Normal	fait	id8
 a0b5c4	Smile	Sourire	fait	id8
 a0b5d8	Laughing	Rire	fait	id8
-a0b5e0	[laughs]	[Rires]	fait	id8
+a0b5e0	[laughs]	[Rire]	fait	id8
 a0b5e8	Frustrated	Depite	fait	id8
-a0b5f0	[So frustrating!]	[C'est rageant]	fait	id8
+a0b5f0	[So frustrating!]	[Depite]	fait	id8
 a0b5fc	Surprise	Surprise	fait	id8
 a0b604	[Surprise]	[Surprise]	fait	id8
-a0b60c	Shingo Shoji's cast	Platre Shingo Shoji	fait	id8
-a0b62c	Iketani's corset	Corset d'Iketani	fait	id8
+a0b60c	Shingo Shoji's cast	Platre de Shingo	fait	id8
+a0b62c	Iketani's corset	Corset Iketani	fait	id8
 a0b650	Mika's necklace	Collier de Mika	fait	id8
 a0b674	Kyoko's accessories	Bijoux de Kyoko	fait	id8
 a0b69c	Sayuki's swimsuit accessories	Acc. maillot Sayuki	fait	id8
 a0b6cc	Mako's swimsuit accessories	Acc. maillot Mako	fait	id8
-a0b6f8	Blushing	Rougissant	fait	id8
+a0b6f8	Blushing	Rougeur	fait	id8
 a0b714	Blushing	Gene	fait	id8
-a0b724	Freckles	Taches de rousseur	fait	id8
+a0b724	Freckles	Taches rousses	fait	id8
 a0b73c	Stone	Pierre	fait	id8
 a0b750	Ring	Anneau	fait	id8
 a0b760	Cross ring	Anneau croix	fait	id8
@@ -156,11 +156,11 @@ a0b9dc	Sexy	Sexy	fait	id8
 a0b9f0	Round	Rond	fait	id8
 a0ba04	Chain	Chaine	fait	id8
 a0ba18	Slender	Svelte	fait	id8
-a0ba2c	Black frame	Monture noire	fait	id8
+a0ba2c	Black frame	Bord noir	fait	id8
 a0ba40	Hexagon	Hexagone	fait	id8
-a0ba58	Under-Rim	Monture basse	fait	id8
+a0ba58	Under-Rim	Bord bas	fait	id8
 a0ba74	Foggy	Embuees	fait	id8
-a0ba7c	[Cloudy]	[Nuageux]	fait	id8
+a0ba7c	[Cloudy]	[Embuees]	fait	id8
 a0ba84	Square	Carre	fait	id8
 a0ba9c	Student	Etudiant	fait	id8
 a0baac	Slender	Svelte	fait	id8
@@ -197,7 +197,7 @@ a0be4c	Green	Vert	fait	id8
 a0be60	Yellow	Jaune	fait	id8
 a0be74	Red	Rouge	fait	id8
 a0be80	Long	Long	fait	id8
-a0be90	Short	Short	fait	id8
+a0be90	Short	Court	fait	id8
 a0bea4	White	Blanc	fait	id8
 a0beb8	Yellow	Jaune	fait	id8
 a0becc	White	Blanc	fait	id8

@@ -9,7 +9,7 @@ a10ed4	"Your area is ""%s""."	Votre region : %s.	fait	tr
 a10ef8	and regional Time Attack rankings.	et au classement regional Time Attack.	fait	tr
 a10f2c	It is used for regional racer events	Elle sert aux evenements regionaux	fait	tr
 a10f58	Registering your data online...	Enregistrement en ligne...	fait	tr
-a11008	Don't buy a card	Ne pas acheter de carte	fait	id8
+a11008	Don't buy a card	Ne pas acheter	fait	id8
 a1102c	Buy a card	Acheter une carte	fait	id8
 a1103c	Female 3	Femme 3	fait	tr
 a11044	Female 2	Femme 2	fait	tr
@@ -19,7 +19,7 @@ a1105c	Male 2	Homme 2	fait	tr
 a11074	Male 1	Homme 1	fait	id8
 a110e4			ignorer	id8
 a110fc			ignorer	id8
-a1139c	Street Legend	Leg. des routes	fait	id8
+a1139c	Street Legend	Legende	fait	id8
 a113ac	Time Attack	Time Attack	fait	id8
 a113bc	National Battle Mode	Mode Duel national	fait	id8
 a113cc	Store Battle Mode	Mode Duel en salle	fait	id8
@@ -142,16 +142,16 @@ a16800	Opponent disconnected	Adversaire deco.	fait	id8
 a16818	On	Oui	fait	id8
 a16820	Off	Non	fait	id8
 a16d90	The name is %s	Son nom : %s	fait	id8
-a16d9c	The shock of %s appearing	Le choc de l'arrivee de %s	fait	id8
+a16d9c	The shock of %s appearing	L'arrivee de %s	fait	id8
 a16dac	%s broke away!!	%s s'est envole !!	fait	id8
-a16dc0	That drive of %s	Cette conduite de %s	fait	id8
+a16dc0	That drive of %s	Le pilotage de %s	fait	id8
 a16dd4	The talent of %s	Le talent de %s	fait	id8
 a16de8	%s did it...	%s a reussi...	fait	id8
-a16df8	%s, through them,	%s, a travers eux,	fait	id8
-a16e0c	%s VS the White Comet...	%s VS la comete blanche...	fait	id8
+a16df8	%s, through them,	%s, par eux,	fait	id8
+a16e0c	%s VS the White Comet...	%s VS comete blanche	fait	id8
 a16e20	%s is a force to be feared	%s est redoutable	fait	id8
 a16e34	%s has evolved	%s a evolue	fait	id8
-a16e44	%s, the living proof	%s en est l'incarnation	fait	id8
+a16e44	%s, the living proof	%s l'incarne	fait	id8
 a17270			ignorer	id8
 a17560			ignorer	id8
 a17a7c			ignorer	id8

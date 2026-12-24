@@ -70,7 +70,7 @@ a72bc8	To the Avatar Box	Vers l'Avatar Box	fait	id8
 a72bf0			ignorer	id8
 a7300c	Complete	Complet	fait	tr
 a73120	Buy license	Acheter le permis	fait	id8
-a73338	Don't buy a card	Ne pas acheter de carte	fait	id8
+a73338	Don't buy a card	Ne pas acheter	fait	id8
 a7335c	Buy a card	Acheter une carte	fait	id8
 a7336c	Female 1	Femme 1	fait	id8
 a73384	Male 1	Homme 1	fait	id8
@@ -196,16 +196,16 @@ a79744	Off	Non	fait	id8
 a79bb4			ignorer	id8
 a79bbc	No	Non	fait	id8
 a79d00	The name is %s	Son nom : %s	fait	id8
-a79d0c	The shock of %s appearing	Le choc de l'arrivee de %s	fait	id8
+a79d0c	The shock of %s appearing	L'arrivee de %s	fait	id8
 a79d1c	%s broke away!!	%s s'est envole !!	fait	id8
-a79d30	That drive of %s	Cette conduite de %s	fait	id8
+a79d30	That drive of %s	Le pilotage de %s	fait	id8
 a79d44	The talent of %s	Le talent de %s	fait	id8
 a79d58	%s did it...	%s a reussi...	fait	id8
-a79d68	%s, through them,	%s, a travers eux,	fait	id8
-a79d7c	%s VS the White Comet...	%s VS la comete blanche...	fait	id8
+a79d68	%s, through them,	%s, par eux,	fait	id8
+a79d7c	%s VS the White Comet...	%s VS comete blanche	fait	id8
 a79d90	%s is a force to be feared	%s est redoutable	fait	id8
 a79da4	%s has evolved	%s a evolue	fait	id8
-a79db4	%s, the living proof	%s en est l'incarnation	fait	id8
+a79db4	%s, the living proof	%s l'incarne	fait	id8
 a79dc8			ignorer	id8
 a79ddc			ignorer	id8
 a79df0			ignorer	id8

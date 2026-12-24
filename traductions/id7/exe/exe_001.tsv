@@ -1,7 +1,7 @@
 id	en	fr	statut	note
-a073a0	Combi Hige	Combo Barbe	brouillon	id8
+a073a0	Combi Hige	Moust. + bouc	brouillon	id8
 a073b8	Mustache	Moustache	brouillon	id8
-a073cc	Wild Beard	Barbe sauvage	brouillon	id8
+a073cc	Wild Beard	Barbe fournie	brouillon	id8
 a073e4	Full Lips	Pulpeuses	fait	id8
 a073f8	Small	Petite	fait	id8
 a07400	[Small]	[Petite]	fait	id8
@@ -9,78 +9,78 @@ a07408	Normal	Normal	fait	id8
 a0741c	Special	Special	fait	id8
 a07430	Injury	Blessure	brouillon	id8
 a07440	Necktie	Cravate	brouillon	id8
-a07450	Scarf	Echarpe	fait	id8
-a07464	Choker	Choker	fait	id8
+a07450	Scarf	Foulard	fait	id8
+a07464	Choker	Ras-de-cou	fait	id8
 a07478	Necklace	Collier	fait	id8
 a07490	Headphones	Casque	fait	id8
 a074ac	Muffler	Echarpe	fait	id8
 a074c0	Goggles (neck)	Goggles (cou)	fait	id8
 a074e8	Special	Special	fait	id8
-a074fc	Sunglasses	Lunettes de soleil	fait	id8
+a074fc	Sunglasses	Solaires	fait	id8
 a07514	Rimless	Sans monture	fait	id8
 a0752c	Metal	Metal	fait	id8
 a07540	Plastic	Plastique	fait	id8
 a07558	Goggles	Goggles	fait	id8
 a07570	Special	Special	fait	id8
-a07584	Hunting	Hunting	brouillon	id8
+a07584	Hunting	Casq. plate	brouillon	id8
 a0759c	Hat	Chapeau	fait	id8
-a075ac	Felt Hat	Chapeau en feutre	brouillon	id8
+a075ac	Felt Hat	Feutre	brouillon	id8
 a075c8	Beanie	Bonnet	fait	id8
-a075d8	Cap (After)	Cap (Arriere)	brouillon	id8
-a075f4	Cap (Front)	Casquette (avant)	brouillon	id8
+a075d8	Cap (After)	Casq. (arr.)	brouillon	id8
+a075f4	Cap (Front)	Casq. (av.)	brouillon	id8
 a07610	Bandana	Bandana	brouillon	id8
-a07624	Headband (horizontal line)	Bandeau (ligne horizontale)	brouillon	id8
-a07648	Headband (vertical line)	Bandeau (ligne verticale)	brouillon	id8
+a07624	Headband (horizontal line)	Bandeau (horiz.)	brouillon	id8
+a07648	Headband (vertical line)	Bandeau (vert.)	brouillon	id8
 a0766c	Headband (Pattern)	Bandeau (motif)	brouillon	id8
 a07690	Afro	Afro	fait	id8
 a076a0	Dreadlocks	Dreadlocks	brouillon	id8
-a076b8	2 blocks ahead	2 blocs	brouillon	id8
-a076d0	Mesh	Mesh	brouillon	id8
-a076e4	Kid	Gamin	brouillon	id8
-a076f4	backcombed hair	cheveux en bataille	brouillon	id8
-a076fc	[Spiked hair]	[cheveux en bataille]	brouillon	id8
-a07704	Visual Kei	Visual Kei	brouillon	id8
-a07720	bed hair	cheveux en bataille	brouillon	id8
-a07730	Slicked-back hair	Cheveux plaques en arriere	brouillon	id8
-a07750	pompadour	banane	brouillon	id8
-a07768	Soft pompadour	banane souple	brouillon	id8
-a07784	Straight Long	Longue ligne droite	brouillon	id8
-a077a4	Grunge Curly	Grunge Curly	brouillon	id8
+a076b8	2 blocks ahead	Undercut	brouillon	id8
+a076d0	Mesh	Meches	brouillon	id8
+a076e4	Kid	Tondu	brouillon	id8
+a076f4	backcombed hair	Herisse	brouillon	id8
+a076fc	[Spiked hair]	[Herisse]	brouillon	id8
+a07704	Visual Kei	Visual kei	brouillon	id8
+a07720	bed hair	Epis	brouillon	id8
+a07730	Slicked-back hair	Plaque arr.	brouillon	id8
+a07750	pompadour	Banane	brouillon	id8
+a07768	Soft pompadour	Banane douce	brouillon	id8
+a07784	Straight Long	Long lisse	brouillon	id8
+a077a4	Grunge Curly	Grunge boucle	brouillon	id8
 a077c8	Smart	Elegant	fait	id8
-a077dc	Clutch	Embrayage	brouillon	id8
+a077dc	Clutch	Destructure	brouillon	id8
 a077f0	Casual	Casual	brouillon	id8
-a07808	Casual Short	Casual Short	brouillon	id8
-a0782c	Natural perm	Permanente naturelle	brouillon	id8
+a07808	Casual Short	Court casual	brouillon	id8
+a0782c	Natural perm	Permanente	brouillon	id8
 a0784c	Natural	Naturel	brouillon	id8
-a07860	Short Wolf	Short Wolf	brouillon	id8
-a0787c	Wild Wolf	Wild Wolf	brouillon	id8
-a07898	Wild Long	Wild Long	brouillon	id8
-a078b4	Short	Short	fait	id8
-a078c8	Spiky	Spiky	brouillon	id8
-a078e0	WAX Arrangement	Arrangement WAX	brouillon	id8
-a078f4	Curly Medium	Curly Medium	brouillon	id8
-a0791c	Center part	Raie au milieu	brouillon	id8
+a07860	Short Wolf	Wolf court	brouillon	id8
+a0787c	Wild Wolf	Wolf rebelle	brouillon	id8
+a07898	Wild Long	Long rebelle	brouillon	id8
+a078b4	Short	Court	fait	id8
+a078c8	Spiky	En pics	brouillon	id8
+a078e0	WAX Arrangement	Style cire	brouillon	id8
+a078f4	Curly Medium	Mi-long boucle	brouillon	id8
+a0791c	Center part	Raie milieu	brouillon	id8
 a07938	Long	Long	fait	id8
-a07948	Medium	Medium	brouillon	id8
+a07948	Medium	Mi-long	brouillon	id8
 a07960	Normal	Normal	fait	id8
-a0798c	Long face	Visage allonge	brouillon	id8
-a07994	[Long face]	[Visage allonge]	brouillon	id8
+a0798c	Long face	Allonge	brouillon	id8
+a07994	[Long face]	[Allonge]	brouillon	id8
 a079ac	Dark	Foncee	fait	id8
-a079bc	Bluebeard	Aohige	brouillon	id8
-a079c4	[Bluebeard]	[Barbe Bleue]	brouillon	id8
+a079bc	Bluebeard	Ombre	brouillon	id8
+a079c4	[Bluebeard]	[Ombre]	brouillon	id8
 a079d0	Normal	Normal	fait	id8
 a079e0	Normal	Normal	fait	id8
-a079f0	Bluebeard	Aohige	brouillon	id8
-a079f8	[Bluebeard]	[Barbe Bleue]	brouillon	id8
+a079f0	Bluebeard	Ombre	brouillon	id8
+a079f8	[Bluebeard]	[Ombre]	brouillon	id8
 a07a04	Fair	Claire	fait	id8
 a07a14	Normal	Normal	fait	id8
 a07a24	Dark	Foncee	fait	id8
-a07a34	stubble	barbe de trois jours	brouillon	id8
-a07a40	[Stubble]	[barbe de trois jours]	brouillon	id8
+a07a34	stubble	Mal rase	brouillon	id8
+a07a40	[Stubble]	[Mal rase]	brouillon	id8
 a07a4c	Normal	Normal	fait	id8
 a07a5c	Dark	Foncee	fait	id8
-a07a6c	stubble	barbe de trois jours	brouillon	id8
-a07a78	[Stubble]	[barbe de trois jours]	brouillon	id8
+a07a6c	stubble	Mal rase	brouillon	id8
+a07a78	[Stubble]	[Mal rase]	brouillon	id8
 a07a84	Normal	Normal	fait	id8
 a07a94	Dark	Foncee	fait	id8
 a07aa4	Fair	Claire	fait	id8
@@ -88,25 +88,25 @@ a07ab4	Normal	Normal	fait	id8
 a07ac4	Dark	Foncee	fait	id8
 a07ad4	Fair	Claire	fait	id8
 a07ae4	Normal	Normal	fait	id8
-a07af4	Takumi & Keisuke's Yukata	Yukata de Takumi & Keisuke	brouillon	id8
-a07b18	Keisuke's crew outfit	Tenue de disciple de Keisuke	brouillon	id8
-a07b40	Tomoyuki Tachi Spec Racing Suit	Combinaison de course style Tomoyuki Tachi	brouillon	id8
-a07b74	Todo Tsunagi	Todo Tsunagi	brouillon	id8
-a07b94	Project D Uniform	Equipage du Projet D	brouillon	id8
-a07bb8	Gas Station Uniform	Uniforme de la station-service	brouillon	id8
-a07be4	High School Uniform (Winter Coat)	Uniforme scolaire (manteau d'hiver)	brouillon	id8
-a07bfc	[High School Uniform (Winter Coat)]	[Uniforme scolaire (manteau d'hiver)]	brouillon	id8
-a07c10	High School Uniform (Winter)	Uniforme scolaire (hiver)	brouillon	id8
-a07c34	Takumi's middle school track jacket	Le survetement de college de Takumi	brouillon	id8
-a07c5c	Suzuki Motors jumpsuit	La combinaison de Suzuki Motors	brouillon	id8
-a07c70	[Suzuki Motors' Tsunagi]	[Connexion Suzuki Jidosha]	brouillon	id8
-a07c84	Ryosuke's dress shirt	La chemise de Ryosuke	brouillon	id8
-a07cac	Bunta's polo shirt	Le polo de Bunta	brouillon	id8
-a07cd4	Bunta's work clothes	Tenue de travail de Bunta	brouillon	id8
-a07cf8	Go's jacket	La veste de Go	brouillon	id8
-a07d18	Rin's jacket	La veste de Rin	brouillon	id8
-a07d38	Keisuke's T-shirt	Le T-shirt de Keisuke	brouillon	id8
-a07d48	[Keisuke's T-shirt]	[T-shirt de Keisuke]	brouillon	id8
+a07af4	Takumi & Keisuke's Yukata	Yukata Takumi/Keisuke	brouillon	id8
+a07b18	Keisuke's crew outfit	Tenue clan Keisuke	brouillon	id8
+a07b40	Tomoyuki Tachi Spec Racing Suit	Combi de T. Tachi	brouillon	id8
+a07b74	Todo Tsunagi	Combi Todo	brouillon	id8
+a07b94	Project D Uniform	Combi Projet D	brouillon	id8
+a07bb8	Gas Station Uniform	Tenue station-service	brouillon	id8
+a07be4	High School Uniform (Winter Coat)	Lycee (manteau)	brouillon	id8
+a07bfc	[High School Uniform (Winter Coat)]	[Lycee (manteau)]	brouillon	id8
+a07c10	High School Uniform (Winter)	Lycee (hiver)	brouillon	id8
+a07c34	Takumi's middle school track jacket	Survet college Takumi	brouillon	id8
+a07c5c	Suzuki Motors jumpsuit	Combi Suzuki Auto	brouillon	id8
+a07c70	[Suzuki Motors' Tsunagi]	[Combi Suzuki Auto]	brouillon	id8
+a07c84	Ryosuke's dress shirt	Chemise de Ryosuke	brouillon	id8
+a07cac	Bunta's polo shirt	Polo de Bunta	brouillon	id8
+a07cd4	Bunta's work clothes	Bleu de Bunta	brouillon	id8
+a07cf8	Go's jacket	Veste de Go	brouillon	id8
+a07d18	Rin's jacket	Veste de Rin	brouillon	id8
+a07d38	Keisuke's T-shirt	T-shirt Keisuke	brouillon	id8
+a07d48	[Keisuke's T-shirt]	[T-shirt Keisuke]	brouillon	id8
 a07d58	GACKT Blue Black	GACKT Noir bleute	fait	tr
 a07d78	GACKT Pearl Black	GACKT Noir nacre	fait	tr
 a07d98	Brown	Marron	fait	id8
@@ -164,14 +164,14 @@ a08158	Green	Vert	fait	id8
 a0816c	Purple	Violet	fait	id8
 a08180	Yellow	Jaune	fait	id8
 a08194	Red	Rouge	fait	id8
-a081a0	Red Brown	Rouge Brun	brouillon	id8
+a081a0	Red Brown	Brun rouge	brouillon	id8
 a081bc	Black	Noir	fait	id8
 a081d0	White	Blanc	fait	id8
 a081e4	Casual	Casual	brouillon	id8
 a081fc	Cool	Cool	fait	id8
 a0820c	Chic	Chic	brouillon	id8
-a0821c	Business Black	Business Black	brouillon	id8
-a08240	Business Brown	Business Brown	brouillon	id8
+a0821c	Business Black	Noir bureau	brouillon	id8
+a08240	Business Brown	Marron bureau	brouillon	id8
 a08264	Red	Rouge	fait	id8
 a08270	Blue	Bleu	fait	id8
 a08280	Brown	Marron	fait	id8
@@ -181,7 +181,7 @@ a082b4	Red	Rouge	fait	id8
 a082c0	Blue	Bleu	fait	id8
 a082d0	Black	Noir	fait	id8
 a082e4	White	Blanc	fait	id8
-a082f8	Camouflage pattern	Motif camouflage	brouillon	id8
+a082f8	Camouflage pattern	Camouflage	brouillon	id8
 a08308	Red	Rouge	fait	id8
 a08314	Blue	Bleu	fait	id8
 a08324	White	Blanc	fait	id8
@@ -202,8 +202,8 @@ a08428	Orange	Orange	fait	id8
 a0843c	Purple	Violet	fait	id8
 a08450	White	Blanc	fait	id8
 a08464	Bunta's eyes	Yeux de Bunta	fait	id8
-a08480	Nakazato's eyes	Yeux de Nakazato	fait	id8
-a0848c	[Nakazato's Eyes]	[Le regard de Nakazato]	fait	id8
+a08480	Nakazato's eyes	Yeux Nakazato	fait	id8
+a0848c	[Nakazato's Eyes]	[Yeux Nakazato]	fait	id8
 a08498	Dejected	Abattu	fait	id8
 a084a0	[Dejected]	[Abattu]	fait	id8
 a084a8	Excited	Excite	fait	id8
@@ -229,7 +229,7 @@ a085cc	Surprise	Surprise	fait	id8
 a085d4	[Surprise]	[Surprise]	fait	id8
 a085dc	Outraged	Indigne	fait	id8
 a085e8	Crying	En pleurs	fait	id8
-a085f0	[Crying]	[pleure]	fait	id8
+a085f0	[Crying]	[En pleurs]	fait	id8
 a085f8	Taunting	Provocant	fait	id8
 a0860c	Normal	Normal	fait	id8
 a0861c	Serious	Serieux	fait	id8
@@ -237,7 +237,7 @@ a0862c	Surprise	Surprise	fait	id8
 a08634	[Surprise]	[Surprise]	fait	id8
 a0863c	Outraged	Indigne	fait	id8
 a08648	Crying	En pleurs	fait	id8
-a08650	[Crying]	[pleure]	fait	id8
+a08650	[Crying]	[En pleurs]	fait	id8
 a08658	Taunting	Provocant	fait	id8
 a0866c	Normal	Normal	fait	id8
 a0867c	Serious	Serieux	fait	id8
@@ -245,7 +245,7 @@ a0868c	Surprise	Surprise	fait	id8
 a08694	[Surprise]	[Surprise]	fait	id8
 a0869c	Outraged	Indigne	fait	id8
 a086a8	Crying	En pleurs	fait	id8
-a086b0	[Crying]	[pleure]	fait	id8
+a086b0	[Crying]	[En pleurs]	fait	id8
 a086b8	Taunting	Provocant	fait	id8
 a086cc	Normal	Normal	fait	id8
 a086dc	Serious	Serieux	fait	id8

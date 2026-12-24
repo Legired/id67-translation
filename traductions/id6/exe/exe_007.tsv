@@ -43,9 +43,9 @@ id	en	fr	statut	note
 9d533c			ignorer	id8
 9d57b4	Missing resource (%s).	Ressource manquante (%s).	fait	id8
 9d5c60	Sports catalyst	Catalyseur sport	fait	id8
-9d5c70	Sports catalyst owned	Catalyseur sport possede	fait	id8
+9d5c70	Sports catalyst owned	Catalyseur obtenu	fait	id8
 9d5c84	Sports catalyst	Catalyseur sport	fait	id8
-9d5c94	Sports catalyst owned	Catalyseur sport possede	fait	id8
+9d5c94	Sports catalyst owned	Catalyseur obtenu	fait	id8
 9d62b8	Sapporo	Sapporo	fait	id8
 9d62c0	Hakodate	Hakodate	fait	id8
 9d62c8	Asahikawa	Asahikawa	fait	id8
@@ -187,13 +187,13 @@ id	en	fr	statut	note
 9f2eec			ignorer	id8
 9f50d0	Yellow	Jaune	fait	id8
 9f50f4			ignorer	id8
-9f5b6c	Regional Qualifier	Qualif. regionale	fait	id8
+9f5b6c	Regional Qualifier	Regionale	fait	id8
 9f5b78			ignorer	id8
 9f6e78	(Info is printed on your next play)	(Infos imprimees au prochain jeu)	fait	id8
 9f7188			ignorer	id8
 9f7498			ignorer	id8
 9f75a0			ignorer	id8
-9f86e0	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	fait	id8
+9f86e0	$u[00a9]SEGA$u[00a9]Shuichi Shigeno/Kodansha	$u[00a9]SEGA$u[00a9]S.Shigeno/Kodansha	fait	id8
 9f8718	Fake Project D	Faux Projet D	fait	id8
 9f873c	Sunny	Sec	fait	id8
 9f8754	Sunny	Sec	fait	id8

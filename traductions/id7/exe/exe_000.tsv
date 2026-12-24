@@ -12,7 +12,7 @@ id	en	fr	statut	note
 9fc348	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
 9fc358	North Kanto	Kanto Nord	fait	id8
 9fc360	South Kanto	Kanto Sud	fait	id8
-9fc368	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+9fc368	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 9fc378	Tokai	Tokai	fait	id8
 9fc380	Kinki	Kinki	fait	id8
 9fc388	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
@@ -24,99 +24,99 @@ id	en	fr	statut	note
 9fc3c8	Other	Autre	fait	id8
 9fc44c	Regional event (%s)	Tournoi regional (%s)	fait	tr
 9fccb4	Store location: %s	Salle : %s	fait	tr
-9fd080	The fight starts now! Aim for the top!	La lutte commence ! Vise le sommet !	fait	id8
-9fd0a4	The fight starts now! Aim for the top!	La lutte commence ! Vise le sommet !	fait	id8
-9fd0c8	The fight starts now! Aim for the top!	La lutte commence ! Vise le sommet !	fait	id8
-9fd0f4	One shot only!! Focus is everything!!	Une seule chance !! Reste concentre !!	fait	id8
-9fd128	One shot only!! Wait for the results!	Une seule chance !! Attends les resultats !	fait	id8
-9fd158	One shot only!! Wait for the results!	Une seule chance !! Attends les resultats !	fait	id8
-9fd190	A short sprint battle!! Settled tonight!!	Bataille eclair !! Tout se joue ce soir !!	fait	id8
-9fd1b8	A short sprint battle!! Settled tonight!!	Bataille eclair !! Tout se joue ce soir !!	fait	id8
-9fd1e0	A short sprint battle!! Settled tonight!!	Bataille eclair !! Tout se joue ce soir !!	fait	id8
-9fd210	Day one! Go for a flying start!!	Premier jour ! Pars en trombe !!	fait	id8
-9fd238	Day one! Go for a flying start!!	Premier jour ! Pars en trombe !!	fait	id8
-9fd260	Day one! Go for a flying start!!	Premier jour ! Pars en trombe !!	fait	id8
-9fd290	The fight starts now! Aim for a prize first!	La lutte commence ! Vise d'abord un prix !	fait	id8
-9fd2b8	Still early! Aim for a prize!!	Ce n'est que le debut ! Vise un prix !!	fait	id8
-9fd2e0	First goal: get past the prize line!!	Premier objectif : passer la barre des prix !!	fait	id8
-9fd30c	The fight starts now! Aim for a prize first!	La lutte commence ! Vise d'abord un prix !	fait	id8
-9fd334	Still early! Aim for a prize!!	Ce n'est que le debut ! Vise un prix !!	fait	id8
-9fd35c	First goal: get past the prize line!!	Premier objectif : passer la barre des prix !!	fait	id8
-9fd388	Almost in the prizes! Give it everything!	Presque dans les prix ! C'est le moment de forcer !	fait	id8
-9fd3b4	Nearly past the prize line! Show your guts!	Presque au-dessus de la barre ! Montre ton cran !	fait	id8
-9fd3e4	A prize is in sight! Push through!	Un prix en vue ! Tiens bon !	fait	id8
-9fd418	Right on the prize line! Stay sharp!	Pile sur la barre des prix ! Reste concentre !	fait	id8
-9fd444	To lock in a prize, climb even higher!	Pour assurer un prix, grimpe encore !	fait	id8
-9fd470	In the prizes for now. Don't get careless!!	Dans les prix pour l'instant. Ne te relache pas !!	fait	id8
-9fd4a4	Prize secured! Next: the rankings!	Prix assure ! Prochain objectif : le classement !	fait	id8
-9fd4d4	You're in the prizes. Next target: the rankings!	Tu es dans les prix, vise maintenant le classement !	fait	id8
-9fd508	The real fight starts here! Go for the rankings!	Le vrai combat commence ! Vise le classement !	fait	id8
-9fd540	Ranking line in sight! Go all out!	Classement en vue ! Fonce !	fait	id8
-9fd570	Almost ranked! This is the key moment!!	Presque classe ! C'est le moment decisif !!	fait	id8
-9fd5a0	The ranking line is almost within reach!!	La barre du classement est presque a portee !!	fait	id8
-9fd5d4	Right on the ranking line! Don't relax for a second!	Pile sur la barre ! Pas une seconde de repit !	fait	id8
-9fd604	On the edge of the rankings! Hang in there!	Au bord du classement ! Accroche-toi !	fait	id8
-9fd630	Don't get pushed out! The ranking line is the toughest zone!	Ne lache rien ! La barre du classement est la plus disputee !	fait	id8
-9fd66c	The rankings are within reach! Next: the top spot!!	Le classement est a ta portee ! Vise la premiere place !!	fait	id8
-9fd69c	Ranked for now! Next goal: the win!!	Classe pour l'instant ! Prochain objectif : la victoire !!	fait	id8
-9fd6cc	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaque a fond !	fait	id8
-9fd708	Title fight! You're the one to win this battle!!	Course au titre ! A toi de remporter ce combat !!	fait	id8
-9fd734	Fight for the top! The strongest heart wins!!	Lutte pour la tete ! Le plus grand coeur gagne !!	fait	id8
-9fd760	Go straight for the win! Victory is yours!!	Fonce vers la victoire ! Elle est a toi !!	fait	id8
-9fd798	The fight starts now! Aim to qualify!	La lutte commence ! Vise la qualification !	fait	id8
-9fd7c0	First, beat the qualifying line time!!	D'abord, bats le temps de qualification !!	fait	id8
-9fd7f4	Aim to qualify! Stay focused and you'll make it!	Vise la qualif ! Concentre-toi et tu y arriveras !	fait	id8
-9fd82c	The fight starts now! Aim to qualify!	La lutte commence ! Vise la qualification !	fait	id8
-9fd854	First, beat the qualifying line time!!	D'abord, bats le temps de qualification !!	fait	id8
-9fd888	Aim to qualify! Stay focused and you'll make it!	Vise la qualif ! Concentre-toi et tu y arriveras !	fait	id8
-9fd8c0	Almost qualified! The regional spot is right there!	Presque qualifie ! La place regionale est a portee !	fait	id8
-9fd8f0	Nearly past the qualifying line! Show your guts!	Presque qualifie ! Montre ton cran !	fait	id8
-9fd924	Qualifying is in sight! Push through!	Qualification en vue ! Tiens bon !	fait	id8
-9fd95c	Right on the qualifying line! Stay sharp!	Pile sur la ligne de qualif ! Reste concentre !	fait	id8
-9fd990	To secure qualifying, shave off every second!	Pour assurer ta qualif, gagne chaque seconde !	fait	id8
-9fd9c4	Qualified for now! But don't get careless!!	Qualifie pour l'instant ! Mais reste vigilant !!	fait	id8
-9fd9fc	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-9fda2c	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-9fda5c	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-9fda94	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-9fdac4	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-9fdaf4	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-9fdb2c	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-9fdb5c	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-9fdb8c	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-9fdbc4	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-9fdbf4	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-9fdc24	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-9fdc5c	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-9fdc8c	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-9fdcbc	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-9fdcf4	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-9fdd28	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-9fdd58	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-9fdd8c	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-9fddc0	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-9fddf0	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-9fde24	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-9fde58	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-9fde88	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-9fdebc	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-9fdef0	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-9fdf20	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-9fdf54	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-9fdf88	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-9fdfb8	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-9fdfec	Ranking line in sight! Go all out!	Classement en vue ! Fonce !	fait	id8
-9fe01c	Almost ranked! This is the key moment!!	Presque classe ! C'est le moment decisif !!	fait	id8
-9fe04c	The ranking line is almost within reach!!	La barre du classement est presque a portee !!	fait	id8
-9fe080	Right on the ranking line! Don't relax for a second!	Pile sur la barre ! Pas une seconde de repit !	fait	id8
-9fe0b0	On the edge of the rankings! Hang in there!	Au bord du classement ! Accroche-toi !	fait	id8
-9fe0dc	Don't get pushed out! The ranking line is the toughest zone!	Ne lache rien ! La barre du classement est la plus disputee !	fait	id8
-9fe118	This is the decisive battle! Fight for the national top!	C'est la bataille decisive ! Vise le sommet national !	fait	id8
-9fe148	Ranked for now! Next goal: the national title!!	Classe pour l'instant ! Prochain objectif : le titre national !!	fait	id8
-9fe17c	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaque a fond !	fait	id8
-9fe1b8	Title fight! Win it and stand atop the nation!!	Course au titre ! Gagne et monte au sommet national !!	fait	id8
-9fe1e8	Fight for the top! The strongest heart wins!!	Lutte pour la tete ! Le plus grand coeur gagne !!	fait	id8
-9fe214	Go straight for the win! Victory is yours!!	Fonce vers la victoire ! Elle est a toi !!	fait	id8
+9fd080	The fight starts now! Aim for the top!	Tout commence ! Visez le sommet !	fait	id8
+9fd0a4	The fight starts now! Aim for the top!	Tout commence ! Visez le sommet !	fait	id8
+9fd0c8	The fight starts now! Aim for the top!	Tout commence ! Visez le sommet !	fait	id8
+9fd0f4	One shot only!! Focus is everything!!	Une seule chance !! Concentration !!	fait	id8
+9fd128	One shot only!! Wait for the results!	Un seul essai ! Attendez le resultat !	fait	id8
+9fd158	One shot only!! Wait for the results!	Un seul essai ! Attendez le resultat !	fait	id8
+9fd190	A short sprint battle!! Settled tonight!!	Bataille eclair ! Tout se joue ce soir !	fait	id8
+9fd1b8	A short sprint battle!! Settled tonight!!	Bataille eclair ! Tout se joue ce soir !	fait	id8
+9fd1e0	A short sprint battle!! Settled tonight!!	Bataille eclair ! Tout se joue ce soir !	fait	id8
+9fd210	Day one! Go for a flying start!!	Premier jour ! Partez en trombe !!	fait	id8
+9fd238	Day one! Go for a flying start!!	Premier jour ! Partez en trombe !!	fait	id8
+9fd260	Day one! Go for a flying start!!	Premier jour ! Partez en trombe !!	fait	id8
+9fd290	The fight starts now! Aim for a prize first!	C'est parti ! Visez un prix !	fait	id8
+9fd2b8	Still early! Aim for a prize!!	Ce n'est que le debut ! Visez un prix !!	fait	id8
+9fd2e0	First goal: get past the prize line!!	D'abord, passez la barre des prix !!	fait	id8
+9fd30c	The fight starts now! Aim for a prize first!	C'est parti ! Visez un prix !	fait	id8
+9fd334	Still early! Aim for a prize!!	Ce n'est que le debut ! Visez un prix !!	fait	id8
+9fd35c	First goal: get past the prize line!!	D'abord, passez la barre des prix !!	fait	id8
+9fd388	Almost in the prizes! Give it everything!	Un prix est proche ! C'est le moment !	fait	id8
+9fd3b4	Nearly past the prize line! Show your guts!	La barre des prix est proche ! Du cran !	fait	id8
+9fd3e4	A prize is in sight! Push through!	Un prix en vue ! Tenez bon !	fait	id8
+9fd418	Right on the prize line! Stay sharp!	Juste sur la barre des prix ! Tenez bon !	fait	id8
+9fd444	To lock in a prize, climb even higher!	Pour assurer un prix, grimpez encore !	fait	id8
+9fd470	In the prizes for now. Don't get careless!!	Dans les prix ! Mais restez vigilant !!	fait	id8
+9fd4a4	Prize secured! Next: the rankings!	Prix assure ! Visez le classement !	fait	id8
+9fd4d4	You're in the prizes. Next target: the rankings!	Dans les prix ! Visez le classement !	fait	id8
+9fd508	The real fight starts here! Go for the rankings!	Le vrai combat commence ! Foncez !	fait	id8
+9fd540	Ranking line in sight! Go all out!	Classement en vue ! Foncez !	fait	id8
+9fd570	Almost ranked! This is the key moment!!	Presque classe ! C'est maintenant !!	fait	id8
+9fd5a0	The ranking line is almost within reach!!	Le classement est presque a portee !!	fait	id8
+9fd5d4	Right on the ranking line! Don't relax for a second!	Juste sur la barre ! Tenez bon !	fait	id8
+9fd604	On the edge of the rankings! Hang in there!	Au bord du classement ! Tenez bon !	fait	id8
+9fd630	Don't get pushed out! The ranking line is the toughest zone!	Ne lachez rien ! La lutte est feroce ici !	fait	id8
+9fd66c	The rankings are within reach! Next: the top spot!!	Classement a portee ! Visez la tete !!	fait	id8
+9fd69c	Ranked for now! Next goal: the win!!	Classe ! Prochain but : la victoire !!	fait	id8
+9fd6cc	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaquez !	fait	id8
+9fd708	Title fight! You're the one to win this battle!!	Course au titre ! A vous de gagner !!	fait	id8
+9fd734	Fight for the top! The strongest heart wins!!	Lutte en tete ! Le mental fera tout !!	fait	id8
+9fd760	Go straight for the win! Victory is yours!!	Foncez vers le titre ! Il est a vous !!	fait	id8
+9fd798	The fight starts now! Aim to qualify!	Tout commence ! Visez la qualif !	fait	id8
+9fd7c0	First, beat the qualifying line time!!	D'abord, battez le temps de qualif !!	fait	id8
+9fd7f4	Aim to qualify! Stay focused and you'll make it!	Visez la qualif ! Restez concentre !	fait	id8
+9fd82c	The fight starts now! Aim to qualify!	Tout commence ! Visez la qualif !	fait	id8
+9fd854	First, beat the qualifying line time!!	D'abord, battez le temps de qualif !!	fait	id8
+9fd888	Aim to qualify! Stay focused and you'll make it!	Visez la qualif ! Restez concentre !	fait	id8
+9fd8c0	Almost qualified! The regional spot is right there!	Presque qualifie ! La region vous attend !	fait	id8
+9fd8f0	Nearly past the qualifying line! Show your guts!	Presque qualifie ! Montrez votre cran !	fait	id8
+9fd924	Qualifying is in sight! Push through!	Qualification en vue ! Tenez bon !	fait	id8
+9fd95c	Right on the qualifying line! Stay sharp!	Juste sur la barre ! Restez concentre !	fait	id8
+9fd990	To secure qualifying, shave off every second!	Pour assurer, chaque seconde compte !	fait	id8
+9fd9c4	Qualified for now! But don't get careless!!	Qualifie ! Mais restez vigilant !!	fait	id8
+9fd9fc	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+9fda2c	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+9fda5c	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+9fda94	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+9fdac4	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+9fdaf4	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+9fdb2c	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+9fdb5c	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+9fdb8c	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+9fdbc4	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+9fdbf4	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+9fdc24	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+9fdc5c	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+9fdc8c	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+9fdcbc	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+9fdcf4	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+9fdd28	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+9fdd58	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+9fdd8c	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+9fddc0	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+9fddf0	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+9fde24	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+9fde58	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+9fde88	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+9fdebc	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+9fdef0	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+9fdf20	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+9fdf54	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+9fdf88	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+9fdfb8	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+9fdfec	Ranking line in sight! Go all out!	Classement en vue ! Foncez !	fait	id8
+9fe01c	Almost ranked! This is the key moment!!	Presque classe ! C'est maintenant !!	fait	id8
+9fe04c	The ranking line is almost within reach!!	Le classement est presque a portee !!	fait	id8
+9fe080	Right on the ranking line! Don't relax for a second!	Juste sur la barre ! Tenez bon !	fait	id8
+9fe0b0	On the edge of the rankings! Hang in there!	Au bord du classement ! Tenez bon !	fait	id8
+9fe0dc	Don't get pushed out! The ranking line is the toughest zone!	Ne lachez rien ! La lutte est feroce ici !	fait	id8
+9fe118	This is the decisive battle! Fight for the national top!	Moment decisif ! Visez le titre national !	fait	id8
+9fe148	Ranked for now! Next goal: the national title!!	Classe ! Prochain but : le titre national !!	fait	id8
+9fe17c	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaquez !	fait	id8
+9fe1b8	Title fight! Win it and stand atop the nation!!	Course au titre ! Au sommet du pays !!	fait	id8
+9fe1e8	Fight for the top! The strongest heart wins!!	Lutte en tete ! Le mental fera tout !!	fait	id8
+9fe214	Go straight for the win! Victory is yours!!	Foncez vers le titre ! Il est a vous !!	fait	id8
 9fe544	National	National	fait	id8
 9fe6d8			ignorer	tr
 9fe6e8	Regional event (%s)	Tournoi regional (%s)	fait	tr
@@ -177,22 +177,22 @@ a03c8c	%s Not qualified	%s Elimine	fait	tr
 a03c98	%s Winner	%s Gagnant	fait	tr
 a03ca8	%s Prize won	%s Prix gagne	fait	tr
 a03cb0	%s No prize	%s Sans prix	fait	tr
-a03e6c	Partner Rival	Rival partenaire	fait	id8
+a03e6c	Partner Rival	Rival du part.	fait	id8
 a03e80	Partner	Partenaire	fait	id8
 a03e8c	Rival	Rival	fait	id8
-a03e98	You	Toi	fait	id8
-a03ea0	%s: Gold Double Ace at point%d!	%s : double as or au point%d !	fait	id8
+a03e98	You	Vous	fait	id8
+a03ea0	%s: Gold Double Ace at point%d!	%s : double as or, point%d !	fait	id8
 a03ed0	%s: Gold at point%d!	%s : or au point%d !	fait	id8
-a03eec	%s: Silver Double Ace at point%d!	%s : double as argent au point%d !	fait	id8
+a03eec	%s: Silver Double Ace at point%d!	%s : double as argent, point%d !	fait	id8
 a03f1c	%s: Silver at point%d!	%s : argent au point%d !	fait	id8
-a03f78	%s missed point%d...	%s a rate le point%d...	fait	id8
+a03f78	%s missed point%d...	%s rate le point%d...	fait	id8
 a04534	Double Ace!	Double as !	fait	id8
 a04544	Miss	Rate	fait	id8
 a04554	None	Aucun	fait	id8
-a0455c	Partner Rival	Rival partenaire	fait	id8
+a0455c	Partner Rival	Rival du part.	fait	id8
 a04570	Partner	Partenaire	fait	id8
 a0457c	Rival	Rival	fait	id8
-a04588	You	Toi	fait	id8
+a04588	You	Vous	fait	id8
 a04590	Bubble: %s %s	Bulle : %s %s	fait	id8
 a0487c	%s is open to store battles	%s attend un duel en salle	fait	tr
 a06e7c	Special	Special	fait	id8
@@ -221,8 +221,8 @@ a07098	Leather	Blouson cuir	fait	id8
 a070b4	Denim	Veste jean	fait	id8
 a070d0	Overalls	Salopette	fait	id8
 a070ec	Jumper	Blouson	fait	id8
-a07104	Blouson	Blouson court	fait	id8
-a07118	Leather blouson	Blouson en cuir	fait	id8
+a07104	Blouson	Bomber	fait	id8
+a07118	Leather blouson	Bomber cuir	fait	id8
 a07138	Down	Doudoune	fait	id8
 a07148	Down vest	Doudoune SM	fait	id8
 a07164	Suit	Costume	fait	id8
@@ -234,13 +234,13 @@ a071dc	Tank top	Debardeur	fait	id8
 a071f8	String vest	Maillot filet	fait	id8
 a07218	Henley neck	Col tunisien	fait	id8
 a0723c	Polo shirt	Polo	fait	id8
-a07254	Shirt (thick)	Chemise (epaisse)	fait	id8
-a07270	Shirt (thin)	Chemise (fine)	fait	id8
+a07254	Shirt (thick)	Chemise 1	fait	id8
+a07270	Shirt (thin)	Chemise 2	fait	id8
 a0728c	T-shirt	T-shirt	fait	id8
 a072a0	Special	Special	fait	id8
-a072b4	Red contacts	Lentilles rouges	fait	id8
-a072cc	Yellow contacts	Lentilles jaunes	fait	id8
-a072e4	Blue contacts	Lentilles bleues	fait	id8
+a072b4	Red contacts	Yeux rouges	fait	id8
+a072cc	Yellow contacts	Yeux jaunes	fait	id8
+a072e4	Blue contacts	Yeux bleus	fait	id8
 a072fc	Sexy	Sexy	fait	id8
 a07310	Droopy eyes	Yeux tombants	fait	id8
 a07320	Narrow	Plisses	fait	id8
@@ -248,4 +248,4 @@ a07334	Cool	Cool	fait	id8
 a07344	Sharp	Percant	fait	id8
 a07360	Normal	Normal	fait	id8
 a07374	Special	Special	fait	id8
-a07388	Goatee	Barbe de bouc	brouillon	id8
+a07388	Goatee	Bouc	brouillon	id8

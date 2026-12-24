@@ -12,9 +12,9 @@ id	en	fr	statut	note
 9c7324	Injury	Blessure	brouillon	id8
 9c7334	Necktie	Cravate	brouillon	id8
 9c7344	Scarf / Muffler	Echarpe / Foulard	fait	tr
-9c7360	Choker	Choker	fait	id8
+9c7360	Choker	Ras-de-cou	fait	id8
 9c7374	Necklace	Collier	fait	id8
-9c738c	Sunglasses	Lunettes de soleil	fait	id8
+9c738c	Sunglasses	Solaires	fait	id8
 9c73a4	Rimless	Sans monture	fait	id8
 9c73bc	Plastic	Plastique	fait	id8
 9c73d4	Metal	Metal	fait	id8
@@ -22,28 +22,28 @@ id	en	fr	statut	note
 9c73fc	Street	Street	fait	tr
 9c7410	Sunglasses on head	Lunettes sur la tete	fait	tr
 9c7434	Bandana	Bandana	brouillon	id8
-9c7448	Hunting	Hunting	brouillon	id8
+9c7448	Hunting	Casq. plate	brouillon	id8
 9c7460	Beanie	Bonnet	fait	id8
 9c7470	Cap (backward)	Casquette (arriere)	fait	tr
 9c748c	Cap (forward)	Casquette (avant)	fait	tr
 9c74a8	Afro	Afro	fait	id8
 9c74b8	Dreadlocks	Dreadlocks	brouillon	id8
 9c74d0	Wild back	Coiffe arriere	fait	tr
-9c74e8	Slicked-back hair	Cheveux plaques en arriere	brouillon	id8
-9c7508	pompadour	banane	brouillon	id8
-9c7520	Soft pompadour	banane souple	brouillon	id8
-9c753c	Soft mohawk	Mohican leger	brouillon	id8
-9c7558	Wild Wolf	Wild Wolf	brouillon	id8
+9c74e8	Slicked-back hair	Plaque arr.	brouillon	id8
+9c7508	pompadour	Banane	brouillon	id8
+9c7520	Soft pompadour	Banane douce	brouillon	id8
+9c753c	Soft mohawk	Crete douce	brouillon	id8
+9c7558	Wild Wolf	Wolf rebelle	brouillon	id8
 9c7574	Bob cut	Carre	fait	tr
 9c7584	Soft short	Court souple	fait	tr
 9c75a0	Cool short	Court cool	fait	id8
-9c75bc	Short	Short	fait	id8
+9c75bc	Short	Court	fait	id8
 9c75d0	Wild short	Court sauvage	fait	tr
-9c75f0	WAX Arrangement	Arrangement WAX	brouillon	id8
-9c7604	Curly Medium	Curly Medium	brouillon	id8
+9c75f0	WAX Arrangement	Style cire	brouillon	id8
+9c7604	Curly Medium	Mi-long boucle	brouillon	id8
 9c762c	Curly short	Court boucle	fait	tr
-9c764c	Center part	Raie au milieu	brouillon	id8
-9c7668	Medium	Medium	brouillon	id8
+9c764c	Center part	Raie milieu	brouillon	id8
+9c7668	Medium	Mi-long	brouillon	id8
 9c7680	Normal	Normal	fait	id8
 9c76ac	Dark	Foncee	fait	id8
 9c76bc	Fair	Claire	fait	id8
@@ -71,19 +71,19 @@ id	en	fr	statut	note
 9c781c	Normal	Normal	fait	id8
 9c782c	Fake Project D T-shirt	T-shirt Faux Projet D	fait	tr
 9c785c	Takumi & Keisuke's yukata	Yukata Takumi & Keisuke	fait	tr
-9c7884	Keisuke's crew outfit	Tenue de disciple de Keisuke	brouillon	id8
+9c7884	Keisuke's crew outfit	Tenue clan Keisuke	brouillon	id8
 9c78ac	Itsuki's first kiss hoodie	Sweat 1er baiser d'Itsuki	fait	tr
 9c78dc	Tomoyuki Tachi's racing suit	Combinaison de Tomoyuki Tachi	fait	tr
-9c790c	Todo Tsunagi	Todo Tsunagi	brouillon	id8
+9c790c	Todo Tsunagi	Combi Todo	brouillon	id8
 9c792c	Project D Matsumoto's overalls	Bleu de Matsumoto (Projet D)	fait	tr
-9c795c	Gas Station Uniform	Uniforme de la station-service	brouillon	id8
+9c795c	Gas Station Uniform	Tenue station-service	brouillon	id8
 9c7988	School uniform (winter coat)	Uniforme scolaire (manteau)	fait	tr
-9c79b8	High School Uniform (Winter)	Uniforme scolaire (hiver)	brouillon	id8
+9c79b8	High School Uniform (Winter)	Lycee (hiver)	brouillon	id8
 9c79dc	Takumi's junior high tracksuit	Survetement college de Takumi	fait	tr
 9c7a08	Suzuki Auto work uniform	Tenue garage Suzuki Auto	fait	tr
-9c7a30	Ryosuke's dress shirt	La chemise de Ryosuke	brouillon	id8
-9c7a58	Bunta's polo shirt	Le polo de Bunta	brouillon	id8
-9c7a80	Bunta's work clothes	Tenue de travail de Bunta	brouillon	id8
+9c7a30	Ryosuke's dress shirt	Chemise de Ryosuke	brouillon	id8
+9c7a58	Bunta's polo shirt	Polo de Bunta	brouillon	id8
+9c7a80	Bunta's work clothes	Bleu de Bunta	brouillon	id8
 9c7aa4	School uniform (summer)	Uniforme scolaire (ete)	fait	tr
 9c7ac8	Takumi's sweatshirt (vol. 1 cover)	Sweat de Takumi (tome 1)	fait	tr
 9c7af8	Black	Noir	fait	id8
@@ -127,7 +127,7 @@ id	en	fr	statut	note
 9c7dd8	Red	Rouge	fait	id8
 9c7de4	Black	Noir	fait	id8
 9c7df8	Green	Vert	fait	id8
-9c7e0c	Red Brown	Rouge Brun	brouillon	id8
+9c7e0c	Red Brown	Brun rouge	brouillon	id8
 9c7e28	Yellow	Jaune	fait	id8
 9c7e3c	Purple	Violet	fait	id8
 9c7e50	Yellow	Jaune	fait	id8
@@ -150,7 +150,7 @@ id	en	fr	statut	note
 9c7f9c	Blue	Bleu	fait	id8
 9c7fac	Black	Noir	fait	id8
 9c7fc0	White	Blanc	fait	id8
-9c7fd4	Camouflage pattern	Motif camouflage	brouillon	id8
+9c7fd4	Camouflage pattern	Camouflage	brouillon	id8
 9c7fe4	Red	Rouge	fait	id8
 9c7ff0	Blue	Bleu	fait	id8
 9c8000	White	Blanc	fait	id8
@@ -222,7 +222,7 @@ id	en	fr	statut	note
 9c8548	Fired Up	Motive	fait	id8
 9c8558	Mask	Masque	fait	id8
 9c8568	Sulking	Boudeur	fait	id8
-9c8578	Wild Beard	Barbe sauvage	brouillon	id8
+9c8578	Wild Beard	Barbe fournie	brouillon	id8
 9c8590	Gentleman's mustache	Moustache distinguee	fait	tr
 9c85a4	Stubble	Barbe de 3 jours	fait	tr
 9c85bc	Mustache & goatee	Moustache et bouc	fait	tr
@@ -237,7 +237,7 @@ id	en	fr	statut	note
 9c8690	Full Lips	Pulpeuses	fait	id8
 9c86a4	Medium shock	Choc moyen	fait	tr
 9c86bc	Normal	Normal	fait	id8
-9c86d0	Wild Beard	Barbe sauvage	brouillon	id8
+9c86d0	Wild Beard	Barbe fournie	brouillon	id8
 9c86e8	Gentleman's mustache	Moustache distinguee	fait	tr
 9c86fc	Stubble	Barbe de 3 jours	fait	tr
 9c8714	Mustache & goatee	Moustache et bouc	fait	tr

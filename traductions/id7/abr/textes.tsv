@@ -7,11 +7,11 @@ d734774d20			ignorer	id8
 4a8f998d1c	(vide)	$f[0]$x[14]$y[14]Centrez le volant, puis appuyez sur START. 	fait	id8
 73053fb630			ignorer	id8
 0650f3c197	(vide)	(vide)	fait	id8
-9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. Pour recommencer : TEST MODE, INPUT ASSIGNMENTS.	fait	id8
+9b16cde525	(vide)	$f[0]$x[13]$y[14]Reglage termine. A refaire via INPUT ASSIGNMENTS (TEST MODE).	fait	id8
 c1447c54c3			ignorer	id8
 ba17c71e51			ignorer	id8
 15d2cd2f64	(vide)	(vide)	fait	id8
-f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez ni au volant, ni au frein, ni a l'accelerateur !	fait	id8
+f0f2a6d7ab	(vide)	$f[0]$x[14]$y[14]Ne touchez pas au volant ni aux pedales !	fait	id8
 ef87267aa3	(vide)	$f[0]$x[14]$y[14]S'il reste une carte dans le lecteur, retirez-la.	fait	id8
 5c5d5c321f			ignorer	id8
 0be981ee92			ignorer	id8
@@ -45,7 +45,7 @@ b7101c4272	This event is one try only.	Un seul essai pour cet event.	fait	id8
 59caf4b9d9	Last event results!	Resultats du dernier event !	fait	id8
 87d2ebef65			ignorer	id8
 3acbe1254b	Battle	Duel	fait	id8
-19a0f72736	Happogahara/CCW/Day/Sunny	Happogahara/Gauche/Jour/Sec	fait	id8
+19a0f72736	Happogahara/CCW/Day/Sunny	Happogahara/Gauche/Sec	fait	id8
 109f7d11a0	Event score	Score event	fait	id8
 bd7ca915a4	Event best	Record event	fait	id8
 50bd5bd823	Racer	Pilote	fait	id8
@@ -89,7 +89,7 @@ cbe6d6f8fc			ignorer	tr
 8eee433307	Play data, event news and much more!	Donnees de jeu, infos events et bien plus !	fait	id8
 8c209fc929	Access Initial D.NET	Acces a Initial D.NET	fait	id8
 3d753c027b	and service details here	et infos du service ici	fait	id8
-d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connectez-vous a Initial D.NET avec le mot de passe sous 3 jours	fait	id8
+d84ffeb2fd	Log in to Initial D.NET with the temporary password within 3 days	Connexion a Initial D.NET sous 3 jours	fait	id8
 7d58c649fe			ignorer	tr
 af1e6736a5			ignorer	tr
 b0d3914d51	Empty Mind	L'esprit vide	fait	tr
@@ -116,16 +116,16 @@ ee306b95ad	Conquered	Conquis	fait	tr
 c4667ee2c6	Inbound	Retour	fait	id8
 affa97cfcc	Reverse	Inverse	fait	id8
 d051c5edcd			ignorer	id8
-462fcf3823	Team name: 15 characters max	Nom de la team : 15 caracteres max	fait	id8
+462fcf3823	Team name: 15 characters max	Nom d'equipe	fait	id8
 252529e1a9	Lake Akina/CCW	Lac Akina/Gauche	fait	id8
 1d58ac4a0f	Tsubaki Line/Outbound	Tsubaki Line/Aller	fait	id8
-4ce526c786	Akina (Snow)/Inbound	Akina (Neige)/Retour	fait	id8
+4ce526c786	Akina (Snow)/Inbound	Akina neige/Retour	fait	id8
 f352bbd1b9	Parts on	Pieces	fait	tr
 817080c849	Mileage	Distance	fait	tr
 96585e9419	Tuning	Preparation	fait	tr
 999e547f04	Setup	Reglage	fait	tr
 6e9b09c1af	6MT	BV6	fait	id8
-7f1f921f59	Add new car	Ajouter auto	fait	id8
+7f1f921f59	Add new car	Nouvelle auto	fait	id8
 269b0f92e4	Cancel	Annuler	fait	id8
 8129b21f9b	Dark Brownish Gray Mica Metallic	Dark Brownish Gray Mica Metallic	fait	id8
 615b9a6893	CBY Rear Gate TYPE 2 + CUSCO GT Wing	CBY Rear Gate TYPE 2 + CUSCO GT Wing	fait	id8
@@ -179,11 +179,11 @@ c92b4cda8b	Yes	Oui	fait	id8
 f901585367	No	Non	fait	id8
 f3926a90f4	Away	Voyage	fait	id8
 8d70c0d7f2	Retry	Encore	fait	id8
-856fa4bd00	n plays until license renewal	Permis a renouveler dans n parties	fait	id8
+856fa4bd00	n plays until license renewal	A renouveler dans n parties	fait	id8
 22aedac02f	Renew soon	A renouveler	fait	jeu
-81ae7b9b13	Initial D AA Tips	Initial D AA Conseils	fait	id8
+81ae7b9b13	Initial D AA Tips	Astuces ID AA	fait	id8
 573f05813a	Accept the challenge?	Accepter le defi ?	fait	id8
-f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece de perso !!	fait	id8
+f99895ee2f	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece d'avatar !!	fait	id8
 df24cd35a2	$x[38]$y[36]Yes$t[10:0]	$x[38]$y[36]Oui$t[10:0]	fait	id8
 2a178f9b3e	$x[38]$y[36]No$t[2:0]$t[2:0]	$x[38]$y[36]Non$t[2:0]$t[2:0]	fait	id8
 249527c6ce	$x[38]$y[36]Again$t[10:0]	$x[38]$y[36]Encore$t[10:0]	fait	id8
@@ -195,22 +195,22 @@ da568df0b0	Choose a maker	Choisissez une marque	fait	jeu
 f4c69f0508	then press START	puis START	fait	jeu
 0d93072fe3	Choose a car	Choisissez une voiture	fait	id8
 ff7bb35055	Choose a body color	Choisissez la couleur	fait	id8
-c8ab105388	Choose the transmission	Choisissez la boite de vitesses	fait	id8
+c8ab105388	Choose the transmission	Choisissez la boite	fait	id8
 dfd2b02adc	Choose a number plate	Choisissez une plaque	fait	tr
 c1d5750ef7	Choose the car to drive	Choisissez votre voiture	fait	id8
-ca12c45c4f	Choose the car to scrap	Choisissez l'auto a supprimer	fait	id8
+ca12c45c4f	Choose the car to scrap	Voiture a supprimer ?	fait	id8
 1bf973c7ad	First scrap one car from the garage,	Retirez d'abord une auto du garage,	fait	tr
 d70288a9ee	then go on to the new car shop.	puis passez a l'achat.	fait	tr
 73249ef009	Choose a parts shop	Choisissez une boutique	fait	tr
-da207a3414	Skip the parts shop and go to mode select	Passer le magasin et choisir le mode	fait	id8
+da207a3414	Skip the parts shop and go to mode select	Passer et choisir le mode	fait	id8
 66f64e2346	Rankings, racer teams	Classements, equipes	fait	id8
 6124b1eee1	and lots more content!	et plein de contenus !	fait	id8
 2016cf0e23	Choose where to put it	Choisissez l'emplacement	fait	id8
 907444c75f	Prize sticker	Sticker prix	fait	id8
-ea8a5b1d6c	Issue a temporary password	Creer un mot de passe provisoire	fait	id8
+ea8a5b1d6c	Issue a temporary password	Creer un mot de passe	fait	id8
 14b3e6a71d	for Initial D.NET?	pour Initial D.NET ?	fait	id8
 df2e3370f7	Temp. password	Mot de passe	fait	id8
-327efe38d6	You can now take a screenshot!	Capture d'ecran debloquee !	fait	id8
+327efe38d6	You can now take a screenshot!	Capture debloquee !	fait	id8
 d89d554bc9	Take a screenshot at the end of the race!	Prenez une capture a la fin de la course !	fait	id8
 f817b20239	One stamp per day.	Un tampon par jour.	fait	id8
 1ba279ba3d	Bucket seat / Yellow	Baquet / Jaune	fait	id8
@@ -225,8 +225,8 @@ d25e87e720	Class down to SSS	Retrograde en SSS	fait	id8
 9fa37e6722	Class up!!	Classe sup. !!	fait	id8
 647472584d	For the next class,	Classe suivante :	fait	id8
 15b72d070d	you need LEVEL	LEVEL requis	fait	id8
-045bcff769	Take a screenshot	Prendre une capture	fait	id8
-7b86a95eb5	of this race	de cette course	fait	id8
+045bcff769	Take a screenshot	Capturer	fait	id8
+7b86a95eb5	of this race	cette course	fait	id8
 028acbb693	Screenshot taken	Capture prise	fait	id8
 e9f6f66bdd	(choose at the end of the game)	(choix en fin de partie)	fait	id8
 492e3f7f36	No. 13 in total	No 13 au total	fait	id8
@@ -237,11 +237,11 @@ b3a6344ebf			ignorer	id8
 ad93af4d92	- MISSION CLEAR -	- MISSION REUSSIE -	fait	id8
 6377d3d4da	Mission level	Niveau mission	fait	id8
 6d056c56b4	up!	superieur !	fait	id8
-7bb046f808	Driver's points ****pts. open!!	Driver's points ****pts. ouverts !!	fait	id8
-99eff6cfe5	You get it on your next play.	A gagner a la prochaine partie.	fait	id8
+7bb046f808	Driver's points ****pts. open!!	Points pilote ****pts. ouverts !!	fait	id8
+99eff6cfe5	You get it on your next play.	A la prochaine partie.	fait	id8
 c3bb8557f2			ignorer	tr
 7cb8bbe7fe	Choose a story	Choisissez l'histoire	fait	tr
-3766ce2121	Choose a stage	Choisissez une etape	fait	id8
+3766ce2121	Choose a stage	Choisissez l'etape	fait	id8
 5e8157b2d7	The Tightening Net	L'etau se resserre	fait	tr
 2e5c93668f	Ep. 6	Ep. 6	fait	tr
 15feb4112c	Kita-Kanto's Fastest: Fireball Boy	Le plus rapide : Fireball Boy	fait	tr
@@ -300,16 +300,16 @@ a4eedf4fcb	Choose one sticker	Choisissez un sticker	fait	id8
 82f9095366	It will be put on your car at the end of the game	Il sera pose a la fin de la partie	fait	id8
 c539a66ed7	3 coins	3 pieces	fait	tr
 dbf7adc49c	(vide)	(vide)	fait	id8
-868127af34	Save your Time Attack records	Gardez vos records Time Attack	fait	id8
-b44074014d	and play National Tag Battle.	et jouez au Duel en duo national.	fait	id8
+868127af34	Save your Time Attack records	Gardez vos records,	fait	id8
+b44074014d	and play National Tag Battle.	jouez au Duo national.	fait	id8
 ff7d7decae	<Please note>	<Attention>	fait	id8
-7a23919bf8	- This Initial D license is for this location test only.	- Ce permis Initial D ne sert que pour ce test en salle.	fait	id8
+7a23919bf8	- This Initial D license is for this location test only.	- Ce permis ne sert que pour ce test.	fait	id8
 e2ad2ed123	It can't be carried over to the final version.	Il ne passera pas sur la version finale.	fait	id8
-e8edc23b97	- All cars you buy start at SPEC-5.	- Toutes les autos achetees demarrent en SPEC-5.	fait	id8
+e8edc23b97	- All cars you buy start at SPEC-5.	- Les autos demarrent en SPEC-5.	fait	id8
 8a8877c143	- Force quit is ON from the start on this license.	- L'abandon est active d'office sur ce permis.	fait	id8
-13680a8e64	Your details will be saved on the license	Vos infos seront inscrites sur le permis	fait	id8
+13680a8e64	Your details will be saved on the license	Vos infos iront sur le permis	fait	id8
 5e16c3d1bd	Fill the My Chara gauge in National Tag and more:	Remplissez la jauge d'avatar (Duo national...) :	fait	tr
-e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces de perso.	fait	id8
+e6e90927d0	Win My Chara parts and customize.	Gagnez des pieces d'avatar.	fait	id8
 d164bf2aee	What you enter is used for rankings, profiles and replays,	Ces donnees servent au classement, au profil et aux replays,	fait	tr
 60ef549f99	and is shown in game, on related sites and in magazines.	et paraissent en jeu, sur les sites lies et en magazine.	fait	tr
 98fdfc0a74			ignorer	id8
@@ -319,7 +319,7 @@ a22232b65a	please enter	a saisir	fait	tr
 8457ea8546	License issued	Permis cree	fait	id8
 87ae252dba	Your home area:	Votre region :	fait	id8
 af2f002973	(vide)	(vide)	fait	id8
-b59c40daea	It is set the next time you play online.	Elle sera fixee a la prochaine partie en ligne.	fait	id8
+b59c40daea	It is set the next time you play online.	Fixee a la prochaine partie en ligne.	fait	id8
 2852445e54	It is used for Time Attack, street racer events, etc.	Elle sert au Time Attack, aux evenements, etc.	fait	id8
 a8a3d33cb7	After the game, don't forget	Apres la partie, n'oubliez pas	fait	id8
 3906475e0f	to take your license with you.	de reprendre votre permis.	fait	id8
@@ -328,7 +328,7 @@ a8a3d33cb7	After the game, don't forget	Apres la partie, n'oubliez pas	fait	id8
 1d190c4dd3			ignorer	tr
 815f52d113	Hokkaido No. 1000	Hokkaido 1000e	fait	tr
 5d98597567			ignorer	tr
-93c6885848	Use the carry-over bonus frame?	Mettre le cadre bonus de transfert ?	fait	id8
+93c6885848	Use the carry-over bonus frame?	Mettre le cadre bonus ?	fait	id8
 d6ddf86b74	Time to renew your Initial D license	Permis Initial D a renouveler	fait	tr
 09cb00ac25	Renew it to keep playing with your data.	Renouvelez-le pour garder vos donnees.	fait	id8
 d950adcbb2	This license can't be used any more.	Ce permis n'est plus utilisable.	fait	tr
@@ -397,17 +397,17 @@ c666c749a7	Battle record, event results, Time Attack	Duels, events, records Time
 24ebd0e543	Change the settings.	Modifier les reglages.	fait	id8
 43888cc181	Press [VIEW CHANGE] to finish.	[VIEW CHANGE] pour terminer.	fait	id8
 ba52d97122	Get an Initial D license.	Creer un permis Initial D.	fait	id8
-32327509fb	Choose your My Chara for the game.	Choisissez votre perso.	fait	id8
+32327509fb	Choose your My Chara for the game.	Choisissez votre avatar.	fait	id8
 9fc51b7b65	Enter your driver name for the game.	Entrez votre nom de pilote.	fait	id8
 0db439e5a4	Choose your home area.	Choisissez votre zone.	fait	id8
-bef09a769e	Carry over your Initial D license.	Transferer votre permis Initial D.	fait	id8
-ab8549c3bf	By playing National Battle mode,	En jouant au Duel national,	fait	id8
-767ba6894a	Choose whether to get one.	Choisissez : creer ou non.	fait	id8
-8d576bee9f	Choose whether to upgrade.	Choisissez : mettre a jour ou non.	fait	id8
-c121ebea4d	Choose whether to renew.	Choisissez : renouveler ou non.	fait	id8
+bef09a769e	Carry over your Initial D license.	Transferer votre permis.	fait	id8
+ab8549c3bf	By playing National Battle mode,	Au Duel national,	fait	id8
+767ba6894a	Choose whether to get one.	Creer ou non ?	fait	id8
+8d576bee9f	Choose whether to upgrade.	Mettre a jour ou non ?	fait	id8
+c121ebea4d	Choose whether to renew.	Renouveler ou non ?	fait	id8
 d482bc2084	A license costs XX coins.	Le permis coute XX pieces.	fait	id8
-618420ad8b	It will no longer work in Ver EXP.	Il ne marchera plus sur Ver EXP.	fait	id8
-ecd8a4e975	Renewal costs XX coins.	Le renouvellement coute XX pieces.	fait	id8
+618420ad8b	It will no longer work in Ver EXP.	Inutilisable ensuite sur Ver EXP.	fait	id8
+ecd8a4e975	Renewal costs XX coins.	Renouvellement : XX pieces.	fait	id8
 3c43c54594	Items	Equip.	fait	id8
 0e5c44b578	Muffler	Echapp.	fait	id8
 ddec97c4a3	Wheels	Jantes	fait	id8
@@ -418,19 +418,19 @@ a6fe849c2b	Body color	Couleur	fait	id8
 018b21f24a	Transmission	Transmission	fait	id8
 e86b49e13f	Aero	Aero	fait	id8
 2436ce7f1b	Aero set	Kit aero	fait	id8
-6906da04ec	Front spoiler	Lame avant	fait	id8
-ddbc19b1eb	Side / Fender	Cote / Ailes	fait	id8
-28352d325e	Rear bumper	Pare-chocs ar.	fait	id8
+6906da04ec	Front spoiler	Avant	fait	id8
+ddbc19b1eb	Side / Fender	Cotes	fait	id8
+28352d325e	Rear bumper	Arriere	fait	id8
 7c8e4ee41c	Rear spoiler	Aileron	fait	id8
 4dc83a6f5c	Hood	Capot	fait	id8
 ec092a4eff	Maker	Marque	fait	id8
 9d8622f58f	Part	Piece	fait	id8
 b38a69d848	Price (pts.)	Prix (pts.)	fait	id8
-d6a2fa0607	Driver's points total	Total Driver's points	fait	id8
-355949d6d2	Your parts stocker is full.	Votre stock de pieces est plein.	fait	id8
-df83de9b38	If you buy a part, the fitted one will be scrapped.	La piece montee sera perdue si vous en achetez une.	fait	id8
+d6a2fa0607	Driver's points total	Total points pilote	fait	id8
+355949d6d2	Your parts stocker is full.	Stock de pieces plein.	fait	id8
+df83de9b38	If you buy a part, the fitted one will be scrapped.	A l'achat, la piece montee est perdue.	fait	id8
 375c1f034f	Please tidy your stocker on Initial D.NET.	Rangez votre stock sur Initial D.NET.	fait	id8
-0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces de Takumi Fujiwara (Projet D, fin)	fait	id8
+0f477498bf	Takumi Fujiwara (late Project D) parts	Pieces Takumi Fujiwara (D, fin)	fait	id8
 e579074fa7	As an Initial D.NET member,	Membre Initial D.NET :	fait	tr
 61c4a8b270	buy as many parts as you like in time!	pieces a volonte dans le temps donne !	fait	tr
 5a50b4786e	You can stock and swap parts too.	Pieces en reserve et echanges possibles.	fait	tr
@@ -447,7 +447,7 @@ e16bd43b40	Got the ace!	Ace pris !	fait	tr
 043f42812b	If your partner	Si ton partenaire	fait	tr
 1bab9fdd5b	takes it too: bonus!	le prend : bonus !	fait	tr
 53e8e8c766	Network error	Erreur reseau	fait	id8
-1ba1de13bd	Switching to a COM battle	Passage en duel contre COM	fait	id8
+1ba1de13bd	Switching to a COM battle	Passage contre COM	fait	id8
 4675321ec2	(vide)	(vide)	fait	id8
 6258b6766e	(vide)	(vide)	fait	id8
 ae901f6aa8			ignorer	tr
@@ -458,25 +458,25 @@ be4579ab05	Fake Project D	Faux Projet D	fait	id8
 8705f4f890	Missed it...	Rate...	fait	id8
 475265ac4e	Ahead of your partner at the checkpoint	Devant votre partenaire au checkpoint	fait	tr
 a11750d8c0	Behind your partner at the checkpoint	Derriere votre partenaire au checkpoint	fait	tr
-b38083fffa	Take it for a Double Ace!	Prenez-le : Double Ace !	fait	id8
-093c8e5bee	Take it to stop their Double Ace!	Prenez-le et bloquez leur Double Ace !	fait	id8
+b38083fffa	Take it for a Double Ace!	pour Double Ace !	fait	id8
+093c8e5bee	Take it to stop their Double Ace!	bloque leur Double Ace !	fait	id8
 5049538602	Victory is certain! Finish before your rival!	Victoire assuree ! Finissez avant le rival !	fait	tr
 4201bbbdb1	In a prefecture event	Tournoi de prefecture	fait	tr
 de107d2dce	Tag score this month	Score duo du mois	fait	tr
 486f259cdf	Store rank UP!	Rang en salle UP !	fait	tr
 91ba4a208e	Checkpoint	Checkpoint	fait	id8
-8346505d9a	relative to your partner	par rapport au partenaire	fait	id8
+8346505d9a	relative to your partner	contre votre partenaire	fait	id8
 82d45ef210	Ahead	Av.	fait	id8
 a1a8cfd1de	Behind	Ar.	fait	id8
-4ef8aa5f10	Victory is near!	La victoire est proche !	fait	id8
-46eb95936d	Aim for a higher score!	Visez un meilleur score !	fait	id8
+4ef8aa5f10	Victory is near!	Victoire proche !	fait	id8
+46eb95936d	Aim for a higher score!	Visez plus haut !	fait	id8
 c3bca11337	Take it	Prenez-le	fait	id8
 80d616a9ff	and seal the win!	et gagnez !	fait	id8
 5261982997	New personal best time!!	Nouveau record perso !!	fait	tr
 c4d3978b57	New event best!!	Nouveau record de l'event !!	fait	tr
 fcc5a11b37			ignorer	id8
 bac8b4cc97			ignorer	id8
-c9965bed00	Your tag partner is still racing	Votre partenaire roule encore	fait	id8
+c9965bed00	Your tag partner is still racing	Partenaire en course	fait	id8
 92b3277483	Please wait	Patientez	fait	id8
 730cf8d732	[as of 11.30 20:30]	[au 11.30 20:30]	fait	id8
 d1dad218df	Prize line	Barre des prix	fait	id8
@@ -508,31 +508,31 @@ fe837ba65f	Location	Lieu	fait	id8
 fbf10f5aa5	Store name	Nom de la salle	fait	id8
 56ab2060db			ignorer	id8
 fe8456560d	Challenger	Challenger	fait	id8
-e68999eb20	99 wins in a row	99 victoires de suite	fait	id8
-3a5ce78b76	You choose the course	Vous choisissez le circuit	fait	id8
-83975fb6ea	Your partner chooses the course	Votre partenaire choisit le circuit	fait	id8
-09a062cce6	Your rival chooses the course	Votre rival choisit le circuit	fait	id8
-3ff8f91d1c	Akina/Downhill/Sunny/Night	Akina/Descente/Sec/Nuit	fait	id8
+e68999eb20	99 wins in a row	Serie de 99	fait	id8
+3a5ce78b76	You choose the course	Vous choisissez	fait	id8
+83975fb6ea	Your partner chooses the course	Le partenaire choisit	fait	id8
+09a062cce6	Your rival chooses the course	Le rival choisit	fait	id8
+3ff8f91d1c	Akina/Downhill/Sunny/Night	Akina/Descente/Nuit	fait	id8
 37a135f2dc	If both hold the brake here,	Si les deux freinent ici,	fait	id8
-82b6e5a8ec	the battle has no boost assist for the car behind	le duel se fait sans Boost Assist pour le suiveur	fait	id8
+82b6e5a8ec	the battle has no boost assist for the car behind	le duel se fait sans Boost Assist	fait	id8
 5c46351bf5	Choose your route	Choisissez la route	fait	jeu
 f4c8ccce47	Your partner is	Votre partenaire	fait	id8
 c9d8cb3697	choosing	choisit	fait	id8
 c07b221c54	Choose a game mode	Choisissez le mode de jeu	fait	jeu
 ba7e05b4f0	Your partner is choosing	Votre partenaire choisit	fait	id8
 0691b299c2	Share out the boost	Repartissez le boost	fait	id8
-2580a2ddcc	Your partner is sharing out the boost	Votre partenaire repartit le boost	fait	id8
+2580a2ddcc	Your partner is sharing out the boost	Le partenaire regle le boost	fait	id8
 c5835eed58	Boost shares are set	Boost reparti	fait	id8
 946aa24fe8	Your partner is	Votre partenaire	fait	id8
 75124d1d25			ignorer	id8
-25fb954601	Play your partner's Kanto's Fastest Project	Avancez le Projet Kanto du partenaire	fait	id8
-14a1a3511f	for a bonus on cross marks.	pour un bonus de Cross Marks.	fait	id8
+25fb954601	Play your partner's Kanto's Fastest Project	Projet Kanto du partenaire :	fait	id8
+14a1a3511f	for a bonus on cross marks.	un bonus de Cross Marks.	fait	id8
 956dc83edb			ignorer	id8
 5ef9741084			ignorer	id8
 48bc684b7a	Project of	Projet de	fait	id8
-6665b4e929	Try National Tag Battle for free	Essayez le Duel en duo national gratuitement	fait	id8
+6665b4e929	Try National Tag Battle for free	Duo national : essai gratuit	fait	id8
 9c11f0858c	Your partner is choosing	Votre partenaire choisit	fait	id8
-1ee51cc950	The key to victory:	La cle du succes :	fait	id8
+1ee51cc950	The key to victory:	La cle :	fait	id8
 a99e1354bb	Cornering	Virages	fait	id8
 dd04188d92	Fighting spirit	Combativite	fait	id8
 e8469d1ec6			ignorer	id8
@@ -544,7 +544,7 @@ c711701797	Mako Sato & Sayuki	Mako Sato & Sayuki	fait	id8
 e56c2f9383	Battle points (Legend)	Points de duel (Legende)	fait	tr
 95b38b4a40	Drift bonus	Bonus de drift	fait	tr
 0e1c4ccf78	Initial D.NET bonus	Bonus Initial D.NET	fait	jeu
-13d6668dbc	Driver's points won	Driver's points gagnes	fait	tr
+13d6668dbc	Driver's points won	Points pilote gagnes	fait	tr
 d1f54abec5	You got a screenshot of this race	Capture de cette course obtenue	fait	tr
 6a3c6eabf6	Wins	Victoires	fait	tr
 1bdad99f0e	Store wins	Vict. salle	fait	jeu
@@ -587,7 +587,7 @@ af1a614d96			ignorer	tr
 7d18303c40	$o[2:9900FFFF]SP Red Gradation	$o[2:9900FFFF]SP Degrade rouge	fait	tr
 99655970dc	$o[2:002BAAFF]SP Blue Gradation	$o[2:002BAAFF]SP Degrade bleu	fait	tr
 7bb80a34ef	$o[2:808000FF]SP Yellow Gradation	$o[2:808000FF]SP Degrade jaune	fait	tr
-207855a67c	Takumi Fujiwara parts (early Project D)	Pieces de Takumi Fujiwara (Projet D, debut)	fait	id8
+207855a67c	Takumi Fujiwara parts (early Project D)	Pieces Takumi Fujiwara (D, debut)	fait	id8
 a16d68e40b	Battle with boost ON!	Duel avec boost ON !	fait	tr
 07d6fc9b72	Battle with boost OFF!	Duel avec boost OFF !	fait	tr
 e016de763c	If both players brake, the battle runs without boost assist for the car behind.	Si les deux joueurs freinent, le duel se fait sans boost pour l'auto de derriere.	fait	tr
@@ -598,9 +598,9 @@ d5b2410a2f	Initial D.NET	Initial D.NET	fait	id8
 d873d27b1c	Team	Equipe	fait	id8
 209e7a0464	Team rank	Rang equipe	fait	id8
 b440e3c021	Matching group: CHALLENGE	Groupe : CHALLENGE	fait	id8
-14de867971	You choose the course	Vous choisissez le circuit	fait	id8
-c7450d3919	Your rival chooses the course	Votre rival choisit le circuit	fait	id8
-0f795efd52	Happogahara/CW/Sunny/Night	Happogahara/Droite/Sec/Nuit	fait	id8
+14de867971	You choose the course	Vous choisissez	fait	id8
+c7450d3919	Your rival chooses the course	Le rival choisit	fait	id8
+0f795efd52	Happogahara/CW/Sunny/Night	Happogahara/Droite/Nuit	fait	id8
 8ca9e93d75			ignorer	id8
 9ae9f6598d			ignorer	id8
 220cc00e83	Happogahara/Outbound	Happogahara/Aller	fait	id8
@@ -645,14 +645,14 @@ d84ea0a115			ignorer	tr
 09d097ef94	CCW	Gauche	fait	tr
 d6a131f259	CW	Droite	fait	tr
 7e044a9d50	Practice against COM characters from the manga	Entrainement contre les persos du manga (COM)	fait	tr
-c249230baa	Happogahara/Downhill/Sunny/Day	Happogahara/Descente/Sec/Jour	fait	id8
-9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. Alors, tu cours sur plein de cols...	fait	id8
-c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets vraiment toute ta vie, hein ?	fait	id8
-8cc172d3ef	I can't fall behind either... How about a battle?	Je ne peux pas rester derriere... On fait un duel ?	fait	id8
+c249230baa	Happogahara/Downhill/Sunny/Day	Happogahara/Descente	fait	id8
+9c62a7dcca	Long time no see. So you run all kinds of passes...	Ca fait un bail. T'es de tous les cols...	fait	id8
+c1af0a9f1b	You're putting your whole life into it, aren't you?	Tu y mets toute ta vie, hein ?	fait	id8
+8cc172d3ef	I can't fall behind either... How about a battle?	Je dois pas trainer... On fait un duel ?	fait	id8
 ce3e352b40	Challenger	Challenger	fait	id8
 28b387d091	Battle course	Circuit	fait	id8
 ec99b65ead	Choose a parts shop.	Choisissez un magasin.	fait	id8
 1d06190dbf	Skip	Passer	fait	id8
-21b40ca699	Special body colors in stock!	Couleurs speciales en stock !	fait	id8
+21b40ca699	Special body colors in stock!	Couleurs speciales !	fait	id8
 4a11393c24	Go to mode select.	Vers le choix du mode.	fait	id8
-d3472dc814	Driver's points	Driver's points	fait	id8
+d3472dc814	Driver's points	Points pilote	fait	id8

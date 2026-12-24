@@ -45,13 +45,13 @@ a29854			ignorer	id8
 a29884			ignorer	id8
 a29898			ignorer	id8
 a298a4			ignorer	id8
-a2acb0	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
-a2acd0	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
+a2acb0	Body-integrated large resin bumper	Grand pare-chocs resine	fait	id8
+a2acd0	Body-integrated large resin bumper	Grand pare-chocs resine	fait	id8
 a2af30			ignorer	id8
 a2afb4	Ejecting card	Ejection de la carte	fait	id8
 a2afc8	Please wait	Veuillez patienter	fait	id8
 a2afe0	No card inserted	Aucune carte inseree	fait	id8
-a2affc	Please insert your card	Veuillez inserer votre carte	fait	id8
+a2affc	Please insert your card	Inserez votre carte	fait	id8
 a2b018			ignorer	id8
 a2b034	Please wait	Veuillez patienter	fait	id8
 a2b04c			ignorer	id8
@@ -149,8 +149,8 @@ a2d17c			ignorer	id8
 a2d18c			ignorer	id8
 a2d198			ignorer	id8
 a2d1a8			ignorer	id8
-a2d5e0	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
-a2d600	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
+a2d5e0	Body-integrated large resin bumper	Grand pare-chocs resine	fait	id8
+a2d600	Body-integrated large resin bumper	Grand pare-chocs resine	fait	id8
 a2dbb4	Malaysia	Malaisie	fait	id8
 a2dbc0	$x[18]Malaysia$x	$x[18]Malaisie$x	fait	tr
 a2dbd4	Singapore	Singapour	fait	id8
@@ -242,7 +242,7 @@ a64240	Wheel	Jante	fait	id8
 a6424c	Aero set	Kit aero	fait	id8
 a6425c			ignorer	id8
 a64268			ignorer	id8
-a64270	Rear bumper	Pare-chocs ar.	fait	id8
+a64270	Rear bumper	Arriere	fait	id8
 a64280	Rear spoiler	Aileron	fait	id8
 a64290	Hood	Capot	fait	id8
 a6429c	Mirror	Miroir	fait	id8

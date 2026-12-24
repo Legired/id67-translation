@@ -5,11 +5,11 @@ a4a158	The license could not be written	Ecriture du permis impossible	fait	id8
 a4a178	This game won't be saved on the license. $t[0:3]$p[8](402)$p$t	Cette partie ne sera pas enregistree. $t[0:3]$p[8](402)$p$t	fait	id8
 a4a240	The license is jammed	Le permis est coince	fait	id8
 a4a258	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
-a4a298	If the license doesn't come out, call the staff. $t[0:3]$p[8](403)$p$t	Si le permis ne sort pas, appelez le personnel. $t[0:3]$p[8](403)$p$t	fait	id8
+a4a298	If the license doesn't come out, call the staff. $t[0:3]$p[8](403)$p$t	Permis bloque ? Appelez le personnel. $t[0:3]$p[8](403)$p$t	fait	id8
 a4a39c	Shutter error	Erreur du volet	fait	id8
 a4a3b4	Remove any license from the slot and	Retirez tout permis de la fente et	fait	id8
 a4a3d8	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
-a4a418	If you can't remove the license, call the staff. $t[0:3]$p[8](404)$p$t	Si le permis reste coince, appelez le personnel. $t[0:3]$p[8](404)$p$t	fait	id8
+a4a418	If you can't remove the license, call the staff. $t[0:3]$p[8](404)$p$t	Permis coince ? Appelez le personnel. $t[0:3]$p[8](404)$p$t	fait	id8
 a4a538	The license could not be written	Ecriture du permis impossible	fait	id8
 a4a558	This game won't be saved on the license. $t[0:3]$p[8](405)$p$t	Cette partie ne sera pas enregistree. $t[0:3]$p[8](405)$p$t	fait	id8
 a4a628	Card error	Erreur de carte	fait	id8
@@ -33,14 +33,14 @@ a4ac58	the data may be damaged. $t[0:3]$p[8](411)$p$t	les donnees sont peut-etre
 a4acbc	Check that an Initial D license is inserted.	Verifiez qu'un permis Initial D est insere.	fait	id8
 a4ad60	The license was not recognized	Permis non reconnu	fait	id8
 a4ad80	If an Initial D license is inserted,	Si un permis Initial D est insere,	fait	id8
-a4ada8	the data may be damaged. $t[0:3]$p[8](412)$p$t	les donnees sont peut-etre abimees. $t[0:3]$p[8](412)$p$t	fait	id8
+a4ada8	the data may be damaged. $t[0:3]$p[8](412)$p$t	donnees peut-etre abimees. $t[0:3]$p[8](412)$p$t	fait	id8
 a4aeb4	Wrong license format version	Mauvaise version du permis	fait	id8
-a4aee0	The license and this game have different versions.	Le permis et le jeu ont des versions differentes.	fait	id8
+a4aee0	The license and this game have different versions.	Le permis et le jeu different de version.	fait	id8
 a4af28	You can't play with this license. $t[0:3]$p[8](413)$p$t	Impossible de jouer avec ce permis. $t[0:3]$p[8](413)$p$t	fait	id8
 a4b004	The license was not recognized	Permis non reconnu	fait	id8
 a4b060	Please check the license. $t[0:3]$p[8](414)$p$t	Verifiez le permis. $t[0:3]$p[8](414)$p$t	fait	id8
 a4b0d8	Access error	Erreur d'acces	fait	id8
-a4b0e8	A problem occurred while writing the license.	Un probleme est survenu a l'ecriture du permis.	fait	id8
+a4b0e8	A problem occurred while writing the license.	Probleme a l'ecriture du permis.	fait	id8
 a4b118	Please call the staff. $t[0:3]$p[8](415)$p$t	Appelez le personnel. $t[0:3]$p[8](415)$p$t	fait	id8
 a4b1e4	Print error	Erreur d'impression	fait	id8
 a4b1f0	Please call the staff. $t[0:3]$p[8](416)$p$t	Appelez le personnel. $t[0:3]$p[8](416)$p$t	fait	id8
@@ -48,19 +48,19 @@ a4b2a0	Unit error	Erreur d'unite	fait	id8
 a4b2b0	The card reader does not respond.	Le lecteur de cartes ne repond pas.	fait	id8
 a4b2e8	Please call the staff. $t[0:3]$p[8](417)$p$t	Appelez le personnel. $t[0:3]$p[8](417)$p$t	fait	id8
 a4b39c	Access error	Erreur d'acces	fait	id8
-a4b3ac	An error occurred while accessing the license.	Une erreur est survenue a l'acces au permis.	fait	id8
+a4b3ac	An error occurred while accessing the license.	Erreur d'acces au permis.	fait	id8
 a4b3e0	Please call the staff. $t[0:3]$p[8](418)$p$t	Appelez le personnel. $t[0:3]$p[8](418)$p$t	fait	id8
 a4b498	Access error	Erreur d'acces	fait	id8
-a4b4a8	An error occurred while accessing the license.	Une erreur est survenue a l'acces au permis.	fait	id8
+a4b4a8	An error occurred while accessing the license.	Erreur d'acces au permis.	fait	id8
 a4b4d0	Please call the staff. $t[0:3]$p[8](419)$p$t	Appelez le personnel. $t[0:3]$p[8](419)$p$t	fait	id8
 a4b594	Access error	Erreur d'acces	fait	id8
-a4b5a4	An error occurred while accessing the license.	Une erreur est survenue a l'acces au permis.	fait	id8
+a4b5a4	An error occurred while accessing the license.	Erreur d'acces au permis.	fait	id8
 a4b5d8	Please call the staff. $t[0:3]$p[8](420)$p$t	Appelez le personnel. $t[0:3]$p[8](420)$p$t	fait	id8
 a4b6ac	Access error	Erreur d'acces	fait	id8
-a4b6bc	An error occurred while accessing the license.	Une erreur est survenue a l'acces au permis.	fait	id8
+a4b6bc	An error occurred while accessing the license.	Erreur d'acces au permis.	fait	id8
 a4b6f0	Please call the staff. $t[0:3]$p[8](421)$p$t	Appelez le personnel. $t[0:3]$p[8](421)$p$t	fait	id8
-a4b7b4	Your last play data was not saved	La derniere partie n'a pas ete enregistree	fait	id8
-a4b7e0	The data can sometimes be recovered.	Les donnees peuvent parfois etre recuperees.	fait	id8
+a4b7b4	Your last play data was not saved	Derniere partie non enregistree	fait	id8
+a4b7e0	The data can sometimes be recovered.	Recuperation possible.	fait	id8
 a4b820	Please call the staff. $t[0:3]$p[8](422)$p$t	Appelez le personnel. $t[0:3]$p[8](422)$p$t	fait	id8
 a4b8e0	Unit error	Erreur d'unite	fait	id8
 a4b8f0	The card reader does not respond.	Le lecteur de cartes ne repond pas.	fait	id8
@@ -319,99 +319,99 @@ aaa050	Finals: %02ld.%02ld - %02ld.%02ld	Finale : %02ld.%02ld - %02ld.%02ld	fait
 aaa0c8	(%02d.%02d %02d:%02d) 	(%02d.%02d %02d:%02d) 	fait	id8
 aaa130	Racer Event on now!	Evenement en cours !	fait	id8
 aaa164	Challengers wanted!	Challengers demandes !	fait	id8
-aaa184	The fight starts now! Aim for the top!	La lutte commence ! Vise le sommet !	fait	id8
-aaa1cc	The fight starts now! Aim for the top!	La lutte commence ! Vise le sommet !	fait	id8
-aaa214	The fight starts now! Aim for the top!	La lutte commence ! Vise le sommet !	fait	id8
-aaa25c	One shot only!! Focus is everything!!	Une seule chance !! Reste concentre !!	fait	id8
-aaa2b8	One shot only!! Wait for the results!	Une seule chance !! Attends les resultats !	fait	id8
-aaa310	One shot only!! Wait for the results!	Une seule chance !! Attends les resultats !	fait	id8
-aaa368	A short sprint battle!! Settled tonight!!	Bataille eclair !! Tout se joue ce soir !!	fait	id8
-aaa3b8	A short sprint battle!! Settled tonight!!	Bataille eclair !! Tout se joue ce soir !!	fait	id8
-aaa408	A short sprint battle!! Settled tonight!!	Bataille eclair !! Tout se joue ce soir !!	fait	id8
-aaa458	Day one! Go for a flying start!!	Premier jour ! Pars en trombe !!	fait	id8
-aaa4a0	Day one! Go for a flying start!!	Premier jour ! Pars en trombe !!	fait	id8
-aaa4e8	Day one! Go for a flying start!!	Premier jour ! Pars en trombe !!	fait	id8
-aaa530	The fight starts now! Aim for a prize first!	La lutte commence ! Vise d'abord un prix !	fait	id8
-aaa588	Still early! Aim for a prize!!	Ce n'est que le debut ! Vise un prix !!	fait	id8
-aaa5d8	First goal: get past the prize line!!	Premier objectif : passer la barre des prix !!	fait	id8
-aaa620	The fight starts now! Aim for a prize first!	La lutte commence ! Vise d'abord un prix !	fait	id8
-aaa678	Still early! Aim for a prize!!	Ce n'est que le debut ! Vise un prix !!	fait	id8
-aaa6c8	First goal: get past the prize line!!	Premier objectif : passer la barre des prix !!	fait	id8
-aaa710	Almost in the prizes! Give it everything!	Presque dans les prix ! C'est le moment de forcer !	fait	id8
-aaa768	Nearly past the prize line! Show your guts!	Presque au-dessus de la barre ! Montre ton cran !	fait	id8
-aaa7c4	A prize is in sight! Push through!	Un prix en vue ! Tiens bon !	fait	id8
-aaa81c	Right on the prize line! Stay sharp!	Pile sur la barre des prix ! Reste concentre !	fait	id8
-aaa86c	To lock in a prize, climb even higher!	Pour assurer un prix, grimpe encore !	fait	id8
-aaa8d0	In the prizes for now. Don't get careless!!	Dans les prix pour l'instant. Ne te relache pas !!	fait	id8
-aaa924	Prize secured! Next: the rankings!	Prix assure ! Prochain objectif : le classement !	fait	id8
-aaa984	You're in the prizes. Next target: the rankings!	Tu es dans les prix, vise maintenant le classement !	fait	id8
-aaa9e4	The real fight starts here! Go for the rankings!	Le vrai combat commence ! Vise le classement !	fait	id8
-aaaa48	Ranking line in sight! Go all out!	Classement en vue ! Fonce !	fait	id8
-aaaaa8	Almost ranked! This is the key moment!!	Presque classe ! C'est le moment decisif !!	fait	id8
-aaab08	The ranking line is almost within reach!!	La barre du classement est presque a portee !!	fait	id8
-aaab58	Right on the ranking line! Don't relax for a second!	Pile sur la barre ! Pas une seconde de repit !	fait	id8
-aaabb0	On the edge of the rankings! Hang in there!	Au bord du classement ! Accroche-toi !	fait	id8
-aaac04	Don't get pushed out! The ranking line is the toughest zone!	Ne lache rien ! La barre du classement est la plus disputee !	fait	id8
-aaac6c	The rankings are within reach! Next: the top spot!!	Le classement est a ta portee ! Vise la premiere place !!	fait	id8
-aaacd4	Ranked for now! Next goal: the win!!	Classe pour l'instant ! Prochain objectif : la victoire !!	fait	id8
-aaad34	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaque a fond !	fait	id8
-aaad98	Title fight! You're the one to win this battle!!	Course au titre ! A toi de remporter ce combat !!	fait	id8
-aaadec	Fight for the top! The strongest heart wins!!	Lutte pour la tete ! Le plus grand coeur gagne !!	fait	id8
-aaae4c	Go straight for the win! Victory is yours!!	Fonce vers la victoire ! Elle est a toi !!	fait	id8
-aaaeb0	The fight starts now! Aim to qualify!	La lutte commence ! Vise la qualification !	fait	id8
-aaaf00	First, beat the qualifying line time!!	D'abord, bats le temps de qualification !!	fait	id8
-aaaf5c	Aim to qualify! Stay focused and you'll make it!	Vise la qualif ! Concentre-toi et tu y arriveras !	fait	id8
-aaafc0	The fight starts now! Aim to qualify!	La lutte commence ! Vise la qualification !	fait	id8
-aab014	First, beat the qualifying line time!!	D'abord, bats le temps de qualification !!	fait	id8
-aab070	Aim to qualify! Stay focused and you'll make it!	Vise la qualif ! Concentre-toi et tu y arriveras !	fait	id8
-aab0d4	Almost qualified! The regional spot is right there!	Presque qualifie ! La place regionale est a portee !	fait	id8
-aab13c	Nearly past the qualifying line! Show your guts!	Presque qualifie ! Montre ton cran !	fait	id8
-aab1a4	Qualifying is in sight! Push through!	Qualification en vue ! Tiens bon !	fait	id8
-aab20c	Right on the qualifying line! Stay sharp!	Pile sur la ligne de qualif ! Reste concentre !	fait	id8
-aab26c	To secure qualifying, shave off every second!	Pour assurer ta qualif, gagne chaque seconde !	fait	id8
-aab2d0	Qualified for now! But don't get careless!!	Qualifie pour l'instant ! Mais reste vigilant !!	fait	id8
-aab32c	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-aab394	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-aab3f0	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-aab454	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-aab4bc	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-aab518	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-aab57c	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-aab5e4	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-aab640	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-aab6a4	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-aab70c	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-aab768	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-aab7cc	Watch the qualifying line until the end!	Surveille la ligne de qualif jusqu'a la fin !	fait	id8
-aab834	Hold this position until qualifying ends!	Garde cette place jusqu'a la fin des qualifs !	fait	id8
-aab890	Qualifying times change. Stay alert to the end!	Les temps de qualif bougent. Reste vigilant !	fait	id8
-aab8f4	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-aab95c	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-aab9b8	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-aaba18	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-aaba80	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-aabadc	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-aabb3c	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-aabba4	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-aabc00	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-aabc60	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-aabcc4	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-aabd20	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-aabd80	National finals at last! Give it all and get ranked!	Enfin la finale nationale ! Donne tout pour etre classe !	fait	id8
-aabde4	The real show starts in this final! Good luck!!	Le vrai spectacle commence ! Bonne chance !!	fait	id8
-aabe40	On the big national stage, fight fair and square!!	Sur la grande scene nationale, bats-toi loyalement !!	fait	id8
-aabea0	Ranking line in sight! Go all out!	Classement en vue ! Fonce !	fait	id8
-aabf00	Almost ranked! This is the key moment!!	Presque classe ! C'est le moment decisif !!	fait	id8
-aabf60	The ranking line is almost within reach!!	La barre du classement est presque a portee !!	fait	id8
-aabfb0	Right on the ranking line! Don't relax for a second!	Pile sur la barre ! Pas une seconde de repit !	fait	id8
-aac008	On the edge of the rankings! Hang in there!	Au bord du classement ! Accroche-toi !	fait	id8
-aac05c	Don't get pushed out! The ranking line is the toughest zone!	Ne lache rien ! La barre du classement est la plus disputee !	fait	id8
-aac0c4	This is the decisive battle! Fight for the national top!	C'est la bataille decisive ! Vise le sommet national !	fait	id8
-aac130	Ranked for now! Next goal: the national title!!	Classe pour l'instant ! Prochain objectif : le titre national !!	fait	id8
-aac194	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaque a fond !	fait	id8
-aac1f8	Title fight! Win it and stand atop the nation!!	Course au titre ! Gagne et monte au sommet national !!	fait	id8
-aac25c	Fight for the top! The strongest heart wins!!	Lutte pour la tete ! Le plus grand coeur gagne !!	fait	id8
-aac2bc	Go straight for the win! Victory is yours!!	Fonce vers la victoire ! Elle est a toi !!	fait	id8
+aaa184	The fight starts now! Aim for the top!	Tout commence ! Visez le sommet !	fait	id8
+aaa1cc	The fight starts now! Aim for the top!	Tout commence ! Visez le sommet !	fait	id8
+aaa214	The fight starts now! Aim for the top!	Tout commence ! Visez le sommet !	fait	id8
+aaa25c	One shot only!! Focus is everything!!	Une seule chance !! Concentration !!	fait	id8
+aaa2b8	One shot only!! Wait for the results!	Un seul essai ! Attendez le resultat !	fait	id8
+aaa310	One shot only!! Wait for the results!	Un seul essai ! Attendez le resultat !	fait	id8
+aaa368	A short sprint battle!! Settled tonight!!	Bataille eclair ! Tout se joue ce soir !	fait	id8
+aaa3b8	A short sprint battle!! Settled tonight!!	Bataille eclair ! Tout se joue ce soir !	fait	id8
+aaa408	A short sprint battle!! Settled tonight!!	Bataille eclair ! Tout se joue ce soir !	fait	id8
+aaa458	Day one! Go for a flying start!!	Premier jour ! Partez en trombe !!	fait	id8
+aaa4a0	Day one! Go for a flying start!!	Premier jour ! Partez en trombe !!	fait	id8
+aaa4e8	Day one! Go for a flying start!!	Premier jour ! Partez en trombe !!	fait	id8
+aaa530	The fight starts now! Aim for a prize first!	C'est parti ! Visez un prix !	fait	id8
+aaa588	Still early! Aim for a prize!!	Ce n'est que le debut ! Visez un prix !!	fait	id8
+aaa5d8	First goal: get past the prize line!!	D'abord, passez la barre des prix !!	fait	id8
+aaa620	The fight starts now! Aim for a prize first!	C'est parti ! Visez un prix !	fait	id8
+aaa678	Still early! Aim for a prize!!	Ce n'est que le debut ! Visez un prix !!	fait	id8
+aaa6c8	First goal: get past the prize line!!	D'abord, passez la barre des prix !!	fait	id8
+aaa710	Almost in the prizes! Give it everything!	Un prix est proche ! C'est le moment !	fait	id8
+aaa768	Nearly past the prize line! Show your guts!	La barre des prix est proche ! Du cran !	fait	id8
+aaa7c4	A prize is in sight! Push through!	Un prix en vue ! Tenez bon !	fait	id8
+aaa81c	Right on the prize line! Stay sharp!	Juste sur la barre des prix ! Tenez bon !	fait	id8
+aaa86c	To lock in a prize, climb even higher!	Pour assurer un prix, grimpez encore !	fait	id8
+aaa8d0	In the prizes for now. Don't get careless!!	Dans les prix ! Mais restez vigilant !!	fait	id8
+aaa924	Prize secured! Next: the rankings!	Prix assure ! Visez le classement !	fait	id8
+aaa984	You're in the prizes. Next target: the rankings!	Dans les prix ! Visez le classement !	fait	id8
+aaa9e4	The real fight starts here! Go for the rankings!	Le vrai combat commence ! Foncez !	fait	id8
+aaaa48	Ranking line in sight! Go all out!	Classement en vue ! Foncez !	fait	id8
+aaaaa8	Almost ranked! This is the key moment!!	Presque classe ! C'est maintenant !!	fait	id8
+aaab08	The ranking line is almost within reach!!	Le classement est presque a portee !!	fait	id8
+aaab58	Right on the ranking line! Don't relax for a second!	Juste sur la barre ! Tenez bon !	fait	id8
+aaabb0	On the edge of the rankings! Hang in there!	Au bord du classement ! Tenez bon !	fait	id8
+aaac04	Don't get pushed out! The ranking line is the toughest zone!	Ne lachez rien ! La lutte est feroce ici !	fait	id8
+aaac6c	The rankings are within reach! Next: the top spot!!	Classement a portee ! Visez la tete !!	fait	id8
+aaacd4	Ranked for now! Next goal: the win!!	Classe ! Prochain but : la victoire !!	fait	id8
+aaad34	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaquez !	fait	id8
+aaad98	Title fight! You're the one to win this battle!!	Course au titre ! A vous de gagner !!	fait	id8
+aaadec	Fight for the top! The strongest heart wins!!	Lutte en tete ! Le mental fera tout !!	fait	id8
+aaae4c	Go straight for the win! Victory is yours!!	Foncez vers le titre ! Il est a vous !!	fait	id8
+aaaeb0	The fight starts now! Aim to qualify!	Tout commence ! Visez la qualif !	fait	id8
+aaaf00	First, beat the qualifying line time!!	D'abord, battez le temps de qualif !!	fait	id8
+aaaf5c	Aim to qualify! Stay focused and you'll make it!	Visez la qualif ! Restez concentre !	fait	id8
+aaafc0	The fight starts now! Aim to qualify!	Tout commence ! Visez la qualif !	fait	id8
+aab014	First, beat the qualifying line time!!	D'abord, battez le temps de qualif !!	fait	id8
+aab070	Aim to qualify! Stay focused and you'll make it!	Visez la qualif ! Restez concentre !	fait	id8
+aab0d4	Almost qualified! The regional spot is right there!	Presque qualifie ! La region vous attend !	fait	id8
+aab13c	Nearly past the qualifying line! Show your guts!	Presque qualifie ! Montrez votre cran !	fait	id8
+aab1a4	Qualifying is in sight! Push through!	Qualification en vue ! Tenez bon !	fait	id8
+aab20c	Right on the qualifying line! Stay sharp!	Juste sur la barre ! Restez concentre !	fait	id8
+aab26c	To secure qualifying, shave off every second!	Pour assurer, chaque seconde compte !	fait	id8
+aab2d0	Qualified for now! But don't get careless!!	Qualifie ! Mais restez vigilant !!	fait	id8
+aab32c	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+aab394	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+aab3f0	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+aab454	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+aab4bc	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+aab518	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+aab57c	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+aab5e4	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+aab640	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+aab6a4	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+aab70c	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+aab768	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+aab7cc	Watch the qualifying line until the end!	Surveillez la barre jusqu'a la fin !	fait	id8
+aab834	Hold this position until qualifying ends!	Gardez cette place jusqu'a la fin !	fait	id8
+aab890	Qualifying times change. Stay alert to the end!	Les temps bougent. Restez vigilant !	fait	id8
+aab8f4	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+aab95c	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+aab9b8	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+aaba18	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+aaba80	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+aabadc	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+aabb3c	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+aabba4	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+aabc00	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+aabc60	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+aabcc4	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+aabd20	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+aabd80	National finals at last! Give it all and get ranked!	La finale nationale ! Donnez tout !	fait	id8
+aabde4	The real show starts in this final! Good luck!!	Place au vrai spectacle ! Courage !!	fait	id8
+aabe40	On the big national stage, fight fair and square!!	Finale nationale ! Bonne chance !!	fait	id8
+aabea0	Ranking line in sight! Go all out!	Classement en vue ! Foncez !	fait	id8
+aabf00	Almost ranked! This is the key moment!!	Presque classe ! C'est maintenant !!	fait	id8
+aabf60	The ranking line is almost within reach!!	Le classement est presque a portee !!	fait	id8
+aabfb0	Right on the ranking line! Don't relax for a second!	Juste sur la barre ! Tenez bon !	fait	id8
+aac008	On the edge of the rankings! Hang in there!	Au bord du classement ! Tenez bon !	fait	id8
+aac05c	Don't get pushed out! The ranking line is the toughest zone!	Ne lachez rien ! La lutte est feroce ici !	fait	id8
+aac0c4	This is the decisive battle! Fight for the national top!	Moment decisif ! Visez le titre national !	fait	id8
+aac130	Ranked for now! Next goal: the national title!!	Classe ! Prochain but : le titre national !!	fait	id8
+aac194	No mercy between rankers! Attack for real!	Pas de pitie entre classes ! Attaquez !	fait	id8
+aac1f8	Title fight! Win it and stand atop the nation!!	Course au titre ! Au sommet du pays !!	fait	id8
+aac25c	Fight for the top! The strongest heart wins!!	Lutte en tete ! Le mental fera tout !!	fait	id8
+aac2bc	Go straight for the win! Victory is yours!!	Foncez vers le titre ! Il est a vous !!	fait	id8
 aac320	As of %s	Au %s	fait	id8
 aac350	As of $x[36]----$x.$x[36]--$x.$x[36]--$x	Au $x[36]----$x.$x[36]--$x.$x[36]--$x	fait	id8
 aac3f0	Rankings	Classements	fait	id8
@@ -432,28 +432,28 @@ aac5d4	Part bought	Piece achetee	fait	id8
 aac5f8	* The part you had fitted goes to the parts stocker	* La piece montee va dans votre stock	fait	id8
 aac650	Choose the course you're best at.	Choisissez votre meilleur circuit.	fait	id8
 aac6a0	Adjust the in-race volume.	Regle le volume en course.	fait	id8
-aac6e0	Turn rival voices during races on or off.	Active ou non la voix des rivaux en course.	fait	id8
-aac748	Show or hide the course navigator during races.	Affiche ou non le guide du circuit en course.	fait	id8
+aac6e0	Turn rival voices during races on or off.	Voix des rivaux en course.	fait	id8
+aac748	Show or hide the course navigator during races.	Affiche le guide du circuit en course.	fait	id8
 aac7c0	Adjust the steering force feedback.	Regle la force du volant.	fait	id8
-aac818	Adds a force quit function (Legend of the Streets / Time Attack only)	Ajoute l'abandon (Legende des routes / Time Attack seulement)	fait	id8
-aac8d8	Press [START] and [VIEW CHANGE] together to force quit.	[START] et [VIEW CHANGE] ensemble pour abandonner.	fait	id8
+aac818	Adds a force quit function (Legend of the Streets / Time Attack only)	Ajoute l'abandon (Legende / Time Attack seulement)	fait	id8
+aac8d8	Press [START] and [VIEW CHANGE] together to force quit.	Abandon : [START] et [VIEW CHANGE] ensemble.	fait	id8
 aac964	Press [START] to reset all settings.	[START] : tout remettre par defaut.	fait	id8
 aac9ac	Go to mode select.	Vers le choix du mode.	fait	id8
 aac9f4	Press [VIEW CHANGE] to change settings.	[VIEW CHANGE] pour modifier.	fait	id8
-aaca44	License renewal in %d plays	Permis a renouveler dans %d parties	fait	id8
-aaca64	License renewal in %d plays	Permis a renouveler dans %d parties	fait	id8
+aaca44	License renewal in %d plays	Renouvellement dans %d jeux	fait	id8
+aaca64	License renewal in %d plays	Renouvellement dans %d jeux	fait	id8
 aaca84	%d wins	%d vict.	fait	court
 aaca94	%d. to conquer	%d. a conquerir	fait	id8
 aacabc	Cleared	Termine	fait	court
-aacacc	Event best: top %ld%%	Record event : meilleurs %ld%%	fait	id8
+aacacc	Event best: top %ld%%	Record : meilleurs %ld%%	fait	id8
 aacaec	Event best: top %ld%% (not yet)	Record de l'event : top %ld%% (rien)	fait	tr
-aacb18	In the finals	En finale	fait	court
+aacb18	In the finals	Finaliste	fait	court
 aacb30	Event score: top %ld%%	Score event : meilleurs %ld%%	fait	id8
 aacb68	Don't change	Ne pas changer	fait	id8
 aacb80	Don't use	Ne pas mettre	fait	id8
 aacb94	Automatic transmission	Boite automatique	fait	id8
 aacbc0	Manual transmission	Boite manuelle	fait	id8
-aacbe8	Go to game mode select.	Vers le choix du mode de jeu.	fait	id8
+aacbe8	Go to game mode select.	Vers le choix du mode.	fait	id8
 aacc20	An error occurred (%03ld)	Erreur (%03ld)	fait	id8
 aacc64	Canceling	Annulation	fait	id8
 aacc80	Fake Project D	Faux Projet D	fait	id8
@@ -482,16 +482,16 @@ aacef4			ignorer	id8
 aacf1c			ignorer	id8
 aacf44			ignorer	id8
 aacf68			ignorer	id8
-aacfb4	Regional round	Qualif. region	fait	court
-aacfcc	National final	Finale nationale	fait	court
+aacfb4	Regional round	Region	fait	court
+aacfcc	National final	Finale	fait	court
 aacfe4	The store is closed. Licenses can't be used.	La salle est fermee. Permis inutilisables.	fait	id8
 aad034	Licenses can't be used at this time.	Permis inutilisables a cette heure.	fait	id8
 aad080	Closing in %2ld min. Licenses accepted for %2ld more min.	Fermeture dans %2ld min. Permis acceptes encore %2ld min.	fait	id8
 aad114	Licenses can't be used right now.	Permis inutilisables pour l'instant.	fait	id8
 aad150	Licenses can't be used right now. The card reader does not respond. Please call the staff.	Permis inutilisables. Le lecteur de cartes ne repond pas. Appelez le personnel.	fait	id8
-aad1e8	Licenses can't be created, renewed, carried over or reissued. Please ask the staff to refill them.	Impossible de creer, renouveler, transferer ou refaire un permis. Demandez au personnel d'en remettre.	fait	id8
+aad1e8	Licenses can't be created, renewed, carried over or reissued. Please ask the staff to refill them.	Permis indisponibles (creation, renouvellement, transfert). Prevenez le personnel.	fait	id8
 aad284	Store Battle tournament on now!	Tournoi Duel en salle en cours !	fait	court
-aad2a0	The new version has been delivered. Please restart the server BOX and the cabinets.	La nouvelle version est arrivee. Redemarrez le serveur BOX et les bornes.	fait	id8
+aad2a0	The new version has been delivered. Please restart the server BOX and the cabinets.	Nouvelle version recue. Redemarrez le serveur BOX et les bornes.	fait	id8
 aad34c	$c[00FFFFFF]In-store tag tournament on now!$c	$c[00FFFFFF]Tournoi en duo en salle en cours !$c	fait	tr
 aad3c8	$c[FF0000FF]In-store battle: seat setting error$c	$c[FF0000FF]Duel en salle : erreur de siege$c	fait	id8
 aad43c	Racer Event is not available now.	Evenement indisponible pour l'instant.	fait	id8
@@ -501,10 +501,10 @@ aad500	National Battle, Racer Event, National Tag and license renewal, carry-ove
 aad5a8	National Battle, Racer Event and National Tag are not available now.	Duel national, evenement et Duo national indisponibles.	fait	id8
 aad630	Racer Event is not available outside event hours.	Evenement indisponible hors horaires.	fait	id8
 aad678	No message 3	Sans message 3	fait	tr
-aad68c	In-store Battle is not available now.	Duel en salle indisponible pour l'instant.	fait	id8
-aad6b8	In-store Battle and Tag Battle are not available now.	Duel en salle et Duel en duo indisponibles pour l'instant.	fait	id8
-aad750	National Tag is not available now.	Duo national indisponible pour l'instant.	fait	id8
-aad79c	Bad store connection: National Battle is not available	Mauvaise connexion : Duel national indisponible	fait	id8
+aad68c	In-store Battle is not available now.	Duel en salle indisponible.	fait	id8
+aad6b8	In-store Battle and Tag Battle are not available now.	Duel en salle et en duo indisponibles.	fait	id8
+aad750	National Tag is not available now.	Duo national indisponible.	fait	id8
+aad79c	Bad store connection: National Battle is not available	Connexion mauvaise : pas de Duel national	fait	id8
 aad808	The store connection is bad. National Battle and National Tag are not available like this.	La connexion de la salle est mauvaise. Duel national et Duo national indisponibles.	fait	id8
 aad8b4	$c[%s]This seat is set to %s$c	$c[%s]Ce siege est regle sur %s$c	fait	id8
 aad908	$c[%s]This seat is %s$c	$c[%s]Ce siege est %s$c	fait	id8
@@ -518,31 +518,31 @@ aada20	National record	Bilan national	fait	court
 aada40	Store record	Bilan en salle	fait	court
 aada68	1 win in a row!: rival handicap +1	1 victoire ! : handicap rival +1	fait	id8
 aadab0	2 wins in a row!: rival handicap +2	2 victoires ! : handicap rival +2	fait	id8
-aadaf8	Huge streak!: rival handicap MAX	Serie enorme ! : handicap rival MAX	fait	id8
+aadaf8	Huge streak!: rival handicap MAX	Serie ! : handicap rival MAX	fait	id8
 aadb44	%d wins	%d vict.	fait	court
 aadb54	Episode $u[FF1%d]	Episode $u[FF1%d]	fait	court
-aadb8c	Final episode	Dernier episode	fait	court
+aadb8c	Final episode	Fin	fait	court
 aadb9c	Street secrets	Secrets de route	fait	court
 aadba8			ignorer	id8
-aadbb4	NEW record!	NOUVEAU record !	fait	id8
+aadbb4	NEW record!	RECORD !	fait	id8
 aadbd4	<Store record holder>	<Record de la salle>	fait	id8
-aadc00	Defending for %3d days!	Defendu depuis %3d j. !	fait	court
+aadc00	Defending for %3d days!	Tenu depuis %3d j. !	fait	court
 aadc2c	Mild	Doux	fait	id8
 aadc40	Stability	Stabilite	fait	id8
 aadc58	Balance	Equilibre	fait	id8
 aadc6c	Peaky	Nerveux	fait	id8
-aadc80	A new car costs %d coins	Une nouvelle auto coute %d pieces	fait	id8
+aadc80	A new car costs %d coins	Nouvelle auto : %d pieces	fait	id8
 aadcc8	Choose a parts shop	Choisissez un magasin	fait	id8
 aadcfc	Full	Complet	fait	court
 aadd0c	Cancel	Annuler	fait	id8
-aadd20	First scrap one car from the garage,	Supprimez d'abord une auto du garage,	fait	id8
+aadd20	First scrap one car from the garage,	Supprimez une auto du garage,	fait	id8
 aadd58	then go on to buy a new car.	puis achetez la nouvelle.	fait	id8
-aadd98	Buy a new car	Acheter une nouvelle auto	fait	id8
-aaddbc	Easy to turn in at corner entry!	Se place facilement a la corde !	fait	id8
-aaddfc	Stable and hard to upset!	Stable et facile a tenir !	fait	id8
+aadd98	Buy a new car	Acheter une auto	fait	id8
+aaddbc	Easy to turn in at corner entry!	Tient bien la corde !	fait	id8
+aaddfc	Stable and hard to upset!	Stable, facile a tenir !	fait	id8
 aade3c	A well-balanced setup!	Un reglage equilibre !	fait	id8
 aade7c	Big drift angle!	Grand angle de drift !	fait	id8
-aadeb0	Confirm again without using the setup right.	Revalider n'utilise pas le droit de reglage.	fait	id8
+aadeb0	Confirm again without using the setup right.	Revalider n'use pas le droit de reglage.	fait	id8
 aadf00	5MT	BV5	fait	court
 aadf08	5MT	BV5	fait	court
 aadf10	6MT	BV6	fait	court
@@ -568,32 +568,32 @@ aae2b4	Level	Niveau	fait	id8
 aae2bc	Rank	Rang	fait	court
 aae2c4	Pride	Fierte	fait	id8
 aae2dc	Racer level	Niveau	fait	id8
-aae2f8	Hey... I'm Nakamura of the RedSuns.	Salut... Je suis Nakamura, des RedSuns.	fait	id8
+aae2f8	Hey... I'm Nakamura of the RedSuns.	Salut... Nakamura, des RedSuns.	fait	id8
 aae34c	How about a battle with me?	Ca te dit, un duel avec moi ?	fait	id8
-aae394	...Don't just stand there, say something!!	...Reste pas muet, dis quelque chose !!	fait	id8
+aae394	...Don't just stand there, say something!!	...Dis quelque chose, enfin !!	fait	id8
 aae3dc	Too bad. Our leader Ryosuke	Dommage. Notre chef Ryosuke	fait	id8
 aae420	won't let me battle.	m'interdit les duels.	fait	id8
-aae450	Huh!? W-well, we both know how it'd end...	Hein !? B-bon, on connait deja le resultat...	fait	id8
-aae4a8	I heard you battled Iketani...	Alors, t'as affronte Iketani, a ce qu'il parait...	fait	id8
+aae450	Huh!? W-well, we both know how it'd end...	Hein !? B-bon, c'est joue d'avance...	fait	id8
+aae4a8	I heard you battled Iketani...	T'as affronte Iketani, il parait...	fait	id8
 aae4fc	He's been practicing like crazy ever since...	Depuis, il s'entraine comme un fou...	fait	id8
-aae554	How about showing me those skills too?	Montre-moi un peu ta technique, a moi aussi.	fait	id8
-aae5ac	Long time no see. So you run all kinds of passes...	Ca fait un bail. Alors, tu cours sur plein de cols...	fait	id8
-aae604	You're putting your whole life into it, aren't you?	Tu y mets vraiment toute ta vie, hein ?	fait	id8
-aae660	I can't fall behind either... How about a battle?	Je ne peux pas rester derriere... On fait un duel ?	fait	id8
-aae6bc	Still racing? You never learn...	Encore en piste ? T'apprendras jamais...	fait	id8
-aae700	Heh. Right... that's how it should be...	Heh. Bien... C'est comme ca que ca doit etre...	fait	id8
-aae740	The next one's tough... Show me how long you last...!!	Le prochain sera dur... Montre-moi combien tu tiens... !!	fait	id8
-aae7a0	Once I'm in, I don't hold back,	Quand je m'engage, je ne retiens rien,	fait	id8
+aae554	How about showing me those skills too?	Montre-moi ta technique, a moi aussi.	fait	id8
+aae5ac	Long time no see. So you run all kinds of passes...	Ca fait un bail. T'es de tous les cols...	fait	id8
+aae604	You're putting your whole life into it, aren't you?	Tu y mets toute ta vie, hein ?	fait	id8
+aae660	I can't fall behind either... How about a battle?	Je dois pas trainer... On fait un duel ?	fait	id8
+aae6bc	Still racing? You never learn...	Encore en piste, toi...	fait	id8
+aae700	Heh. Right... that's how it should be...	Heh. Bien... J'aime mieux ca...	fait	id8
+aae740	The next one's tough... Show me how long you last...!!	Le prochain sera dur... Accroche-toi... !!	fait	id8
+aae7a0	Once I'm in, I don't hold back,	Quand je m'engage, c'est a fond,	fait	id8
 aae7f0	not even against an amateur...	meme contre un amateur...	fait	id8
-aae83c	I'll show you the gap between pro and amateur.	Tu vas voir l'ecart entre un pro et un amateur.	fait	id8
-aae88c	Legend of the Streets	Legende des routes	fait	court
+aae83c	I'll show you the gap between pro and amateur.	Tu vas voir l'ecart avec un pro.	fait	id8
+aae88c	Legend of the Streets	Legende	fait	court
 aae8ac	Time Attack	Time Attack	fait	id8
 aae8c4	National Battle	Duel national	fait	court
 aae8dc	Store Battle	Duel en salle	fait	court
 aae8f4	Tag Battle	Duel en duo	fait	id8
 aae910	Racer Event	Evenement	fait	id8
-aae92c	$p[16]Challengers wanted!$p	$p[16]Rivaux recherches !$p	fait	court
-aae95c	Last month: store #%4d	Mois dernier : salle no %4d	fait	court
+aae92c	$p[16]Challengers wanted!$p	$p[16]Rivaux ? Venez !$p	fait	court
+aae95c	Last month: store #%4d	Mois dernier : no %4d	fait	court
 aae984	Selected!	Choisi !	fait	court
 aaeaf0	Beginner	Debutant	fait	court
 aaeb00	Intermediate	Moyen	fait	court
@@ -601,22 +601,22 @@ aaeb10	Advanced	Avance	fait	court
 aaeb20	Expert	Expert	fait	court
 aaeb30	Length	Longueur	fait	id8
 aaeb48	1 lap	1 tour	fait	court
-aaeb6c	Choose the car to buy.	Choisissez l'auto a acheter.	fait	id8
-aaeba4	Choose the parts to buy.	Choisissez les pieces a acheter.	fait	id8
+aaeb6c	Choose the car to buy.	Choisissez l'auto.	fait	id8
+aaeba4	Choose the parts to buy.	Choisissez les pieces.	fait	id8
 aaebe0	Create an Initial D license?	Creer un permis Initial D ?	fait	id8
-aaec10	Renew your Initial D license?	Renouveler le permis Initial D ?	fait	id8
-aaec40	Carry your data over to Initial D AA?	Transferer vos donnees vers Initial D AA ?	fait	id8
-aaec94	Your details will be saved on the license.	Vos infos seront inscrites sur le permis.	fait	id8
-aaecd4	Check your results in each mode.	Voyez vos resultats dans chaque mode.	fait	id8
-aaed0c	Change the play settings.	Modifiez les reglages de jeu.	fait	id8
+aaec10	Renew your Initial D license?	Renouveler le permis ?	fait	id8
+aaec40	Carry your data over to Initial D AA?	Transferer vers Initial D AA ?	fait	id8
+aaec94	Your details will be saved on the license.	Vos infos iront sur le permis.	fait	id8
+aaecd4	Check your results in each mode.	Vos resultats par mode.	fait	id8
+aaed0c	Change the play settings.	Reglages de jeu.	fait	id8
 aaed48	Choose a game mode.	Choisissez un mode de jeu.	fait	id8
 aaed7c	Choose the car to drive.	Choisissez votre voiture.	fait	id8
-aaedb4	Use the carry-over bonus frame?	Mettre le cadre bonus de transfert ?	fait	id8
+aaedb4	Use the carry-over bonus frame?	Mettre le cadre bonus ?	fait	id8
 aaedf8	Which screenshot do you want?	Quelle capture voulez-vous ?	fait	id8
 aaee38	Choose a course.	Choisissez un circuit.	fait	id8
 aaee6c	Choose a story.	Choisissez une histoire.	fait	id8
 aaee9c	Choose a rival to battle.	Choisissez un rival.	fait	id8
-aaeed8	The pride you gain depends on the rival's strength.	La fierte gagnee depend de la force du rival.	fait	id8
+aaeed8	The pride you gain depends on the rival's strength.	Fierte gagnee selon la force du rival.	fait	id8
 aaef40	Fit it to improve your car.	Montez-la pour ameliorer l'auto.	fait	id8
 aaef84	Check your rival's details.	Voyez les infos du rival.	fait	id8
 aaefbc	Choose which side to battle on.	Choisissez votre cote.	fait	id8
@@ -624,17 +624,17 @@ aaeff8	Choose where to put it.	Choisissez l'emplacement.	fait	id8
 aaf028	Which My Frame do you want?	Quel cadre mettre ?	fait	id8
 aaf068	.	e	fait	court
 aaf0a0	If both hold the brake here, the battle has no boost assist for the car behind.	Si les deux freinent ici, le duel se fait sans Boost Assist pour le suiveur.	fait	id8
-aaf140	Battle players (tag) nationwide	Affrontez les joueurs (duo) du pays	fait	id8
-aaf184	Battle players (tag) in this store	Affrontez les joueurs (duo) de la salle	fait	id8
-aaf1cc	Take on the manga's tag rivals! (COM)	Defiez les duos du manga ! (COM)	fait	id8
+aaf140	Battle players (tag) nationwide	Defiez les joueurs du pays	fait	id8
+aaf184	Battle players (tag) in this store	Defiez les joueurs de la salle	fait	id8
+aaf1cc	Take on the manga's tag rivals! (COM)	Defiez les duos du manga (COM)	fait	id8
 aaf210	Set the store's area	Reglez la zone de la salle	fait	id8
 aaf248	Enter the store name	Entrez le nom de la salle	fait	id8
 aaf274	Matching group	Groupe	fait	id8
-aaf290	Once store-to-store battles work, you can go for national records!	Avec les duels entre salles, visez les records nationaux !	fait	id8
-aaf2ec	Once store-to-store battles work, you can play National Battle!	Avec les duels entre salles, jouez au Duel national !	fait	id8
-aaf344	Once store-to-store battles work, you can play National Tag!	Avec les duels entre salles, jouez au Duel en duo national !	fait	id8
-aaf3a4	Bad connection: no National Battle	Mauvaise connexion : pas de Duel national	fait	id8
-aaf3f0	Bad connection: no National Tag Battle	Mauvaise connexion : pas de Duo national	fait	id8
+aaf290	Once store-to-store battles work, you can go for national records!	Avec les duels entre salles : records nationaux !	fait	id8
+aaf2ec	Once store-to-store battles work, you can play National Battle!	Avec les duels entre salles : Duel national !	fait	id8
+aaf344	Once store-to-store battles work, you can play National Tag!	Avec les duels entre salles : Duo national !	fait	id8
+aaf3a4	Bad connection: no National Battle	Connexion mauvaise : pas de Duel national	fait	id8
+aaf3f0	Bad connection: no National Tag Battle	Connexion mauvaise : pas de Duo national	fait	id8
 aaf448	Game bonus	Bonus de jeu	fait	id8
 aaf458			ignorer	id8
 aaf464	Rival defeated bonus	Bonus rival battu	fait	id8
@@ -643,9 +643,9 @@ aaf488	R-Rival defeated bonus	Bonus R-rival battu	fait	id8
 aaf4a4			ignorer	id8
 aaf4b0	Bunta defeated bonus	Bonus Bunta battu	fait	id8
 aaf4c4			ignorer	id8
-aaf4d0	Awakened rival defeated bonus	Bonus rival eveille battu	fait	id8
+aaf4d0	Awakened rival defeated bonus	Bonus rival eveille	fait	id8
 aaf4ec			ignorer	id8
-aaf4f8	Partner support bonus	Bonus d'aide au partenaire	fait	id8
+aaf4f8	Partner support bonus	Bonus partenaire	fait	id8
 aaf510			ignorer	id8
 aaf51c	Project D defeated bonus	Bonus Projet D battu	fait	id8
 aaf538			ignorer	id8
@@ -693,11 +693,11 @@ aaf8b4	<Player no. %d>	<Joueur no %d>	fait	court
 aaf8c8			ignorer	tr
 aaf8ec	Choose a body color	Choisissez la couleur	fait	id8
 aaf90c	%s not yet	%s : pas encore	fait	tr
-aaf91c	Choose the transmission	Choisissez la boite de vitesses	fait	id8
+aaf91c	Choose the transmission	Choisissez la boite	fait	id8
 aaf93c	%s not yet	%s : pas encore	fait	tr
 aaf94c	Choose a license plate	Choisissez la plaque	fait	id8
 aaf970	%s not yet	%s : pas encore	fait	tr
-aaf980	Driver's points %dpts. open!!	Driver's points : %dpts. !!	fait	tr
+aaf980	Driver's points %dpts. open!!	Points pilote : %dpts. !!	fait	tr
 aaf9b0	Not yet %d	Pas encore %d	fait	tr
 aaf9c4	"Aura variation ""Blaze"" open!!"	"Aura ""Brasier"" debloquee !!"	fait	tr
 aaf9f0			ignorer	id8
@@ -711,25 +711,25 @@ aafaa4	"Aura variation ""Overlord"" open!!"	"Aura ""Supreme"" debloquee !!"	fait
 aafad0			ignorer	id8
 aafadc	"Aura variation ""Soaring"" open!!"	"Aura ""Envol"" debloquee !!"	fait	tr
 aafb08			ignorer	id8
-aafb14	Course knowledge	Maitrise du col	fait	id8
+aafb14	Course knowledge	Maitrise	fait	id8
 aafb24			ignorer	id8
 aafb30	Composure	Sang-froid	fait	court
 aafb38			ignorer	id8
-aafb44	Touge theory	Theorie du col	fait	id8
+aafb44	Touge theory	Theorie	fait	id8
 aafb54			ignorer	id8
-aafb60	Fighting spirit	Combativite	fait	id8
+aafb60	Fighting spirit	Rage	fait	id8
 aafb6c			ignorer	id8
 aafb78	Burst of speed	Explosivite	fait	court
 aafb80			ignorer	id8
-aafb8c	One with the car	Ne faire qu'un	fait	court
+aafb8c	One with the car	Fusion	fait	court
 aafb98			ignorer	id8
 aafba4	Hang on	Tiens bon	fait	id8
 aafbac			ignorer	id8
 aafbb8	Character	Caractere	fait	court
 aafbc0			ignorer	id8
-aafbcc	Fighting spirit	Combativite	fait	court
+aafbcc	Fighting spirit	Combatif	fait	court
 aafbd4			ignorer	id8
-aafbe0	Focus	Concentration	fait	court
+aafbe0	Focus	Attention	fait	court
 aafbe8			ignorer	id8
 aafbf4	Enjoy it...!!	Eclate-toi... !!	fait	id8
 aafc04			ignorer	id8
@@ -759,7 +759,7 @@ ab0048	$x[26]$y[30]New course	$x[26]$y[30]Autre circuit	fait	tr
 ab006c	$x[30]$y[36]Rematch$t[10:0]	$x[30]$y[36]Revanche$t[10:0]	fait	court
 ab009c	Continue?	Continuer ?	fait	tr
 ab010c	$x[29]$y[34]Accept	$x[29]$y[34]Oui	fait	id8
-ab0130	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece de perso !!	fait	id8
+ab0130	One battle only. Win to get a My Chara part!!	Un seul duel. Gagnez une piece d'avatar !!	fait	id8
 ab0170	$x[36]$y[34]Refuse$t[12:0]	$x[36]$y[34]Non$t[12:0]	fait	id8
 ab01a0	Accept the challenge?	Accepter le defi ?	fait	id8
 ab01f4	This battle is one time only.	Ce duel n'a lieu qu'une fois.	fait	id8
@@ -848,13 +848,13 @@ ab11f4	A forbidden word was entered. It will be deleted.	Mot interdit. Il va etr
 ab1234	Please take your Initial D license.	Reprenez votre permis Initial D.	fait	id8
 ab126c	Creating your Initial D license.	Creation du permis Initial D.	fait	id8
 ab12d0	Don't forget to take it with you.	N'oubliez pas de l'emporter.	fait	id8
-ab12f0	The new license comes out after the game.	Le nouveau permis sortira apres la partie.	fait	id8
+ab12f0	The new license comes out after the game.	Il sortira apres la partie.	fait	id8
 ab131c	Your Initial D license is ready	Votre permis Initial D est pret	fait	id8
 ab1390	The license creation is canceled.	Creation du permis annulee.	fait	id8
 ab13b0	Press the VIEW CHANGE button	Appuyez sur VIEW CHANGE	fait	id8
-ab13d0	Please ask the staff to refill the licenses.	Demandez au personnel de remettre des permis.	fait	id8
+ab13d0	Please ask the staff to refill the licenses.	Prevenez le personnel.	fait	id8
 ab13fc	No licenses in stock	Plus de permis en stock	fait	id8
-ab1444	Please ask the staff to refill the licenses.	Demandez au personnel de remettre des permis.	fait	id8
+ab1444	Please ask the staff to refill the licenses.	Prevenez le personnel.	fait	id8
 ab1470	No licenses in stock	Plus de permis en stock	fait	id8
 ab148c	Please don't insert coins until the automatic restart.	N'inserez pas de piece avant le redemarrage automatique.	fait	tr
 ab14c4	The drive cabinet will be updated.	La borne va etre mise a jour.	fait	tr
@@ -871,10 +871,10 @@ ab16d8	$c[FF0000FF]Also, games will soon be unavailable.$c	$c[FF0000FF]De plus, 
 ab1720	$c[FF0000FF]At this hour you can't play with a card$c	$c[FF0000FF]A cette heure, on ne peut ni jouer avec un permis$c	fait	tr
 ab1768	The automatic update will start soon.	La mise a jour automatique va commencer.	fait	tr
 ab1788	or continue.	ni Continue.	fait	id8
-ab17a8	At this time you can't play with a card	A cette heure : pas de partie avec carte	fait	id8
+ab17a8	At this time you can't play with a card	Pour l'instant, pas de carte	fait	id8
 ab17d4	The automatic update will start soon.	La mise a jour automatique va commencer.	fait	tr
 ab17f4	or continue.	ni Continue.	fait	id8
-ab1814	At this time you can't play with a card	A cette heure : pas de partie avec carte	fait	id8
+ab1814	At this time you can't play with a card	Pour l'instant, pas de carte	fait	id8
 ab1840	The automatic update will start soon.	La mise a jour automatique va commencer.	fait	tr
 ab1860	You can't keep playing at this hour.	Impossible de continuer a cette heure.	fait	tr
 ab1884	The automatic update will start soon.	La mise a jour automatique va commencer.	fait	tr
@@ -887,15 +887,15 @@ ab19d0	The store is closing soon	La salle ferme bientot	fait	id8
 ab1a38	Everyone who took part gets an event sticker.	Tous les participants recoivent un sticker.	fait	id8
 ab1a6c	The event you entered was canceled.	Votre event a ete annule.	fait	id8
 ab1a94	Event canceled	Event annule	fait	id8
-ab1af0	You can't play on. Please wait for the results!	Plus d'essai possible. Attendez les resultats !	fait	id8
+ab1af0	You can't play on. Please wait for the results!	Plus d'essai. Attendez les resultats !	fait	id8
 ab1b28	This is a One Chance event	Cet event est a essai unique	fait	id8
 ab1b98	You can't keep playing this racer event.	Impossible de continuer cet evenement.	fait	id8
 ab1bc4	Network error	Erreur reseau	fait	id8
-ab1c18	Thank you for taking part until the end!	Merci d'avoir participe jusqu'au bout !	fait	id8
+ab1c18	Thank you for taking part until the end!	Merci pour votre participation !	fait	id8
 ab1c44	The event has ended	L'event est termine	fait	id8
 ab1ca0	You can't continue.	Continue impossible.	fait	id8
-ab1cc0	Not enough for the event fee	Frais d'event insuffisants	fait	id8
-ab1d00	You can enter this event only once.	Un seul essai pour cet event.	fait	id8
+ab1cc0	Not enough for the event fee	Participation insuffisante	fait	id8
+ab1d00	You can enter this event only once.	Un seul essai pour l'evenement.	fait	id8
 ab1d50	Only qualified players can enter this event.	Event reserve aux qualifies.	fait	id8
 ab1d9c	Only women can enter this event.	Event reserve aux femmes.	fait	id8
 ab1de8	Only AT cars can enter this event.	Event reserve aux autos AT.	fait	id8
@@ -903,65 +903,65 @@ ab1e38	Only NA cars can enter this event.	Event reserve aux autos NA.	fait	id8
 ab1e8c	Only turbo cars can enter this event.	Event reserve aux autos turbo.	fait	id8
 ab1ee0	This car can't enter the event.	Cette voiture n'est pas admise.	fait	id8
 ab1f70	Play %d more times to enter	Encore %d parties pour participer	fait	id8
-ab1fa4	Only for players with %d plays or more.	Reserve aux joueurs avec %d parties ou plus.	fait	id8
+ab1fa4	Only for players with %d plays or more.	Reserve aux joueurs avec %d parties.	fait	id8
 ab1fe4	Not enough plays	Pas assez de parties	fait	id8
-ab2014	Not enough driver's points.	Driver's points insuffisants.	fait	id8
+ab2014	Not enough driver's points.	Points pilote insuffisants.	fait	id8
 ab206c	Going to Legend of the Streets.	Vers la Legende des routes.	fait	id8
-ab2088	You don't meet the event conditions	Conditions de l'event non remplies	fait	id8
+ab2088	You don't meet the event conditions	Conditions non remplies	fait	id8
 ab20dc	This run was not entered as an event record.	Ce run n'a pas ete inscrit a l'event.	fait	id8
 ab2118	Network error	Erreur reseau	fait	id8
 ab2144	You got a My Frame!	Cadre obtenu !	fait	id8
 ab2164	Get a My Frame for every 5 stamps!	Un cadre tous les 5 tampons !	fait	id8
 ab219c	Get a My Frame for every 5 stamps!	Un cadre tous les 5 tampons !	fait	id8
-ab220c	It goes on this car at the end of the game.	Il sera pose sur l'auto en fin de partie.	fait	id8
+ab220c	It goes on this car at the end of the game.	Pose sur l'auto en fin de partie.	fait	id8
 ab223c	You got a sticker	Sticker obtenu	fait	id8
-ab22b4	move your stickers to any car you like.	peuvent mettre leurs stickers sur toute auto.	fait	id8
+ab22b4	move your stickers to any car you like.	peuvent deplacer leurs stickers.	fait	id8
 ab22e4	Initial D.NET members can	Les membres Initial D.NET	fait	id8
 ab2304	Sticker not put on	Sticker non pose	fait	id8
-ab2380	move your stickers to any car you like.	peuvent mettre leurs stickers sur toute auto.	fait	id8
+ab2380	move your stickers to any car you like.	peuvent deplacer leurs stickers.	fait	id8
 ab23b0	Initial D.NET members can	Les membres Initial D.NET	fait	id8
 ab23d0	Sticker put on	Sticker pose	fait	id8
 ab23f8	Sticker not put on.	Sticker non pose.	fait	id8
 ab2424	Sticker put on.	Sticker pose.	fait	id8
 ab2454	Uploading screenshot...	Envoi de la capture...	fait	id8
-ab2518	but you keep the right to take one. $t[0:3]$p[8](6031)$p$t	mais vous gardez le droit de capture. $t[0:3]$p[8](6031)$p$t	fait	id8
+ab2518	but you keep the right to take one. $t[0:3]$p[8](6031)$p$t	mais votre droit est garde. $t[0:3]$p[8](6031)$p$t	fait	id8
 ab255c	The screenshot can't be sent,	Envoi de la capture impossible,	fait	id8
 ab258c	Network error 8303	Erreur reseau 8303	fait	id8
 ab25ac			ignorer	id8
 ab261c	$c[FF0000FF]Please save the picture soon.$c	$c[FF0000FF]Pensez a enregistrer l'image rapidement.$c	fait	tr
-ab2658	but you keep the right to take one. $t[0:3]$p[8](6033)$p$t	mais vous gardez le droit de capture. $t[0:3]$p[8](6033)$p$t	fait	id8
+ab2658	but you keep the right to take one. $t[0:3]$p[8](6033)$p$t	mais votre droit est garde. $t[0:3]$p[8](6033)$p$t	fait	id8
 ab269c	The screenshot can't be sent,	Envoi de la capture impossible,	fait	id8
 ab26cc	Network error 8303	Erreur reseau 8303	fait	id8
 ab26ec	Upload complete	Envoi termine	fait	id8
-ab2780	but you keep the right to take one. $t[0:3]$p[8](6034)$p$t	mais vous gardez le droit de capture. $t[0:3]$p[8](6034)$p$t	fait	id8
+ab2780	but you keep the right to take one. $t[0:3]$p[8](6034)$p$t	mais votre droit est garde. $t[0:3]$p[8](6034)$p$t	fait	id8
 ab27c4	The screenshot can't be sent,	Envoi de la capture impossible,	fait	id8
 ab27f4	Network error 8303	Erreur reseau 8303	fait	id8
-ab28a0	but you keep the right to take one. $t[0:3]$p[8](6035)$p$t	mais vous gardez le droit de capture. $t[0:3]$p[8](6035)$p$t	fait	id8
+ab28a0	but you keep the right to take one. $t[0:3]$p[8](6035)$p$t	mais votre droit est garde. $t[0:3]$p[8](6035)$p$t	fait	id8
 ab28e4	The screenshot can't be sent,	Envoi de la capture impossible,	fait	id8
 ab2914	Network error 8303	Erreur reseau 8303	fait	id8
-ab2934	Checking your Initial D license. Please wait.	Verification du permis Initial D. Patientez.	fait	id8
+ab2934	Checking your Initial D license. Please wait.	Verification du permis. Patientez.	fait	id8
 ab29cc	Accessing	Acces en cours	fait	id8
-ab29d8	but you keep the right to take one. $t[0:3]$p[8](6036)$p$t	mais vous gardez le droit de capture. $t[0:3]$p[8](6036)$p$t	fait	id8
+ab29d8	but you keep the right to take one. $t[0:3]$p[8](6036)$p$t	mais votre droit est garde. $t[0:3]$p[8](6036)$p$t	fait	id8
 ab2a1c	The screenshot can't be sent,	Envoi de la capture impossible,	fait	id8
 ab2a4c	Network error 8303	Erreur reseau 8303	fait	id8
-ab2b00	but you keep the right to take one. $t[0:3]$p[8](6032)$p$t	mais vous gardez le droit de capture. $t[0:3]$p[8](6032)$p$t	fait	id8
+ab2b00	but you keep the right to take one. $t[0:3]$p[8](6032)$p$t	mais votre droit est garde. $t[0:3]$p[8](6032)$p$t	fait	id8
 ab2b44	The screenshot can't be sent,	Envoi de la capture impossible,	fait	id8
 ab2b74	Network error 8303	Erreur reseau 8303	fait	id8
 ab2b94	Please choose again which car to drive.	Choisissez de nouveau votre voiture.	fait	id8
 ab2bc0	$c[FF0000FF]* The next picture you take will replace this one.$c	$c[FF0000FF]* La prochaine image prise remplacera celle-ci.$c	fait	tr
 ab2c1c	See your screenshots on Initial D.NET.	Voyez vos captures sur Initial D.NET.	fait	id8
 ab2c5c	Last event results...	Resultats du dernier event...	fait	id8
-ab2c9c	Your last play data was not saved.	La derniere partie n'a pas ete enregistree.	fait	id8
+ab2c9c	Your last play data was not saved.	La derniere partie n'est pas enregistree.	fait	id8
 ab2ccc	Choosing the car again	Nouveau choix de voiture	fait	id8
-ab2de0	You can keep playing even when renewal is due.	Vous pouvez jouer meme si le permis est a renouveler.	fait	id8
-ab2e18	The parts shop can't save to the stocker.	Le magasin ne peut pas stocker les pieces.	fait	id8
-ab2e50	It goes to Initial D.NET the next time you play online.	Envoi a Initial D.NET a la prochaine partie en ligne.	fait	id8
-ab2e88	not available. New Time Attack bests	indisponibles. Vos records Time Attack	fait	id8
+ab2de0	You can keep playing even when renewal is due.	Vous pouvez jouer avant de renouveler.	fait	id8
+ab2e18	The parts shop can't save to the stocker.	Le magasin ne stocke pas les pieces.	fait	id8
+ab2e50	It goes to Initial D.NET the next time you play online.	Envoi a Initial D.NET une fois en ligne.	fait	id8
+ab2e88	not available. New Time Attack bests	indisponibles. Vos records	fait	id8
 ab2ebc	National Battle, Racer Event and National Tag are	Duel national, evenement et Duo national	fait	id8
 ab2ef0	Offline play$t[0:8]$p[8] 8303$p$t	Partie hors ligne$t[0:8]$p[8] 8303$p$t	fait	id8
-ab3038	You can keep playing even when renewal is due.	Vous pouvez jouer meme si le permis est a renouveler.	fait	id8
-ab3070	It goes to Initial D.NET the next time you play online.	Envoi a Initial D.NET a la prochaine partie en ligne.	fait	id8
-ab30a8	not available. New Time Attack bests	indisponibles. Vos records Time Attack	fait	id8
+ab3038	You can keep playing even when renewal is due.	Vous pouvez jouer avant de renouveler.	fait	id8
+ab3070	It goes to Initial D.NET the next time you play online.	Envoi a Initial D.NET une fois en ligne.	fait	id8
+ab30a8	not available. New Time Attack bests	indisponibles. Vos records	fait	id8
 ab30dc	National Battle, Racer Event and National Tag are	Duel national, evenement et Duo national	fait	id8
 ab3110	Offline play$t[0:8]$p[8] 8303$p$t	Partie hors ligne$t[0:8]$p[8] 8303$p$t	fait	id8
 ab316c	Please wait.	Patientez un instant.	fait	id8
@@ -980,7 +980,7 @@ ab3448	Can't upgrade while offline	Pas de mise a jour hors ligne	fait	id8
 ab34bc	Please take the license.	Reprenez le permis.	fait	id8
 ab34e4	The data on this license is damaged.	Les donnees de ce permis sont abimees.	fait	id8
 ab3510	Can't upgrade	Mise a jour impossible	fait	id8
-ab35a8	If you can't remove the license, call the staff.	Si le permis reste coince, appelez le personnel.	fait	id8
+ab35a8	If you can't remove the license, call the staff.	Permis coince ? Appelez le personnel.	fait	id8
 ab35e0	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
 ab3614	Remove any license from the slot and	Retirez tout permis de la fente et	fait	id8
 ab3638	The license is jammed	Le permis est coince	fait	id8
@@ -991,29 +991,29 @@ ab376c	Switching to play without a card.	Passage en partie sans carte.	fait	id8
 ab378c	The license was not renewed.	Le permis n'a pas ete renouvele.	fait	id8
 ab37b0	License renewal canceled	Renouvellement annule	fait	id8
 ab3800	The license can't be renewed offline.	Pas de renouvellement hors ligne.	fait	id8
-ab3878	are kept in the My Chara closet.	vont dans l'armoire du perso.	fait	id8
+ab3878	are kept in the My Chara closet.	vont dans l'armoire.	fait	id8
 ab38a0	The parts you wore before	Vos pieces precedentes	fait	id8
-ab38b8	My Chara parts changed	Pieces de perso changees	fait	id8
+ab38b8	My Chara parts changed	Pieces d'avatar changees	fait	id8
 ab3948	store and swap parts.	peuvent stocker les pieces.	fait	id8
 ab3978	Initial D.NET members can	Les membres Initial D.NET	fait	id8
 ab3998	The parts you wore before are lost.	Vos pieces precedentes sont perdues.	fait	id8
-ab39bc	My Chara parts changed	Pieces de perso changees	fait	id8
+ab39bc	My Chara parts changed	Pieces d'avatar changees	fait	id8
 ab3a14	The parts you wore before are lost.	Vos pieces precedentes sont perdues.	fait	id8
-ab3a38	My Chara parts changed	Pieces de perso changees	fait	id8
-ab3aa4	The new parts are kept in the My Chara closet.	Les nouvelles pieces vont dans l'armoire du perso.	fait	id8
-ab3adc	My Chara parts not changed	Pieces de perso inchangees	fait	id8
+ab3a38	My Chara parts changed	Pieces d'avatar changees	fait	id8
+ab3aa4	The new parts are kept in the My Chara closet.	Les nouvelles pieces vont dans l'armoire.	fait	id8
+ab3adc	My Chara parts not changed	Pieces d'avatar inchangees	fait	id8
 ab3b50	store and swap parts.	peuvent stocker les pieces.	fait	id8
 ab3b80	Initial D.NET members can	Les membres Initial D.NET	fait	id8
-ab3ba0	The new parts were thrown away	Les nouvelles pieces ont ete jetees	fait	id8
-ab3bdc	My Chara parts not changed.	Pieces de perso inchangees.	fait	id8
+ab3ba0	The new parts were thrown away	Nouvelles pieces jetees	fait	id8
+ab3bdc	My Chara parts not changed.	Pieces d'avatar inchangees.	fait	id8
 ab3c1c	Searching for a rival...	Recherche d'un rival...	fait	id8
 ab3c74	Meanwhile, choose a mode to play.	En attendant, choisissez un mode.	fait	id8
-ab3ca0	When a rival is found, you go to National Battle.	Des qu'un rival est trouve, place au Duel national.	fait	id8
-ab3d04	Loading your rival's details. Please wait.	Chargement des infos du rival. Patientez.	fait	id8
-ab3d3c	Preparing online battle	Preparation du duel en reseau	fait	court
-ab3d68	Battle on your home course	Duel sur votre circuit fetiche	fait	id8
-ab3da4	Battle on your rival's home course	Duel sur le circuit fetiche du rival	fait	id8
-ab3de4	Battle on the home course you share	Duel sur votre circuit fetiche commun	fait	id8
+ab3ca0	When a rival is found, you go to National Battle.	Rival trouve : place au Duel national.	fait	id8
+ab3d04	Loading your rival's details. Please wait.	Infos du rival en chargement. Patientez.	fait	id8
+ab3d3c	Preparing online battle	Preparation	fait	court
+ab3d68	Battle on your home course	Duel sur votre circuit	fait	id8
+ab3da4	Battle on your rival's home course	Duel sur le circuit du rival	fait	id8
+ab3de4	Battle on the home course you share	Duel sur votre circuit commun	fait	id8
 ab3e28	The course is picked by [Random].	Le circuit est tire au sort.	fait	id8
 ab3eb0	Searching for a new rival.  $t[0:8]$p[8](6013)$p$t	Recherche d'un nouveau rival.  $t[0:8]$p[8](6013)$p$t	fait	id8
 ab3f00	Network error 8303	Erreur reseau 8303	fait	id8
@@ -1025,11 +1025,11 @@ ab4108	Searching for a new rival.  $t[0:8]$p[8](6016)$p$t	Recherche d'un nouveau
 ab4158	Network error 8303	Erreur reseau 8303	fait	id8
 ab41d0	Back to single player modes.  $t[0:8]$p[8](6018)$p$t	Retour aux modes solo.  $t[0:8]$p[8](6018)$p$t	fait	id8
 ab4224	Network error 8301	Erreur reseau 8301	fait	id8
-ab42b0	Battle stopped. Searching for a new rival.  $t[0:8]$p[8](6019)$p$t	Duel interrompu. Recherche d'un nouveau rival.  $t[0:8]$p[8](6019)$p$t	fait	id8
+ab42b0	Battle stopped. Searching for a new rival.  $t[0:8]$p[8](6019)$p$t	Duel interrompu. Nouvelle recherche.  $t[0:8]$p[8](6019)$p$t	fait	id8
 ab4310	Network error 8303	Erreur reseau 8303	fait	id8
 ab4354	Back to single player modes.	Retour aux modes solo.	fait	id8
 ab4378	Network error 8301	Erreur reseau 8301	fait	id8
-ab43ac	You got a My Chara part!	Piece de perso obtenue !	fait	id8
+ab43ac	You got a My Chara part!	Piece d'avatar !	fait	id8
 ab4414	store and swap My Frames.	peuvent stocker les cadres.	fait	id8
 ab4444	Initial D.NET members can	Les membres Initial D.NET	fait	id8
 ab4464	My Frame set	Cadre choisi	fait	id8
@@ -1040,77 +1040,77 @@ ab4540	My Frame set	Cadre choisi	fait	id8
 ab456c	My Frame not changed	Cadre non change	fait	tr
 ab4608	it goes to Initial D.NET.$t[0:8]$p[8] 8303$p$t	envoi a Initial D.NET.$t[0:8]$p[8] 8303$p$t	fait	id8
 ab4654	The next time you play online,	A la prochaine partie en ligne,	fait	id8
-ab4674	Data is saved on the license only (offline)	Donnees sur le permis seulement (hors ligne)	fait	id8
+ab4674	Data is saved on the license only (offline)	Donnees sur le permis (hors ligne)	fait	id8
 ab46bc	Please take your Initial D license.	Reprenez votre permis Initial D.	fait	id8
 ab46f0	Canceled.	Annule.	fait	id8
 ab4734	No temporary license while offline.	Pas de permis provisoire hors ligne.	fait	id8
 ab4780	A temporary license can't be created.	Permis provisoire impossible.	fait	id8
 ab479c	Network error	Erreur reseau	fait	id8
 ab47dc	Temporary licenses are not available now.	Permis provisoires indisponibles.	fait	id8
-ab4800	Temporary licenses suspended	Permis provisoires suspendus	fait	court
-ab4848	Please ask the staff to refill the licenses.	Demandez au personnel de remettre des permis.	fait	id8
+ab4800	Temporary licenses suspended	Permis suspendus	fait	court
+ab4848	Please ask the staff to refill the licenses.	Prevenez le personnel.	fait	id8
 ab4874	No licenses in stock.	Plus de permis en stock.	fait	id8
 ab4890	Card error	Erreur de carte	fait	id8
-ab4c3c	a penalty was applied to some of the data.	une penalite touche une partie des donnees.	fait	id8
-ab4c70	Many plays did not end normally, so	De nombreuses parties mal terminees :	fait	id8
+ab4c3c	a penalty was applied to some of the data.	une penalite touche vos donnees.	fait	id8
+ab4c70	Many plays did not end normally, so	Trop de parties mal terminees :	fait	id8
 ab4ca8	on this IC card and its play log	sur cette carte IC et son journal	fait	id8
 ab4ccc	About your play data	A propos de vos donnees de jeu	fait	id8
-ab4d78	this IC card will be blocked. Please take care.	cette carte IC sera bloquee. Attention.	fait	id8
+ab4d78	this IC card will be blocked. Please take care.	cette carte sera bloquee. Attention.	fait	id8
 ab4db0	If these records keep growing,	Si cela continue,	fait	id8
-ab4dd0	There are many records that are not normal play.	De nombreuses parties semblent anormales.	fait	id8
+ab4dd0	There are many records that are not normal play.	Beaucoup de parties anormales.	fait	id8
 ab4e0c	on this IC card and its play log	sur cette carte IC et son journal	fait	id8
 ab4e30	About your play data	A propos de vos donnees de jeu	fait	id8
-ab4eb4	This IC card can't be used.	Cette carte IC est inutilisable.	fait	id8
-ab4ed4	Because of many records that are not normal play,	En raison de nombreuses parties anormales,	fait	id8
+ab4eb4	This IC card can't be used.	Carte IC inutilisable.	fait	id8
+ab4ed4	Because of many records that are not normal play,	A cause de parties anormales,	fait	id8
 ab4f10	on this IC card and its play log	sur cette carte IC et son journal	fait	id8
 ab4f34	About your play data	A propos de vos donnees de jeu	fait	id8
 ab4ff8	You can cancel with the VIEW CHANGE button.	VIEW CHANGE pour annuler.	fait	id8
 ab5024	hold START and press the TEST button.	tenez START et appuyez sur TEST.	fait	id8
 ab5060	When you are ready,	Quand tout est pret,	fait	id8
-ab5074	Set the cleaning card and the weight.	Placez la carte de nettoyage et le poids.	fait	id8
+ab5074	Set the cleaning card and the weight.	Posez la carte de nettoyage et le poids.	fait	id8
 ab50a4	Take all IC cards out of the stocker.	Retirez toutes les cartes IC du stocker.	fait	id8
-ab50dc	The card stocker needs cleaning	Le stocker de cartes doit etre nettoye	fait	id8
+ab50dc	The card stocker needs cleaning	Nettoyage du stocker necessaire	fait	id8
 ab5118	Cleaning.	Nettoyage en cours.	fait	id8
-ab5154	Put the IC cards back in the stocker.	Remettez les cartes IC dans le stocker.	fait	id8
+ab5154	Put the IC cards back in the stocker.	Remettez les cartes au stocker.	fait	id8
 ab5180	Done	Termine	fait	id8
 ab51bc	Insert the cleaning card into the front slot.	Inserez la carte de nettoyage a l'avant.	fait	id8
 ab51f4	Card unit cleaning	Nettoyage du lecteur	fait	id8
 ab5224	Done.	Termine.	fait	id8
-ab5238	Create a temporary license	Creer un permis provisoire	fait	id8
-ab5250	Creates the temporary license needed for a reissue.	Cree le permis provisoire pour un duplicata.	fait	id8
+ab5238	Create a temporary license	Permis provisoire	fait	id8
+ab5250	Creates the temporary license needed for a reissue.	Permis provisoire pour un duplicata.	fait	id8
 ab5280	Register it on Initial D.NET	Enregistrez-le sur Initial D.NET	fait	id8
-ab52b0	to recover part of your data.	pour recuperer une partie des donnees.	fait	id8
-ab52d0	$c[FF0000FF]* A temporary license costs the same as a card.$c	$c[FF0000FF]* Le permis provisoire coute le prix d'une carte.$c	fait	id8
+ab52b0	to recover part of your data.	vous sauvez des donnees.	fait	id8
+ab52d0	$c[FF0000FF]* A temporary license costs the same as a card.$c	$c[FF0000FF]* Le permis coute le prix d'une carte.$c	fait	id8
 ab5398	$c[FF0000FF]* Not yet$c	$c[FF0000FF]* Pas encore$c	fait	tr
-ab53c0	Create a temporary license	Creer un permis provisoire	fait	id8
-ab53d8	Creating the temporary license.	Creation du permis provisoire.	fait	id8
+ab53c0	Create a temporary license	Permis provisoire	fait	id8
+ab53d8	Creating the temporary license.	Creation en cours.	fait	id8
 ab53f0	Within 3 days of issue,	Dans les 3 jours,	fait	id8
-ab5408	request the reissue on Initial D.NET.	demandez le duplicata sur Initial D.NET.	fait	id8
+ab5408	request the reissue on Initial D.NET.	demandez-le sur Initial D.NET.	fait	id8
 ab54a0	You are playing offline	Partie hors ligne	fait	id8
-ab54c0	The license can't be reissued.	Duplicata du permis impossible.	fait	id8
-ab5528	Temporary license not confirmed	Permis provisoire non confirme	fait	id8
-ab554c	To use this temporary license,	Pour utiliser ce permis provisoire,	fait	id8
-ab5568	request the reissue on Initial D.NET.	demandez le duplicata sur Initial D.NET.	fait	id8
-ab55f0	This temporary license is being processed	Permis provisoire en cours de demande	fait	id8
-ab5614	The license is being reissued.	Duplicata du permis en cours.	fait	id8
+ab54c0	The license can't be reissued.	Duplicata impossible.	fait	id8
+ab5528	Temporary license not confirmed	Permis non confirme	fait	id8
+ab554c	To use this temporary license,	Pour utiliser ce permis,	fait	id8
+ab5568	request the reissue on Initial D.NET.	faites la demande sur Initial D.NET.	fait	id8
+ab55f0	This temporary license is being processed	Permis provisoire en demande	fait	id8
+ab5614	The license is being reissued.	Duplicata en cours.	fait	id8
 ab5634	See Initial D.NET for when you can use it.	Date d'utilisation sur Initial D.NET.	fait	id8
 ab56cc	An expired license was inserted	Permis expire insere	fait	id8
 ab56f0	The reissue request has expired.	La demande de duplicata a expire.	fait	id8
-ab5718	This temporary license can't be used.	Ce permis provisoire est inutilisable.	fait	id8
-ab5788	Temporary license not confirmed	Permis provisoire non confirme	fait	id8
+ab5718	This temporary license can't be used.	Ce permis est inutilisable.	fait	id8
+ab5788	Temporary license not confirmed	Permis non confirme	fait	id8
 ab57ac	Because the reissue request was canceled,	Demande de duplicata annulee :	fait	id8
-ab57d4	This temporary license can't be used.	Ce permis provisoire est inutilisable.	fait	id8
-ab5840	Checking temporary license	Verification du permis provisoire	fait	court
-ab5858	Reissuing the license.	Duplicata du permis en cours.	fait	id8
+ab57d4	This temporary license can't be used.	Ce permis est inutilisable.	fait	id8
+ab5840	Checking temporary license	Verification	fait	court
+ab5858	Reissuing the license.	Duplicata en cours.	fait	id8
 ab5870	Please wait.	Patientez un instant.	fait	id8
 ab58c0	Initial D license reissue	Nouveau permis Initial D	fait	court
 ab58d8	The Initial D license has been reissued.	Duplicata du permis Initial D termine.	fait	id8
-ab5900	The new license comes out after the game.	Le nouveau permis sortira apres la partie.	fait	id8
+ab5900	The new license comes out after the game.	Il sortira apres la partie.	fait	id8
 ab592c	Don't forget to take it with you.	N'oubliez pas de l'emporter.	fait	id8
 ab59b0	Accessing	Acces en cours	fait	id8
 ab59c0	Preparing to renew the Initial D license.	Preparation du renouvellement.	fait	id8
 ab5a08	Accessing	Acces en cours	fait	id8
-ab5a18	Renewing the Initial D license.	Renouvellement du permis Initial D.	fait	id8
+ab5a18	Renewing the Initial D license.	Renouvellement en cours.	fait	id8
 ab5a38	Please wait.	Patientez un instant.	fait	id8
 ab5a7c	Resume process (2)	Reprise (2)	fait	id8
 ab5a9c	Insert the Initial D license you took out.	Inserez le permis Initial D retire.	fait	id8
@@ -1118,30 +1118,30 @@ ab5acc	(If it is not brand new,	(S'il n'est pas neuf,	fait	id8
 ab5af4	 insert another new license)	 inserez un autre permis neuf)	fait	id8
 ab5b90	Renewal complete	Renouvellement termine	fait	court
 ab5b9c	The Initial D license has been renewed.	Permis Initial D renouvele.	fait	id8
-ab5bc4	The new license comes out after the game.	Le nouveau permis sortira apres la partie.	fait	id8
+ab5bc4	The new license comes out after the game.	Il sortira apres la partie.	fait	id8
 ab5bf0	Don't forget to take it with you.	N'oubliez pas de l'emporter.	fait	id8
-ab5c64	The data on this license is damaged	Les donnees de ce permis sont abimees	fait	id8
-ab5c8c	The license data can sometimes be recovered.	Les donnees peuvent parfois etre recuperees.	fait	id8
+ab5c64	The data on this license is damaged	Donnees du permis abimees	fait	id8
+ab5c8c	The license data can sometimes be recovered.	Donnees parfois recuperables.	fait	id8
 ab5cbc	Please call the staff.	Appelez le personnel.	fait	id8
 ab5cd8	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab5cf0	Use IC CARD RESTORATION in the test mode	Utilisez IC CARD RESTORATION du mode test	fait	id8
+ab5cf0	Use IC CARD RESTORATION in the test mode	Mode test : IC CARD RESTORATION,	fait	id8
 ab5d30	to recover the card data.	pour recuperer les donnees.	fait	id8
 ab5e08	Your last play data was not saved	La derniere partie n'a pas ete enregistree	fait	id8
-ab5e34	Please call the staff. <<For the staff>>	Appelez le personnel. <<Pour le personnel>>	fait	id8
-ab5e5c	Use IC CARD RESTORATION in the test mode	Utilisez IC CARD RESTORATION du mode test	fait	id8
-ab5e98	to recover all the data.	pour recuperer toutes les donnees.	fait	id8
-ab5ebc	If that fails, hold START on this screen	En cas d'echec, tenez START sur cet ecran	fait	id8
-ab5ef4	and press TEST for a partial recovery.	et appuyez sur TEST : recuperation partielle.	fait	id8
-ab6004	Recovering license data	Recuperation des donnees	fait	id8
-ab6018	Recovering the license data.	Recuperation des donnees du permis.	fait	id8
+ab5e34	Please call the staff. <<For the staff>>	Appelez le personnel. <<Personnel>>	fait	id8
+ab5e5c	Use IC CARD RESTORATION in the test mode	Mode test : IC CARD RESTORATION,	fait	id8
+ab5e98	to recover all the data.	pour tout recuperer.	fait	id8
+ab5ebc	If that fails, hold START on this screen	En cas d'echec, tenez START ici	fait	id8
+ab5ef4	and press TEST for a partial recovery.	et appuyez sur TEST : recup. partielle.	fait	id8
+ab6004	Recovering license data	Recuperation	fait	id8
+ab6018	Recovering the license data.	Recuperation en cours.	fait	id8
 ab6038	Please wait.	Patientez un instant.	fait	id8
-ab608c	License data recovery failed	Echec de la recuperation	fait	id8
-ab60a4	The license data may be damaged.	Les donnees du permis sont peut-etre abimees.	fait	id8
+ab608c	License data recovery failed	Recuperation ratee	fait	id8
+ab60a4	The license data may be damaged.	Donnees du permis peut-etre abimees.	fait	id8
 ab60d4	* Reissue the license on Initial D.NET	* Avec un duplicata sur Initial D.NET,	fait	id8
-ab6108	to recover part of your data.	pour recuperer une partie des donnees.	fait	id8
-ab6164	License data recovery failed	Echec de la recuperation	fait	id8
-ab617c	The license data may be damaged.	Les donnees du permis sont peut-etre abimees.	fait	id8
-ab61e8	License data recovery	Recuperation des donnees	fait	id8
+ab6108	to recover part of your data.	vous sauvez des donnees.	fait	id8
+ab6164	License data recovery failed	Recuperation ratee	fait	id8
+ab617c	The license data may be damaged.	Donnees du permis peut-etre abimees.	fait	id8
+ab61e8	License data recovery	Recuperation	fait	id8
 ab61fc	The license data has been recovered.	Donnees du permis recuperees.	fait	id8
 ab6244	The data on this license is damaged.	Les donnees de ce permis sont abimees.	fait	tr
 ab626c	Please call the staff.	Appelez le personnel.	fait	id8
@@ -1162,113 +1162,113 @@ ab6550	Upgrade error	Erreur de mise a jour	fait	id8
 ab656c	This license can't be used.	Permis inutilisable.	fait	id8
 ab6594	The license comes out without an upgrade.	Le permis sort sans mise a jour.	fait	id8
 ab6698	Upgrade failed	Echec de la mise a jour	fait	id8
-ab66b0	The Initial D license could not be upgraded.	Le permis Initial D n'a pas ete mis a jour.	fait	id8
+ab66b0	The Initial D license could not be upgraded.	Le permis n'a pas ete mis a jour.	fait	id8
 ab66e4	Please call the staff.	Appelez le personnel.	fait	id8
-ab67dc	Renewal failed	Echec du renouvellement	fait	court
-ab67e8	The license could not be renewed. Please call the staff.	Echec du renouvellement. Appelez le personnel.	fait	id8
+ab67dc	Renewal failed	Echec	fait	court
+ab67e8	The license could not be renewed. Please call the staff.	Renouvellement rate. Appelez le personnel.	fait	id8
 ab6884	Can't upgrade	Mise a jour impossible	fait	id8
 ab68a4	The data on this license is damaged.	Les donnees de ce permis sont abimees.	fait	id8
 ab68d0	Please take the license.	Reprenez le permis.	fait	id8
 ab696c	License write error	Echec d'ecriture du permis	fait	tr
 ab6984	Please call the staff.	Appelez le personnel.	fait	id8
 ab69a0	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab69b8	Use IC CARD RESTORATION in the test mode	Utilisez IC CARD RESTORATION du mode test	fait	id8
+ab69b8	Use IC CARD RESTORATION in the test mode	Mode test : IC CARD RESTORATION,	fait	id8
 ab69f8	Please recover the license data.	Recuperez les donnees du permis.	fait	id8
 ab6ab4	Card error	Erreur de carte	fait	id8
-ab6ac4	The Initial D license could not be created.	Echec de la creation du permis Initial D.	fait	id8
+ab6ac4	The Initial D license could not be created.	Echec de creation du permis.	fait	id8
 ab6af0	Please call the staff.	Appelez le personnel.	fait	id8
 ab6b60	Card error	Erreur de carte	fait	id8
-ab6b70	The Initial D license could not be written.	Echec d'ecriture du permis Initial D.	fait	id8
-ab6b9c	This game won't be saved on the license.	Cette partie ne sera pas enregistree.	fait	id8
+ab6b70	The Initial D license could not be written.	Echec d'ecriture du permis.	fait	id8
+ab6b9c	This game won't be saved on the license.	Partie non enregistree.	fait	id8
 ab6c34	Print error	Erreur d'impression	fait	id8
 ab6c44	An error occurred while printing.	Erreur pendant l'impression.	fait	id8
 ab6c68	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
-ab6ca8	If the license doesn't come out, call the staff. $t[0:3]$p[8](416)$p$t	Si le permis ne sort pas, appelez le personnel. $t[0:3]$p[8](416)$p$t	fait	id8
-ab6dbc	License eject error	Erreur de sortie du permis	fait	id8
-ab6dd0	The old Initial D license could not be ejected.	L'ancien permis Initial D n'est pas sorti.	fait	id8
+ab6ca8	If the license doesn't come out, call the staff. $t[0:3]$p[8](416)$p$t	Permis bloque ? Appelez le personnel. $t[0:3]$p[8](416)$p$t	fait	id8
+ab6dbc	License eject error	Permis bloque	fait	id8
+ab6dd0	The old Initial D license could not be ejected.	L'ancien permis n'est pas sorti.	fait	id8
 ab6dfc	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
-ab6e38	If the license doesn't come out, call the staff.	Si le permis ne sort pas, appelez le personnel.	fait	id8
+ab6e38	If the license doesn't come out, call the staff.	Permis bloque ? Appelez le personnel.	fait	id8
 ab6e70	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab6e84	Hold START and press TEST inside the cabinet	Tenez START et appuyez sur TEST dans la borne	fait	id8
+ab6e84	Hold START and press TEST inside the cabinet	START maintenu + TEST dans la borne	fait	id8
 ab6eb0	to start the resume process.	pour lancer la reprise.	fait	id8
 ab6fb4	Resume process	Reprise	fait	id8
 ab6fcc	Take out the jammed Initial D license.	Retirez le permis Initial D coince.	fait	id8
-ab7008	The license you took out is used: give it to the customer.	Ce permis a deja servi : rendez-le au client.	fait	id8
-ab7048	When done, close the lid and press START	Ensuite, fermez le capot et appuyez sur START	fait	id8
-ab7104	License stocker error	Erreur du stocker de permis	fait	id8
+ab7008	The license you took out is used: give it to the customer.	Ce permis a servi : rendez-le au client.	fait	id8
+ab7048	When done, close the lid and press START	Fermez le capot, puis appuyez sur START	fait	id8
+ab7104	License stocker error	Erreur du stocker	fait	id8
 ab711c	The new license could not be fed.	Le nouveau permis n'est pas sorti.	fait	id8
 ab7148	Please call the staff.	Appelez le personnel.	fait	id8
 ab7160	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab7178	Hold START and press TEST inside the cabinet	Tenez START et appuyez sur TEST dans la borne	fait	id8
+ab7178	Hold START and press TEST inside the cabinet	START maintenu + TEST dans la borne	fait	id8
 ab71a4	to start the resume process.	pour lancer la reprise.	fait	id8
 ab728c	Resume process (1)	Reprise (1)	fait	id8
 ab72a8	Take out the jammed Initial D license.	Retirez le permis Initial D coince.	fait	id8
-ab72d8	When done, close the lid and press START.	Ensuite, fermez le capot et appuyez sur START.	fait	id8
+ab72d8	When done, close the lid and press START.	Fermez le capot, puis appuyez sur START.	fait	id8
 ab738c	Resume process (2)	Reprise (2)	fait	id8
 ab73a8	Insert the Initial D license you took out.	Inserez le permis Initial D retire.	fait	id8
 ab7438	Card error	Erreur de carte	fait	id8
-ab7448	A card jam occurred while checking the license.	Carte coincee pendant la verification du permis.	fait	id8
+ab7448	A card jam occurred while checking the license.	Carte coincee a la verification.	fait	id8
 ab74b4	Shutter error	Erreur du volet	fait	id8
 ab7510	Remove any license from the slot.	Retirez tout permis de la fente.	fait	id8
 ab7590	Card error	Erreur de carte	fait	id8
-ab75a0	An error occurred while checking the license.	Erreur pendant la verification du permis.	fait	id8
+ab75a0	An error occurred while checking the license.	Erreur a la verification du permis.	fait	id8
 ab75d0	It may not be a new Initial D license.	Ce n'est peut-etre pas un permis neuf.	fait	id8
 ab7600	Please insert a new license.	Inserez un permis neuf.	fait	id8
 ab7684	Card error	Erreur de carte	fait	id8
-ab7694	An error occurred while checking the license.	Erreur pendant la verification du permis.	fait	id8
-ab7718	Renewal error	Erreur de renouvellement	fait	id8
-ab7724	An error occurred while renewing the license.	Erreur pendant le renouvellement du permis.	fait	id8
+ab7694	An error occurred while checking the license.	Erreur a la verification du permis.	fait	id8
+ab7718	Renewal error	Erreur	fait	id8
+ab7724	An error occurred while renewing the license.	Erreur au renouvellement du permis.	fait	id8
 ab7754	Press START and VIEW CHANGE to try again.	START et VIEW CHANGE pour reessayer.	fait	id8
-ab77fc	Renewal failed	Echec du renouvellement	fait	id8
+ab77fc	Renewal failed	Echec	fait	id8
 ab7810	Please call the staff.	Appelez le personnel.	fait	id8
 ab782c	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab783c	Use IC CARD RESTORATION in the test mode	Utilisez IC CARD RESTORATION du mode test	fait	id8
+ab783c	Use IC CARD RESTORATION in the test mode	Mode test : IC CARD RESTORATION,	fait	id8
 ab787c	to recover the card data.	pour recuperer les donnees.	fait	id8
 ab7960	Please try the carry-over again when online.	Reessayez le transfert en ligne.	fait	id8
 ab7994	Data can't be carried over offline.	Pas de transfert hors ligne.	fait	id8
 ab79bc	Can't carry over	Transfert impossible	fait	id8
 ab7a04	The data on this license is damaged.	Les donnees de ce permis sont abimees.	fait	id8
-ab7a2c	This license can't be carried over	Ce permis ne peut pas etre transfere	fait	id8
-ab7a94	can't be carried over.	ne peut pas etre transfere.	fait	id8
+ab7a2c	This license can't be carried over	Transfert impossible	fait	id8
+ab7a94	can't be carried over.	est intransferable.	fait	id8
 ab7aac	A license that was never used online	Un permis jamais utilise en ligne	fait	id8
-ab7ae0	This license can't be carried over	Ce permis ne peut pas etre transfere	fait	id8
-ab7b68	please wait a while before trying again.	patientez un peu avant de reessayer.	fait	id8
-ab7b98	The last carry-over failed. To try again,	Dernier transfert rate. Pour recommencer,	fait	id8
+ab7ae0	This license can't be carried over	Transfert impossible	fait	id8
+ab7b68	please wait a while before trying again.	patientez un peu.	fait	id8
+ab7b98	The last carry-over failed. To try again,	Dernier transfert rate. Avant de refaire,	fait	id8
 ab7bd0	Carrying over to Initial D7.	Transfert vers Initial D7.	fait	tr
-ab7bf0	Carrying over	Transfert en cours	fait	id8
+ab7bf0	Carrying over	En cours	fait	id8
 ab7c28	This license was already carried over.	Ce permis a deja ete transfere.	fait	id8
 ab7c50	Can't carry over	Transfert impossible	fait	id8
-ab7cd8	If you can't remove the license, call the staff.	Si le permis reste coince, appelez le personnel.	fait	id8
+ab7cd8	If you can't remove the license, call the staff.	Permis coince ? Appelez le personnel.	fait	id8
 ab7d0c	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
 ab7d40	Remove any license from the slot and	Retirez tout permis de la fente et	fait	id8
 ab7d64	The license is jammed	Le permis est coince	fait	id8
-ab7da0	License eject error	Erreur de sortie du permis	fait	id8
-ab7db4	The old Initial D license could not be ejected.	L'ancien permis Initial D n'est pas sorti.	fait	id8
+ab7da0	License eject error	Permis bloque	fait	id8
+ab7db4	The old Initial D license could not be ejected.	L'ancien permis n'est pas sorti.	fait	id8
 ab7de0	Press the START and VIEW CHANGE buttons.	Appuyez sur START et VIEW CHANGE.	fait	id8
-ab7e18	If the license doesn't come out, call the staff.	Si le permis ne sort pas, appelez le personnel.	fait	id8
-ab7edc	License stocker error	Erreur du stocker de permis	fait	id8
+ab7e18	If the license doesn't come out, call the staff.	Permis bloque ? Appelez le personnel.	fait	id8
+ab7edc	License stocker error	Erreur du stocker	fait	id8
 ab7ef4	The new license could not be fed.	Le nouveau permis n'est pas sorti.	fait	id8
 ab7f1c	Please call the staff.	Appelez le personnel.	fait	id8
 ab7f34	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab7f4c	Hold START and press TEST inside the cabinet	Tenez START et appuyez sur TEST dans la borne	fait	id8
+ab7f4c	Hold START and press TEST inside the cabinet	START maintenu + TEST dans la borne	fait	id8
 ab7f78	to start the resume process.	pour lancer la reprise.	fait	id8
 ab804c	The stocker is empty	Le stocker est vide	fait	id8
-ab8060	There are no licenses left in stock.	Il n'y a plus de permis en stock.	fait	id8
-ab8080	Please ask the staff to refill the licenses.	Demandez au personnel de remettre des permis.	fait	id8
+ab8060	There are no licenses left in stock.	Plus de permis en stock.	fait	id8
+ab8080	Please ask the staff to refill the licenses.	Prevenez le personnel.	fait	id8
 ab80ac	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab80c4	Hold START and press TEST inside the cabinet	Tenez START et appuyez sur TEST dans la borne	fait	id8
+ab80c4	Hold START and press TEST inside the cabinet	START maintenu + TEST dans la borne	fait	id8
 ab80f0	to continue.	pour continuer.	fait	id8
 ab81b4	Resume process (1)	Reprise (1)	fait	id8
 ab81d0	Take out the jammed Initial D license.	Retirez le permis Initial D coince.	fait	id8
-ab8200	When done, close the lid and press START.	Ensuite, fermez le capot et appuyez sur START.	fait	id8
+ab8200	When done, close the lid and press START.	Fermez le capot, puis appuyez sur START.	fait	id8
 ab8288	Resume process (2)	Reprise (2)	fait	id8
 ab82a4	Insert the Initial D license you took out.	Inserez le permis Initial D retire.	fait	id8
 ab832c	The carry-over failed	Echec du transfert	fait	id8
 ab8344	The Initial D7 license from the card stocker	Le permis Initial D7 sorti du distributeur	fait	tr
-ab837c	may contain damaged data.	contient peut-etre des donnees abimees.	fait	id8
-ab83ac	Don't put it back in the stocker: throw it away.	Ne le remettez pas dans le stocker : jetez-le.	fait	id8
+ab837c	may contain damaged data.	contient peut-etre des erreurs.	fait	id8
+ab83ac	Don't put it back in the stocker: throw it away.	Ne le remettez pas : jetez-le.	fait	id8
 ab83d8	Your Initial D6AA license can be carried over again. $t[0:3]$p[8](407)$p$t	Le permis Initial D6AA peut de nouveau etre transfere. $t[0:3]$p[8](407)$p$t	fait	tr
-ab8504	License access problem	Probleme d'acces au permis	fait	id8
+ab8504	License access problem	Erreur d'acces	fait	id8
 ab851c	Please call the staff.	Appelez le personnel.	fait	id8
 ab8534	<<For the staff>>	<<Pour le personnel>>	fait	id8
 ab8548	Remove the license if it is jammed and	Retirez le permis s'il est coince et	fait	id8
@@ -1281,46 +1281,46 @@ ab87c8	The carry-over failed	Echec du transfert	fait	id8
 ab87e4	Please call the staff.	Appelez le personnel.	fait	id8
 ab8800	(Wait a while and try the carry-over again)	(Patientez et reessayez le transfert)	fait	id8
 ab8838	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab884c	Remove any license and	Retirez tout permis et	fait	id8
+ab884c	Remove any license and	Retirez tout permis,	fait	id8
 ab8868	Please restart the cabinet.	Redemarrez la borne.	fait	id8
-ab8980	If writing the license keeps failing, call the staff.	Si l'ecriture echoue encore, appelez le personnel.	fait	id8
+ab8980	If writing the license keeps failing, call the staff.	Si l'echec persiste, appelez le personnel.	fait	id8
 ab89bc	try writing again.	reessayez l'ecriture.	fait	id8
-ab89dc	Press START and VIEW CHANGE and	Appuyez sur START et VIEW CHANGE et	fait	id8
-ab8a08	License write failed	Echec d'ecriture du permis	fait	id8
-ab8a44	License write failed	Echec d'ecriture du permis	fait	id8
+ab89dc	Press START and VIEW CHANGE and	Appuyez sur START et VIEW CHANGE,	fait	id8
+ab8a08	License write failed	Echec d'ecriture	fait	id8
+ab8a44	License write failed	Echec d'ecriture	fait	id8
 ab8a5c	Please call the staff.	Appelez le personnel.	fait	id8
 ab8a74	<<For the staff>>	<<Pour le personnel>>	fait	id8
-ab8a88	Use IC CARD RESTORATION in the test mode	Utilisez IC CARD RESTORATION du mode test	fait	id8
+ab8a88	Use IC CARD RESTORATION in the test mode	Mode test : IC CARD RESTORATION,	fait	id8
 ab8ac4	to recover the card data.	pour recuperer les donnees.	fait	id8
 ab8b68	The final version will be different. Please note.	La version finale sera differente.	fait	id8
 ab8b9c	The car comes with the aero parts fitted.	L'auto a deja les pieces aero.	fait	id8
 ab8bf0	Meanwhile you can play Kanto's Fastest Project.	En attendant, jouez au Projet Kanto.	fait	id8
-ab8c24	When rivals are found, you go to In-store Tag.	Des qu'un duo est trouve, place au Duo en salle.	fait	id8
+ab8c24	When rivals are found, you go to In-store Tag.	Duo trouve : place au Duo en salle.	fait	id8
 ab8c84	Meanwhile you can play Kanto's Fastest Project.	En attendant, jouez au Projet Kanto.	fait	id8
-ab8cb8	When rivals are found, you go to National Tag.	Des qu'un duo est trouve, place au Duo national.	fait	id8
+ab8cb8	When rivals are found, you go to National Tag.	Duo trouve : place au Duo national.	fait	id8
 ab8d30	Meanwhile you can play the single player modes.	En attendant, jouez aux modes solo.	fait	id8
-ab8d60	When a partner is found, you go to Tag Battle.	Des qu'un partenaire est trouve, place au duel en duo.	fait	id8
+ab8d60	When a partner is found, you go to Tag Battle.	Partenaire trouve : place au Duel en duo.	fait	id8
 ab8de4	Meanwhile, choose a mode to play.	En attendant, choisissez un mode.	fait	id8
-ab8e10	When a rival is found, you go to In-store Battle.	Des qu'un rival est trouve, place au Duel en salle.	fait	id8
+ab8e10	When a rival is found, you go to In-store Battle.	Rival trouve : place au Duel en salle.	fait	id8
 ab8e44			ignorer	id8
 ab8e64	Meanwhile, choose a mode to play.	En attendant, choisissez un mode.	fait	id8
 ab8e90	When a rival is found, you go to Racer Event.	Des qu'un rival est trouve, place a l'evenement.	fait	id8
 ab8ef4	Back to single player modes.	Retour aux modes solo.	fait	id8
 ab8f18	Network error 8301	Erreur reseau 8301	fait	id8
 ab8f7c	You can buy a new car next time you play.	Achat d'une auto possible a la prochaine partie.	fait	tr
-ab8fb0	Back to car select.	Retour au choix de voiture.	fait	id8
+ab8fb0	Back to car select.	Retour aux voitures.	fait	id8
 ab8fc8	No car bought this time	Aucune auto achetee cette fois	fait	tr
-ab8ff8	Not enough driver's points.	Driver's points insuffisants.	fait	id8
-ab902c	This part is already fitted.	Cette piece est deja montee.	fait	id8
-ab9064	Special car: it can't be changed to MT.	Auto speciale : passage en MT impossible.	fait	id8
+ab8ff8	Not enough driver's points.	Points pilote insuffisants.	fait	id8
+ab902c	This part is already fitted.	Piece deja montee.	fait	id8
+ab9064	Special car: it can't be changed to MT.	Auto speciale : pas de boite MT.	fait	id8
 ab90bc	the rival sticker can't be fitted.	le sticker rival est impossible.	fait	id8
 ab90e4	You are in a racer team, so	Vous etes dans une equipe :	fait	id8
-ab9114	Parts shop	Magasin de pieces	fait	id8
+ab9114	Parts shop	Magasin	fait	id8
 ab9124			ignorer	id8
 ab9130			ignorer	id8
 ab913c			ignorer	id8
 ab9168	And swap the parts you bought freely!	Et changez vos pieces librement !	fait	id8
-ab919c	Buy parts one after another until time runs out!	Achetez des pieces en serie avant la fin du temps !	fait	id8
+ab919c	Buy parts one after another until time runs out!	Achetez avant la fin du temps !	fait	id8
 ab91c0	D.NET members:	Membres D.NET :	fait	id8
 ab91d4	Thank you for your visit.	Merci de votre visite.	fait	id8
 ab91f4	Leaving the parts shop	Sortie du magasin	fait	id8
@@ -1336,12 +1336,12 @@ ab94fc	The inside of the cabinet must be cleaned for ventilation.	L'interieur de
 ab963c	"Check EXTRA in ""Buy a new car""!"	"Voyez EXTRA dans ""Nouvelle auto"" !"	fait	id8
 ab9670	New cars have arrived at the car shop!	Nouvelles autos au magasin !	fait	id8
 ab96a0	New car unlocked!	Nouvelle voiture !	fait	court
-ab96fc	you can take a screenshot!	vous pouvez prendre une capture !	fait	id8
-ab9724	At the end of the race	A la fin de la course,	fait	id8
-ab9738	You can now take a screenshot!	Capture d'ecran debloquee !	fait	id8
-ab97a0	change the setup any time!	reglez l'auto quand vous voulez !	fait	id8
-ab97c4	Initial D.NET members can also	Les membres Initial D.NET, en plus :	fait	id8
-ab97ec	You can change the setup in the garage next time!	Reglage possible au garage la prochaine fois !	fait	id8
+ab96fc	you can take a screenshot!	prenez une capture !	fait	id8
+ab9724	At the end of the race	Apres la course,	fait	id8
+ab9738	You can now take a screenshot!	Capture debloquee !	fait	id8
+ab97a0	change the setup any time!	reglez l'auto a volonte !	fait	id8
+ab97c4	Initial D.NET members can also	Et avec Initial D.NET,	fait	id8
+ab97ec	You can change the setup in the garage next time!	Reglage possible au garage, bientot !	fait	id8
 ab981c	You can now change the setup!	Reglage debloque !	fait	id8
 ab9840			ignorer	id8
 ab9870	Try one free play of National Tag Battle!	Une partie gratuite de Duo national !	fait	tr
@@ -1352,7 +1352,7 @@ ab9918	your My Chara gauge goes up!	la jauge d'avatar monte !	fait	tr
 ab9938	Play Tag Battle or Store Battle and	Jouez en duo ou en salle et	fait	tr
 ab9960	Initial D AA Tips	Astuces Initial D AA	fait	court
 ab9980			ignorer	id8
-ab99b0	to win a special reward!	pour une recompense speciale !	fait	id8
+ab99b0	to win a special reward!	et gagnez un cadeau !	fait	id8
 ab99d0	Complete the Project D missions and	Finissez les missions Projet D et	fait	tr
 ab9a04	Initial D AA Tips	Astuces Initial D AA	fait	court
 ab9a24			ignorer	id8
@@ -1376,7 +1376,7 @@ ab9cb4	Raise both and become the strongest racer!	Montez les deux et devenez le 
 ab9cdc	National Battle and National Tag have separate groups!	Duel national et Duo national : groupes separes !	fait	tr
 ab9d18	Initial D AA Tips	Astuces Initial D AA	fait	court
 ab9d38			ignorer	id8
-ab9d68	Someone may show up to help you!	Quelqu'un viendra peut-etre vous aider !	fait	id8
+ab9d68	Someone may show up to help you!	Quelqu'un viendra vous aider !	fait	id8
 ab9d94	For missions, play while waiting for a match!	Pour les missions, jouez en attendant un duel !	fait	tr
 ab9dd0	Initial D AA Tips	Astuces Initial D AA	fait	court
 ab9df0			ignorer	id8
@@ -1390,8 +1390,8 @@ ab9f34	Do well and win a new top team icon!	Faites bien et gagnez une icone de t
 ab9f6c	In a racer team? Check the team records!	Dans une equipe ? Voyez ses records !	fait	id8
 ab9fa0	Initial D AA Tips	Astuces Initial D AA	fait	court
 ab9fc0			ignorer	id8
-ab9ff0	the right to take a screenshot!	le droit de prendre une capture !	fait	id8
-aba018	Initial D.NET members can trade mileage for	Membres Initial D.NET : avec du mileage, gagnez	fait	id8
+ab9ff0	the right to take a screenshot!	une capture a prendre !	fait	id8
+aba018	Initial D.NET members can trade mileage for	Avec Initial D.NET et du mileage,	fait	id8
 aba04c	Initial D AA Tips	Astuces Initial D AA	fait	court
 aba06c			ignorer	id8
 aba09c	Your play can take your racer team to the top!!	Votre jeu peut mener l'equipe au sommet !!	fait	tr
@@ -1416,10 +1416,10 @@ aba44c	was added to the race BGM!!	rejoint les BGM de course !!	fait	id8
 aba4b4	"SPECIAL TRACK ""BURN INSIDE"""	"SPECIAL TRACK ""BURN INSIDE"""	fait	court
 aba4f0	You cleared the Original story.	Histoire Original terminee.	fait	id8
 aba520	"SPECIAL TRACK ""BURN INSIDE"" added!!"	"SPECIAL TRACK ""BURN INSIDE"" ajoute !!"	fait	court
-aba5c4	your priority moves to the next play.	la priorite passe a la prochaine partie.	fait	id8
+aba5c4	your priority moves to the next play.	vous gardez la priorite.	fait	id8
 aba5ec	If you couldn't choose the course this time,	Si vous n'avez pas pu choisir le circuit,	fait	id8
-aba61c	This time: COURSE CHOICE PRIORITY	Cette fois : PRIORITE AU CHOIX	fait	id8
-aba758	are used in National Battle, Time Attack rankings and so on.	servent au Duel national, aux classements, etc.	fait	id8
+aba61c	This time: COURSE CHOICE PRIORITY	Cette fois : PRIORITE	fait	id8
+aba758	are used in National Battle, Time Attack rankings and so on.	servent au Duel national et aux classements.	fait	id8
 aba794	* The area and store name you enter	* La zone et le nom de la salle	fait	id8
 aba7b0	press the VIEW button to start the game.	appuyez sur VIEW pour lancer le jeu.	fait	id8
 aba7dc	you can set the area and store name.	reglez la zone et le nom de la salle.	fait	id8
@@ -1428,8 +1428,8 @@ aba83c	Online authentication confirmed.	Authentification en ligne confirmee.	fai
 aba870	Can't register without a store name.	Nom de salle obligatoire.	fait	id8
 aba8c4	This store name can't be registered.	Ce nom de salle est refuse.	fait	id8
 aba8ec	The store name contains characters that can't be used.	Le nom contient des caracteres interdits.	fait	id8
-aba980	The store information only takes effect after a restart.	Les infos ne sont prises en compte qu'au redemarrage.	fait	id8
-aba9b8	Restart the store's server BOX and all cabinets.	Redemarrez le serveur BOX et toutes les bornes.	fait	id8
+aba980	The store information only takes effect after a restart.	Infos valables apres redemarrage.	fait	id8
+aba9b8	Restart the store's server BOX and all cabinets.	Redemarrez le serveur BOX et les bornes.	fait	id8
 aba9f4	Registration complete.	Enregistrement termine.	fait	id8
 abaa44	Starting without saving the settings.	Demarrage sans enregistrer.	fait	id8
 abaa6c	The settings could not be saved	Reglages non enregistres	fait	id8
@@ -1441,10 +1441,10 @@ ababe0	The store name is not set	Nom de salle non regle	fait	id8
 abacc4	please contact support.	contactez l'assistance.	fait	id8
 abacec	If the connection doesn't get better,	Si la connexion reste mauvaise,	fait	id8
 abad10	<<For the store>>	<<Pour la salle>>	fait	id8
-abad24	If the icon at the top right is yellow, National Battle is off.	Icone jaune en haut a droite : pas de Duel national.	fait	id8
-abad60	The store's connection must be improved.	La connexion de la salle doit etre amelioree.	fait	id8
+abad24	If the icon at the top right is yellow, National Battle is off.	Icone jaune : pas de Duel national.	fait	id8
+abad60	The store's connection must be improved.	Connexion de la salle a ameliorer.	fait	id8
 abad8c	National Battle can't be chosen like this	Duel national impossible ainsi	fait	id8
-abae10	and for the regional Time Attack rankings.	et pour les classements regionaux Time Attack.	fait	id8
+abae10	and for the regional Time Attack rankings.	et pour les classements Time Attack.	fait	id8
 abae48	It is used for regional racer events	Elle sert aux evenements regionaux	fait	id8
 abae74	Your area is [ %s ].	Votre zone est [ %s ].	fait	id8
 abaea0	Registering data online	Enregistrement en ligne	fait	id8

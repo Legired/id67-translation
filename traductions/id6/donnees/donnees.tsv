@@ -56,25 +56,25 @@ fa9910	SP Red Gradation	SP degrade rouge	fait	id8
 a7a616	SP Blue Gradation	SP degrade bleu	fait	id8
 ce35cd	SP Yellow Gradation	SP degrade jaune	fait	id8
 8cfb0e	Muffler	Silencieux	fait	id8
-2a7211	Muffler (Itsuki Takeuchi spec)	Silencieux (version Itsuki Takeuchi)	fait	id8
+2a7211	Muffler (Itsuki Takeuchi spec)	Silencieux Itsuki Takeuchi	fait	id8
 c1ab12	Carbon Hood	Capot carbone	fait	id8
 d38e6a	Airtech Carbon Hood	Capot carbone Airtech	fait	id8
 b34fb0	Hood	Capot	fait	id8
 05f630	Rear Bumper	Pare-chocs arriere	fait	id8
 3cd459	Side Steps	Bas de caisse	fait	id8
 176cee	Front Bumper	Pare-chocs avant	fait	id8
-321d7a	Front Bumper Spoiler	Spoiler de pare-chocs avant	fait	id8
+321d7a	Front Bumper Spoiler	Lame avant	fait	id8
 438081	FRP Aero Hood	Capot aero FRP	fait	id8
 dde77e	Round Ducted Fenders	Ailes a conduit rond	fait	id8
 65b132	Rear Blister Fenders	Ailes bombees arriere	fait	id8
-920ebf	Rear Bumper Spoiler	Spoiler de pare-chocs arriere	fait	id8
-b70c97	Front Bumper Spoiler TYPE2	Spoiler de pare-chocs avant TYPE2	fait	id8
+920ebf	Rear Bumper Spoiler	Lame arriere	fait	id8
+b70c97	Front Bumper Spoiler TYPE2	Lame avant TYPE2	fait	id8
 b84135	Hood TYPE3	Capot TYPE3	fait	id8
 bcdaef	Front Blister Fenders	Ailes bombees avant	fait	id8
 8f9100	Rear Under Spoiler	Spoiler inferieur arriere	fait	id8
 5d986a	Front Spoiler	Spoiler avant	fait	id8
-ad2f23	Integrated Large Resin Bumper	Grand pare-chocs integre en resine	fait	id8
-af394b	Door Mirrors	Retroviseurs	fait	id8
+ad2f23	Integrated Large Resin Bumper	Grand pare-chocs en resine	fait	id8
+af394b	Door Mirrors	Retros	fait	id8
 a16f81	Mud Guards	Bavettes	fait	id8
 25296c	Hood	Capot	fait	id8
 a682f7	Fenders	Ailes	fait	id8
@@ -92,8 +92,8 @@ f4fb7f	Early Grille	Calandre phase 1	fait	id8
 7d8294	Airtech Bumper	Pare-chocs Airtech	fait	id8
 48cab4	CBY N2 Front Bumper	Pare-chocs avant CBY N2	fait	id8
 333604	Aerodynamic Grille	Calandre aerodynamique	fait	id8
-f79ea3	Aero Mirrors	Retroviseurs aero	fait	id8
-0b2785	Super Mirrors	Retroviseurs Super	fait	id8
+f79ea3	Aero Mirrors	Retros aero	fait	id8
+0b2785	Super Mirrors	Retros Super	fait	id8
 c2d4ef	Side Mud Guards	Bavettes laterales	fait	id8
 99a1b1	CBY Side Steps	Bas de caisse CBY	fait	id8
 582500	N2 Over Fenders	Elargisseurs d'ailes N2	fait	id8
@@ -102,11 +102,11 @@ b9aaed	CBY Rear Gate TYPE $u[2161]	Hayon arriere CBY TYPE $u[2161]	fait	id8
 fbc0a8	T-Spec Titanium	Titane T-Spec	fait	id8
 11e903	Bullet Straight-Pipe Muffler	Silencieux droit obus	fait	id8
 dbf6e8	Rear Lower Half	Partie inferieure arriere	fait	id8
-c1c7bc	User Character Model	Modele personnage joueur	fait	id8
-cf04ce	Itsuki Takeuchi Driver Model	Modele conducteur Itsuki Takeuchi	fait	id8
-d38bad	Takumi Fujiwara Driver Model	Modele conducteur Takumi Fujiwara	fait	id8
-b872e7	Itsuki Takeuchi Navigator Model	Modele passager Itsuki Takeuchi	fait	id8
-b89414	Takumi Fujiwara Navigator Model	Modele passager Takumi Fujiwara	fait	id8
+c1c7bc	User Character Model	Modele joueur	fait	id8
+cf04ce	Itsuki Takeuchi Driver Model	Pilote Itsuki Takeuchi	fait	id8
+d38bad	Takumi Fujiwara Driver Model	Pilote Takumi Fujiwara	fait	id8
+b872e7	Itsuki Takeuchi Navigator Model	Copilote Itsuki Takeuchi	fait	id8
+b89414	Takumi Fujiwara Navigator Model	Copilote Takumi Fujiwara	fait	id8
 5230ad	Stock Brake Calipers	Etriers de frein d'origine	fait	id8
 1ed8a7	Initial D Reinforced Brake Calipers	Etriers de frein renforces Initial D	fait	id8
 11bb25	Roll bar	Arceau	fait	id8
@@ -119,14 +119,14 @@ a0e001	Emperor Sticker	Sticker Emperor	fait	id8
 34d2e8	Front Wipers	Essuie-glaces avant	fait	id8
 0a4aa5	Event Sticker	Sticker evenement	fait	id8
 1a28cf	Default Engine Sound	Son moteur par defaut	fait	id8
-ff0a39	AE85 Levin Stock Wheels (SILVER)	Jantes d'origine Levin AE85 (SILVER)	fait	id8
+ff0a39	AE85 Levin Stock Wheels (SILVER)	Jantes origine Levin AE85 (SILVER)	fait	id8
 4ca1ae	Alloy Wheels (SILVER)	Jantes alu (SILVER)	fait	id8
 8927b7	TOM'S Rally (SILVER)	TOM'S Rally (SILVER)	fait	id8
 72ee2b	TRD Aero Set	Kit aero TRD	fait	id8
 f2f6c6	Techno PRO Spirit Aero Set	Kit aero Techno PRO Spirit	fait	id8
 ee95d5	J.blood Aero Set	Kit aero J.blood	fait	id8
 cf63ae	GOOD LINE Aero Set	Kit aero GOOD LINE	fait	id8
-884710	CBY Rear Gate TYPE $u[2161] + CUSCO GT Wing	Hayon CBY TYPE $u[2161] + aileron CUSCO GT	fait	id8
+884710	CBY Rear Gate TYPE $u[2161] + CUSCO GT Wing	Hayon CBY $u[2161] + aileron CUSCO	fait	id8
 78075f	D.speed Aero Set	Kit aero D.speed	fait	id8
 5e8b8a	Mechanical LSD	LSD mecanique	fait	tr
 8060d6	Less inner wheel spin in corners. More drive!	Moins de patinage en virage. Motricite + !	fait	tr
@@ -196,23 +196,23 @@ f020d6	Standalone ECU	Calculateur complet	fait	id8
 d9f96d	Supercharger added. More power!	Compresseur ajoute. Puissance + !	fait	tr
 1aa774	Full balancing	Equilibrage complet	fait	id8
 d2ecc5	Parts balanced to spin smoothly. More power!	Pieces equilibrees. Puissance + !	fait	tr
-eee82d	High Tech Two Tone	High Tech Two Tone	fait	id8
-5e1093	Wataru Akiyama's car	Auto de Wataru Akiyama	fait	id8
-b9c420	High Flash Two Tone	High Flash Two Tone	fait	id8
-0b5bba	High Metal Two Tone	High Metal Two Tone	fait	id8
-838fec	Muffler (Wataru Akiyama spec)	Silencieux (version Wataru Akiyama)	fait	id8
-800d6d	Power Door Mirrors	Retroviseurs electriques	fait	id8
+eee82d	High Tech Two Tone	Bicolore High Tech	fait	id8
+5e1093	Wataru Akiyama's car	Auto Wataru Akiyama	fait	id8
+b9c420	High Flash Two Tone	Bicolore High Flash	fait	id8
+0b5bba	High Metal Two Tone	Bicolore High Metal	fait	id8
+838fec	Muffler (Wataru Akiyama spec)	Silencieux Wataru Akiyama	fait	id8
+800d6d	Power Door Mirrors	Retros electriques	fait	id8
 02f25b	N2 Over Fenders	Elargisseurs d'ailes N2	fait	id8
 1eabb9	Front Grille-less	Sans calandre avant	fait	id8
-f7e4f4	Wataru Akiyama Driver Model	Modele conducteur Wataru Akiyama	fait	id8
-ca8415	AE86 Levin Stock Wheels (SILVER)	Jantes d'origine Levin AE86 (SILVER)	fait	id8
+f7e4f4	Wataru Akiyama Driver Model	Pilote Wataru Akiyama	fait	id8
+ca8415	AE86 Levin Stock Wheels (SILVER)	Jantes origine Levin AE86 (SILVER)	fait	id8
 e55fac	Alloy Wheels (WHITE)	Jantes alu (WHITE)	fait	id8
 e7897c	Wataru roll bar (early)	Arceau Wataru (debut)	fait	id8
 e93f85	Wataru part (early)	Piece Wataru (debut)	fait	id8
 3c9e07	Wataru roll bar (late)	Arceau Wataru (fin)	fait	id8
 126d40	Wataru part (late)	Piece Wataru (fin)	fait	id8
 78c1cc	Wataru Akiyama Parts	Pieces Wataru Akiyama	fait	id8
-113649	Takumi Fujiwara's car	Auto de Takumi Fujiwara	fait	id8
+113649	Takumi Fujiwara's car	Auto Takumi Fujiwara	fait	id8
 ee5b79	Pink	Rose	fait	id8
 f41260	Door Visors	Deflecteurs de porte	fait	id8
 d821df	Pop-Up Headlights	Phares escamotables	fait	id8
@@ -222,15 +222,15 @@ cc3a72	Early Combination Lights	Feux combines phase 1	fait	id8
 466427	Fujiwara Tofu Shop Sticker	Sticker Tofu Fujiwara	fait	id8
 4a628a	Front Fenders	Ailes avant	fait	id8
 42b17b	Fake Project D Sticker	Sticker Faux Projet D	fait	id8
-c6f14c	Muffler (Fake Project D spec)	Silencieux (version Faux Projet D)	fait	id8
+c6f14c	Muffler (Fake Project D spec)	Silencieux Faux Projet D	fait	id8
 9f050f	Acrylic-Window Rear Gate	Hayon arriere a vitre acrylique	fait	id8
 d449c1	Project D Window	Vitre Projet D	fait	id8
-08baf1	Fake Takumi Driver Model	Modele conducteur Faux Takumi	fait	id8
-b0f292	Fake Keisuke Passenger Model	Modele passager Faux Keisuke	fait	id8
+08baf1	Fake Takumi Driver Model	Pilote Faux Takumi	fait	id8
+b0f292	Fake Keisuke Passenger Model	Copilote Faux Keisuke	fait	id8
 9d9434	Late Tail Lights	Feux arriere phase 2	fait	id8
 be085e	Late Trunk	Coffre phase 2	fait	id8
-6f58a6	Bunta Fujiwara Character Model	Modele personnage Bunta Fujiwara	fait	id8
-56aa1c	AE86 Trueno Stock Wheels (SILVER)	Jantes d'origine Trueno AE86 (SILVER)	fait	id8
+6f58a6	Bunta Fujiwara Character Model	Modele Bunta Fujiwara	fait	id8
+56aa1c	AE86 Trueno Stock Wheels (SILVER)	Jantes origine Trueno AE86 (SILVER)	fait	id8
 618105	52	52	fait	tr
 d03ee8	Race engine	Moteur de course	fait	id8
 47fce7	Swapped in a high-revving race engine. More power!	Moteur de course a haut regime. Puissance + !	fait	tr
@@ -239,21 +239,21 @@ ea3b25	Fake Project D Parts	Pieces Faux Projet D	fait	id8
 698dff	Takumi Fujiwara Parts (Proj. D Early)	Pieces T. Fujiwara (Projet D debut)	fait	id8
 db0e04	Takumi Fujiwara Parts (Project D)	Pieces Takumi Fujiwara (Projet D)	fait	id8
 94b988	Takumi Fujiwara Parts (Proj. D Late)	Pieces T. Fujiwara (Projet D fin)	fait	id8
-8204fa	Long Beach Blue Pearl	Long Beach Blue Pearl	fait	id8
-c21f54	Toshiya Joshima's car	Auto de Toshiya Joshima	fait	id8
-360253	Silverstone Metallic	Silverstone Metallic	fait	id8
-0db67a	Berlina Black	Berlina Black	fait	id8
-980d5f	New Formula Red	New Formula Red	fait	id8
-6ffaa1	Monte Carlo Blue Pearl	Monte Carlo Blue Pearl	fait	id8
-2b3760	Indy Yellow Pearl	Indy Yellow Pearl	fait	id8
-ea23f7	Grand Prix White	Grand Prix White	fait	id8
-d09290	Deep Burgundy Metallic	Deep Burgundy Metallic	fait	id8
-8308e6	New Imola Orange Pearl	New Imola Orange Pearl	fait	id8
-a3a671	Lime Green Metallic	Lime Green Metallic	fait	id8
+8204fa	Long Beach Blue Pearl	Bleu Long Beach nacre	fait	id8
+c21f54	Toshiya Joshima's car	Auto Toshiya Joshima	fait	id8
+360253	Silverstone Metallic	Silverstone metallise	fait	id8
+0db67a	Berlina Black	Noir Berlina	fait	id8
+980d5f	New Formula Red	Nouveau rouge Formula	fait	id8
+6ffaa1	Monte Carlo Blue Pearl	Bleu Monte-Carlo nacre	fait	id8
+2b3760	Indy Yellow Pearl	Jaune Indy nacre	fait	id8
+ea23f7	Grand Prix White	Blanc Grand Prix	fait	id8
+d09290	Deep Burgundy Metallic	Bordeaux profond metallise	fait	id8
+8308e6	New Imola Orange Pearl	Nouvel orange Imola nacre	fait	id8
+a3a671	Lime Green Metallic	Vert citron metallise	fait	id8
 a5b7c0	SSP Muffler	Silencieux SSP	fait	id8
 e9bc0f	N1 Muffler Kit	Kit silencieux N1	fait	id8
 613bf7	Sport Muffler	Silencieux sport	fait	id8
-9ee142	Circuit Muffler Titanium Dual 60RS	Silencieux circuit double titane 60RS	fait	id8
+9ee142	Circuit Muffler Titanium Dual 60RS	Silencieux double titane 60RS	fait	id8
 ff970d	Front Aero Bumper	Pare-chocs aero avant	fait	id8
 0f65cc	Carbon Front Formula Wing	Aileron Formula avant carbone	fait	id8
 c56fce	N1 Front Bumper	Pare-chocs avant N1	fait	id8
@@ -262,11 +262,11 @@ c56fce	N1 Front Bumper	Pare-chocs avant N1	fait	id8
 c40312	Lightweight Hood	Capot leger	fait	id8
 6ccff3	Aero Hood$u[2161]	Capot aero $u[2161]	fait	id8
 e2344a	Hood (Ducted)	Capot (a conduit)	fait	id8
-2be263	Cooling Hood	Capot de refroidissement	fait	id8
+2be263	Cooling Hood	Capot ventile	fait	id8
 e5ca79	Aero Hood TYPE-S	Capot aero TYPE-S	fait	id8
 103c5a	Soft Top	Capote	fait	id8
-6f4f9e	Side Mirrors	Retroviseurs	fait	id8
-904f76	Carbon Mirrors	Retroviseurs carbone	fait	id8
+6f4f9e	Side Mirrors	Retros	fait	id8
+904f76	Carbon Mirrors	Retros carbone	fait	id8
 962391	Side Diffuser	Diffuseur lateral	fait	id8
 67b4eb	TYPE-S Side Steps	Bas de caisse TYPE-S	fait	id8
 dd3ba9	Aero GT Fenders	Ailes GT aero	fait	id8
@@ -284,33 +284,33 @@ be964c	Rear Wing	Aileron arriere	fait	id8
 962517	Carbon Hardtop Kit	Kit hard-top carbone	fait	id8
 503d26	Hardtop	Hard-top	fait	id8
 16dada	3D GT-WING DRY Carbon TYPE2	3D GT-WING DRY carbone TYPE2	fait	id8
-7ac8bd	Toshiya Joshima Driver Model	Modele conducteur Toshiya Joshima	fait	id8
-e46c22	AP1 Stock Wheels (SILVER)	Jantes d'origine AP1 (SILVER)	fait	id8
+7ac8bd	Toshiya Joshima Driver Model	Pilote Toshiya Joshima	fait	id8
+e46c22	AP1 Stock Wheels (SILVER)	Jantes origine AP1 (SILVER)	fait	id8
 3dd0d4	VARIS Aero Set	Kit aero VARIS	fait	id8
 c8219d	Toshiya Joshima Parts	Pieces Toshiya Joshima	fait	id8
 62f93a	Black Pearl Metallic	Noir nacre metallise	fait	id8
 872c2e	Takeshi Nakazato's car	Auto Takeshi Nakazato	fait	id8
-6b9b27	Gun Grey Metallic	Gun Grey Metallic	fait	id8
-ec3b2a	Rin Hojo's car	Auto de Rin Hojo	fait	id8
-d58339	Crystal White	Crystal White	fait	id8
-e5a95c	Sparkle Silver Metallic	Sparkle Silver Metallic	fait	id8
+6b9b27	Gun Grey Metallic	Gris canon metallise	fait	id8
+ec3b2a	Rin Hojo's car	Auto Rin Hojo	fait	id8
+d58339	Crystal White	Blanc cristal	fait	id8
+e5a95c	Sparkle Silver Metallic	Argent scintillant metallise	fait	id8
 eae2cf	Red Pearl	Rouge nacre	fait	id8
-984193	Active Red	Active Red	fait	id8
-6ebc75	Lightning Yellow	Lightning Yellow	fait	id8
-e049ff	Midnight Purple	Midnight Purple	fait	id8
-15c54b	Muffler (Takeshi Nakazato spec)	Silencieux (version Takeshi Nakazato)	fait	id8
+984193	Active Red	Rouge Active	fait	id8
+6ebc75	Lightning Yellow	Jaune eclair	fait	id8
+e049ff	Midnight Purple	Violet minuit	fait	id8
+15c54b	Muffler (Takeshi Nakazato spec)	Silencieux Takeshi Nakazato	fait	id8
 4b1b60	Air Intake Bumper	Pare-chocs a prise d'air	fait	id8
 97f9ee	Rear Wing Spoiler	Aileron arriere	fait	id8
 cc96db	Front Lip Wing	Aileron a levre avant	fait	id8
 ab3ca0	Active Rear Wing Wing	Aileron arriere actif	fait	id8
-4377a5	NEW Type Front Bumper Spoiler$u[2161]	Spoiler de pare-chocs avant Type NEW $u[2161]	fait	id8
+4377a5	NEW Type Front Bumper Spoiler$u[2161]	Lame avant Type NEW $u[2161]	fait	id8
 bd9ec8	Carbon Aero Hood	Capot aero carbone	fait	id8
 a67c24	Side Shell Protector	Protection de coque laterale	fait	id8
 b423aa	Rear Lip Spoiler	Spoiler a levre arriere	fait	id8
-b295d8	Power Folding Colored Mirrors	Retroviseurs couleur caisse electriques rabattables	fait	id8
+b295d8	Power Folding Colored Mirrors	Retros peints elec. rabattables	fait	id8
 9cf4d6	Side Sill Protector	Protection de seuil	fait	id8
 1df808	Chin Spoiler	Levre de spoiler	fait	id8
-c32ad8	Carbon Aero Mirrors TYPE $u[2161]	Retroviseurs aero carbone TYPE $u[2161]	fait	id8
+c32ad8	Carbon Aero Mirrors TYPE $u[2161]	Retros aero carbone TYPE $u[2161]	fait	id8
 a44b77	Front Grille	Calandre avant	fait	id8
 0082bc	Air Scoop Hood	Capot prise d'air	fait	id8
 79dffb	Side Skirts	Jupes laterales	fait	id8
@@ -322,12 +322,12 @@ c54322	Rear Fenders	Ailes arriere	fait	id8
 9cf6f4	Burn Out Muffler	Silencieux Burn Out	fait	id8
 aba9b8	Hyper Muffler	Silencieux Hyper	fait	id8
 e14679	Chipping Protector	Protection anti-gravillons	fait	id8
-de24e5	Takeshi Nakazato Driver Model	Modele conducteur Takeshi Nakazato	fait	id8
+de24e5	Takeshi Nakazato Driver Model	Pilote Takeshi Nakazato	fait	id8
 68ac10	Front-Mount Intercooler	Intercooler frontal	fait	id8
 5a446c	GT Wing	Aileron GT	fait	id8
-2cfba6	Muffler (Rin Hojo spec)	Silencieux (version Rin Hojo)	fait	id8
-c6460b	Rin Hojo Character Model	Modele personnage Rin Hojo	fait	id8
-17a7d3	BNR32 Stock Wheels (SILVER)	Jantes d'origine BNR32 (SILVER)	fait	id8
+2cfba6	Muffler (Rin Hojo spec)	Silencieux Rin Hojo	fait	id8
+c6460b	Rin Hojo Character Model	Modele Rin Hojo	fait	id8
+17a7d3	BNR32 Stock Wheels (SILVER)	Jantes origine BNR32 (SILVER)	fait	id8
 64c074	Alloy Wheels Set (SILVER)	Kit jantes alu (SILVER)	fait	id8
 439f5c	BN Sports Aero Set	Kit aero BN Sports	fait	id8
 c5f47a	Kakimoto Kai Aero Set	Kit aero Kakimoto Kai	fait	id8
@@ -342,16 +342,16 @@ f8d47d	More boost. More power!	Plus de boost. Puissance + !	fait	tr
 2f735a	Bigger turbo. More power!	Turbo plus gros. Puissance + !	fait	tr
 122693	Takeshi Nakazato Parts	Pieces Takeshi Nakazato	fait	id8
 8d8e1d	Rin Hojo Parts	Pieces Rin Hojo	fait	id8
-be8f42	Millennium Jade	Millennium Jade	fait	id8
-a2e81d	Kozo Hoshino's car	Auto de Kozo Hoshino	fait	id8
-8798d7	Bayside Blue	Bayside Blue	fait	id8
+be8f42	Millennium Jade	Jade millenaire	fait	id8
+a2e81d	Kozo Hoshino's car	Auto Kozo Hoshino	fait	id8
+8798d7	Bayside Blue	Bleu Bayside	fait	id8
 82eab7	White Pearl	Blanc nacre	fait	id8
-2cf7d9	Sparkling Silver	Sparkling Silver	fait	id8
+2cf7d9	Sparkling Silver	Argent scintillant	fait	id8
 c639fc	Black Pearl	Noir nacre	fait	id8
-5dbca8	Silica Brass	Silica Brass	fait	id8
-c687f2	Midnight Purple $u[2161]	Midnight Purple $u[2161]	fait	id8
+5dbca8	Silica Brass	Laiton silice	fait	id8
+c687f2	Midnight Purple $u[2161]	Violet minuit $u[2161]	fait	id8
 0e9bcc	Dark Red	Rouge fonce	fait	id8
-7226e5	Muffler (Kozo Hoshino spec)	Silencieux (version Kozo Hoshino)	fait	id8
+7226e5	Muffler (Kozo Hoshino spec)	Silencieux Kozo Hoshino	fait	id8
 71bd3f	Carbon Front Diffuser	Diffuseur avant carbone	fait	id8
 cfe106	N1 Front Bumper$u[2162]	Pare-chocs avant N1 $u[2162]	fait	id8
 716c33	N1 Front Bumper$u[2161]	Pare-chocs avant N1 $u[2161]	fait	id8
@@ -362,7 +362,7 @@ ad6a34	Front Diffuser	Diffuseur avant	fait	id8
 95d47b	R-tune Carbon Hood	Capot carbone R-tune	fait	id8
 27b2b9	Hood Duct	Conduit de capot	fait	id8
 c1d6bf	Xenon Headlights	Phares xenon	fait	id8
-e03627	Power Folding Colored Door Mirrors	Retroviseurs couleur caisse electriques rabattables	fait	id8
+e03627	Power Folding Colored Door Mirrors	Retros peints elec. rabattables	fait	id8
 c46fad	Side Skirts Set	Kit jupes laterales	fait	id8
 29fc23	Side Steps$u[2161]	Bas de caisse $u[2161]	fait	id8
 66a938	Super Trunk Lid	Coffre Super	fait	id8
@@ -373,108 +373,108 @@ c46fad	Side Skirts Set	Kit jupes laterales	fait	id8
 4b803c	Rear Side Skirts	Jupes laterales arriere	fait	id8
 ca86e4	Carbon Rear Diffuser	Diffuseur arriere carbone	fait	id8
 a2a1ec	Rear Spoiler (Flap)	Spoiler arriere (Volet)	fait	id8
-733ab5	Front Bumper Spoiler (Z-tune Type)	Spoiler de pare-chocs avant (Type Z-tune)	fait	id8
+733ab5	Front Bumper Spoiler (Z-tune Type)	Lame avant (Type Z-tune)	fait	id8
 b58d13	Front Fenders Set (Z-tune Type)	Kit ailes avant (Type Z-tune)	fait	id8
 cce168	R Titanium Muffler	Silencieux titane R	fait	id8
 f278e2	Front Clear Turn Signals	Clignotants avant clairs	fait	id8
-505e0e	Kozo Hoshino Driver Model	Modele conducteur Kozo Hoshino	fait	id8
+505e0e	Kozo Hoshino Driver Model	Pilote Kozo Hoshino	fait	id8
 9fafa8	Front Under Spoiler	Spoiler inferieur avant	fait	id8
-4fd593	BNR34 Stock Wheels (GUN METALLIC)	Jantes d'origine BNR34 (GUN METALLIC)	fait	id8
+4fd593	BNR34 Stock Wheels (GUN METALLIC)	Jantes origine BNR34 (GUN METALLIC)	fait	id8
 d15489	Original Wheels (BLACK)	Jantes originales (BLACK)	fait	id8
 7298b1	Nismo Aero Set	Kit aero Nismo	fait	id8
 ea81c5	Kozo Hoshino Parts	Pieces Kozo Hoshino	fait	id8
-c1e422	Pyrenees Black	Pyrenees Black	fait	id8
-b41805	Kyoichi Sudo's car	Auto de Kyoichi Sudo	fait	id8
-3b5ae6	Scotia White	Scotia White	fait	id8
-075b1e	Queen's Silver	Queen's Silver	fait	id8
-03dce7	Dandelion Yellow	Dandelion Yellow	fait	id8
-5e1d6f	Monaco Red	Monaco Red	fait	id8
-074df1	Moonlight Blue	Moonlight Blue	fait	id8
-6d1489	Deep Purple Metallic	Deep Purple Metallic	fait	id8
+c1e422	Pyrenees Black	Noir Pyrenees	fait	id8
+b41805	Kyoichi Sudo's car	Auto Kyoichi Sudo	fait	id8
+3b5ae6	Scotia White	Blanc Scotia	fait	id8
+075b1e	Queen's Silver	Argent Queen's	fait	id8
+03dce7	Dandelion Yellow	Jaune pissenlit	fait	id8
+5e1d6f	Monaco Red	Rouge Monaco	fait	id8
+074df1	Moonlight Blue	Bleu clair de lune	fait	id8
+6d1489	Deep Purple Metallic	Violet profond metallise	fait	id8
 04cdbd	Wine Red	Rouge bordeaux	fait	id8
 1cda66	Wide Fenders Kit	Kit ailes larges	fait	id8
-dbac8d	Muffler (Kyoichi Sudo spec)	Silencieux (version Kyoichi Sudo)	fait	id8
-9187f5	Power Folding Door Mirrors	Retroviseurs electriques rabattables	fait	id8
+dbac8d	Muffler (Kyoichi Sudo spec)	Silencieux Kyoichi Sudo	fait	id8
+9187f5	Power Folding Door Mirrors	Retros electriques rabattables	fait	id8
 e00e27	Under Guard	Protection inferieure	fait	id8
 4a706e	Ultra-Light Carbon Rear Wing	Aileron arriere carbone ultra-leger	fait	id8
-4f5f05	Carbon Hood Top Molding	Moulure superieure de capot carbone	fait	id8
-c299dd	Universal Carbon Rear Wing TYPE-T	Aileron arriere carbone universel TYPE-T	fait	id8
+4f5f05	Carbon Hood Top Molding	Moulure de capot carbone	fait	id8
+c299dd	Universal Carbon Rear Wing TYPE-T	Aileron carbone universel TYPE-T	fait	id8
 b7a01b	Rear Under Side Steps	Bas de caisse inferieur arriere	fait	id8
-8f05ad	Lightweight Aero Mirrors	Retroviseurs aero legers	fait	id8
+8f05ad	Lightweight Aero Mirrors	Retros aero legers	fait	id8
 628b7a	O-tan FRP Front Bumper	Pare-chocs avant FRP O-tan	fait	id8
 41e100	O-tan FRP Side Steps	Bas de caisse FRP O-tan	fait	id8
 ffca59	O-tan FRP Rear Under Spoiler	Spoiler inferieur arriere FRP O-tan	fait	id8
 4b1104	Large Side Air Dam	Grand air dam lateral	fait	id8
 7fd914	Large Rear Spoiler	Grand spoiler arriere	fait	id8
-69dd97	Large Air Outlet Special Aluminum Hood	Capot alu special a grande sortie d'air	fait	id8
+69dd97	Large Air Outlet Special Aluminum Hood	Capot alu a grande sortie d'air	fait	id8
 970fd0	Blister Fenders	Ailes bombees	fait	id8
-451700	Grille Integrated Special Colored Bumper	Pare-chocs special couleur caisse a calandre	fait	id8
+451700	Grille Integrated Special Colored Bumper	Pare-chocs peint a calandre	fait	id8
 7c0855	Fog Lights	Antibrouillards	fait	id8
 f96464	Dirt Trial Rear Wing	Aileron arriere Dirt Trial	fait	id8
 b2e95a	Exhaust Muffler	Silencieux d'echappement	fait	id8
 280983	SILENCE-VX Muffler	Silencieux SILENCE-VX	fait	id8
 252d73	Circuit Muffler V2	Silencieux circuit V2	fait	id8
-9a2669	Kyoichi Sudo Driver Model	Modele conducteur Kyoichi Sudo	fait	id8
+9a2669	Kyoichi Sudo Driver Model	Pilote Kyoichi Sudo	fait	id8
 491c07	Large Front-Mount Intercooler	Grand intercooler frontal	fait	id8
-d2d7f8	CE9A Stock Wheels (WHITE)	Jantes d'origine CE9A (WHITE)	fait	id8
+d2d7f8	CE9A Stock Wheels (WHITE)	Jantes origine CE9A (WHITE)	fait	id8
 3b0d2e	CRUISE Aero Set	Kit aero CRUISE	fait	id8
 48a3a0	TRUTH Aero Set	Kit aero TRUTH	fait	id8
 4bc6a5	Misfiring ECU	Calculateur anti-lag	fait	id8
 bbb27b	No more turbo lag. Sharper acceleration!	Plus de temps de reponse. Acceleration + !	fait	tr
-fb6e35	Kyoichi Sudo's part	Piece de Kyoichi Sudo	fait	id8
-78b30f	Seiji Iwaki's car	Auto de Seiji Iwaki	fait	id8
-113a02	Steel Silver	Steel Silver	fait	id8
-c35f1b	Palma Red	Palma Red	fait	id8
-7d37a8	Ijssel Blue	Ijssel Blue	fait	id8
+fb6e35	Kyoichi Sudo's part	Piece Kyoichi Sudo	fait	id8
+78b30f	Seiji Iwaki's car	Auto Seiji Iwaki	fait	id8
+113a02	Steel Silver	Argent acier	fait	id8
+c35f1b	Palma Red	Rouge Palma	fait	id8
+7d37a8	Ijssel Blue	Bleu Ijssel	fait	id8
 13688b	Lemon Yellow	Jaune citron	fait	id8
-1adedf	Muffler (Seiji Iwaki spec)	Silencieux (version Seiji Iwaki)	fait	id8
+1adedf	Muffler (Seiji Iwaki spec)	Silencieux Seiji Iwaki	fait	id8
 5fc05d	MONSTER Decal	Autocollant MONSTER	fait	id8
 a13c26	Rear High Wing	Aileron haut arriere	fait	id8
 bad233	Carbon Trunk	Coffre carbone	fait	id8
-38c86a	Aero Mirrors Carbon Look	Retroviseurs aero look carbone	fait	id8
-058043	Carbon Aero Mirrors	Retroviseurs aero carbone	fait	id8
+38c86a	Aero Mirrors Carbon Look	Retros aero look carbone	fait	id8
+058043	Carbon Aero Mirrors	Retros aero carbone	fait	id8
 37d6a8	Air Outlet Special Aluminum Hood	Capot alu special a sortie d'air	fait	id8
-7cfcab	Front Grille Integrated Special Colored Bumper	Pare-chocs special couleur caisse a calandre avant	fait	id8
+7cfcab	Front Grille Integrated Special Colored Bumper	Pare-chocs peint a calandre avant	fait	id8
 e5ea86	Carbon Heat Shield	Bouclier thermique carbone	fait	id8
 fd6dca	Motorsport Muffler Set	Kit silencieux Motorsport	fait	id8
 0b23ee	Original Power Muffler	Silencieux Power original	fait	id8
 5db28b	FRP Wide Front Fenders	Ailes avant larges FRP	fait	id8
-26cbf0	Seiji Iwaki Driver Model	Modele conducteur Seiji Iwaki	fait	id8
-f27e6e	CN9A Stock Wheels (SILVER)	Jantes d'origine CN9A (SILVER)	fait	id8
+26cbf0	Seiji Iwaki Driver Model	Pilote Seiji Iwaki	fait	id8
+f27e6e	CN9A Stock Wheels (SILVER)	Jantes origine CN9A (SILVER)	fait	id8
 81e7af	Seiji Iwaki Parts	Pieces Seiji Iwaki	fait	id8
-2b33b9	Kobayakawa's car	Auto de Kobayakawa	fait	id8
-22a51c	French Blue	French Blue	fait	id8
-33efe3	Satellite Silver	Satellite Silver	fait	id8
-28e684	Amethyst Black	Amethyst Black	fait	id8
-0ec7bb	Eisen Grey	Eisen Grey	fait	id8
+2b33b9	Kobayakawa's car	Auto Kobayakawa	fait	id8
+22a51c	French Blue	Bleu France	fait	id8
+33efe3	Satellite Silver	Argent satellite	fait	id8
+28e684	Amethyst Black	Noir amethyste	fait	id8
+0ec7bb	Eisen Grey	Gris Eisen	fait	id8
 b06886	Yellow Metallic	Jaune metallise	fait	id8
 ef4739	Titanium Muffler 808Ti	Silencieux titane 808Ti	fait	id8
-0cb155	Carbon Bumper Heat Insulator	Isolant thermique de pare-chocs carbone	fait	id8
+0cb155	Carbon Bumper Heat Insulator	Isolant pare-chocs carbone	fait	id8
 1c2845	HID Headlights	Phares xenon	fait	id8
 674cb5	Roof Antenna	Antenne de toit	fait	id8
-bccd10	Power Folding Door Mirrors	Retroviseurs electriques rabattables	fait	id8
-053525	Carbon Hollow Wing Large Rear Spoiler (Fixed Angle)	Grand spoiler arriere a aileron creux carbone (angle fixe)	fait	id8
+bccd10	Power Folding Door Mirrors	Retros electriques rabattables	fait	id8
+053525	Carbon Hollow Wing Large Rear Spoiler (Fixed Angle)	Grand aileron creux carbone (fixe)	fait	id8
 f976a6	Rear Special Bumper	Pare-chocs special arriere	fait	id8
-e10e80	Kobayakawa Driver Model	Modele conducteur Kobayakawa	fait	id8
+e10e80	Kobayakawa Driver Model	Pilote Kobayakawa	fait	id8
 fcaa18	Large Tailpipe with Silencer	Gros tuyau a silencieux	fait	id8
 79d251	High-Mount Rear Spoiler Base	Base de spoiler arriere sureleve	fait	id8
 dcdbef	Front Lip Spoiler	Spoiler a levre avant	fait	id8
-a85186	N1 Front Bumper + Front Canards	Pare-chocs avant N1 + canards avant	fait	id8
+a85186	N1 Front Bumper + Front Canards	Pare-chocs avant N1 + canards	fait	id8
 844faf	Rear Air Spats	Deflecteurs arriere	fait	id8
 ba23b3	Carbon Side Protector	Protection laterale carbone	fait	id8
 64007c	Gurney Flap	Becquet Gurney	fait	id8
 0e3340	LWS Hood	Capot LWS	fait	id8
-57724a	Cooling Hood VERSION1	Capot de refroidissement VERSION1	fait	id8
+57724a	Cooling Hood VERSION1	Capot ventile VERSION1	fait	id8
 81ee9a	Super Aero Hood	Capot aero Super	fait	id8
 3623de	Aero Mirrors Kit Carbon Look	Kit retroviseurs aero look carbone	fait	id8
-72ee2c	Muffler (Kobayakawa spec)	Silencieux (version Kobayakawa)	fait	id8
+72ee2c	Muffler (Kobayakawa spec)	Silencieux Kobayakawa	fait	id8
 c5785d	HRS Sport Muffler	Silencieux sport HRS	fait	id8
 93dec8	SUPER SIDE Step	Marchepied SUPER SIDE	fait	id8
 13d43f	Full Carbon GT Wing	Aileron GT tout carbone	fait	id8
 2a8bb2	Vortex Generator	Generateur de vortex	fait	id8
 844674	Front Grille Integrated Bumper	Pare-chocs a calandre avant	fait	id8
 20c1b6	Carbon Trunk (Body-Colored)	Coffre carbone (couleur caisse)	fait	id8
-8a2a96	AERO GT FENDER (Side Air Panel included)	AERO GT FENDER (panneau d'air lateral inclus)	fait	id8
+8a2a96	AERO GT FENDER (Side Air Panel included)	AERO GT FENDER (+ panneau lateral)	fait	id8
 529930	HRS Original Wide Fenders Kit	Kit ailes larges HRS	fait	id8
 f55f1e	SPL Twin Canards	Canards doubles SPL	fait	id8
 32e625	SPL Rear Over Fenders	Elargisseurs d'ailes arriere SPL	fait	id8
@@ -482,31 +482,31 @@ deef90	N1 Front Bumper	Pare-chocs avant N1	fait	id8
 6d349b	SPL Front Under Wing	Aileron inferieur avant SPL	fait	id8
 107147	Rear Diffuser	Diffuseur arriere	fait	id8
 984652	F Bumper	Pare-chocs F	fait	id8
-4c1d1b	CT9A Stock Wheels ()	Jantes d'origine CT9A ()	fait	id8
+4c1d1b	CT9A Stock Wheels ()	Jantes origine CT9A ()	fait	id8
 c9f0ff	Sport Alloy Wheels (GUN METALLIC)	Jantes alu sport (GUN METALLIC)	fait	id8
 7616aa	VOLTEX (+C-WEST+HRS) Aero Set	Kit aero VOLTEX (+C-WEST+HRS)	fait	id8
 f8485e	Kobayakawa Parts	Pieces Kobayakawa	fait	id8
-cf8898	Cool Silver Metallic	Cool Silver Metallic	fait	id8
-66126b	Black Mica	Black Mica	fait	id8
-923a76	Blue Mica	Blue Mica	fait	id8
+cf8898	Cool Silver Metallic	Argent froid metallise	fait	id8
+66126b	Black Mica	Noir mica	fait	id8
+923a76	Blue Mica	Bleu mica	fait	id8
 fcadb7	Solid Yellow	Jaune uni	fait	id8
 383628	Solid Red	Rouge uni	fait	id8
 f5211d	Solid White	Blanc uni	fait	id8
-58ddc5	Medium Purplish Grey Mica	Medium Purplish Grey Mica	fait	id8
+58ddc5	Medium Purplish Grey Mica	Gris violace mica	fait	id8
 3f6548	Purple Metallic	Violet metallise	fait	id8
-8c5b2e	Front Grille Integrated Bumper (Cooling Vents)	Pare-chocs a calandre avant (aerations)	fait	id8
+8c5b2e	Front Grille Integrated Bumper (Cooling Vents)	Pare-chocs a calandre (aere)	fait	id8
 c1999f	HID Headlights (Adjustable)	Phares xenon (reglables)	fait	id8
-da2bb7	Power Folding Door Mirrors (Colored)	Retroviseurs electriques rabattables (couleur caisse)	fait	id8
-ceb6d6	Rear Special Bumper (Diffuser Design)	Pare-chocs special arriere (design diffuseur)	fait	id8
+da2bb7	Power Folding Door Mirrors (Colored)	Retros elec. rabattables (peints)	fait	id8
+ceb6d6	Rear Special Bumper (Diffuser Design)	Pare-chocs arriere (diffuseur)	fait	id8
 59084f	Air Dam Extension	Extension Air dam	fait	id8
 b8b412	Sport Front Under Spoiler	Spoiler inferieur avant sport	fait	id8
 76fd12	Air Outlet Hood	Capot a sortie d'air	fait	id8
 f8421c	Aerodynamics Bumper	Pare-chocs aerodynamique	fait	id8
-52b9f3	CT9A Stock Wheels (SILVER)	Jantes d'origine CT9A (SILVER)	fait	id8
+52b9f3	CT9A Stock Wheels (SILVER)	Jantes origine CT9A (SILVER)	fait	id8
 3e1cc2	Lightweight Alloy Wheels (GUN METALLIC)	Jantes alu legeres (GUN METALLIC)	fait	id8
 97e693	Red Metallic	Rouge metallise	fait	id8
-a2bb13	Lightning Blue Mica	Lightning Blue Mica	fait	id8
-68cbab	Phantom Black Pearl	Phantom Black Pearl	fait	id8
+a2bb13	Lightning Blue Mica	Bleu eclair mica	fait	id8
+68cbab	Phantom Black Pearl	Noir fantome nacre	fait	id8
 49b113	Green	Vert	fait	id8
 9e06bf	Tail Lights	Feux arriere	fait	id8
 5dbcef	Roof	Toit	fait	id8
@@ -514,12 +514,12 @@ a2bb13	Lightning Blue Mica	Lightning Blue Mica	fait	id8
 d6d5cd	Seat (Passenger)	Siege (passager)	fait	id8
 f137a2	Wipers	Essuie-glaces	fait	id8
 809c79	[set1] Front Bumper	[set1] Pare-chocs avant	fait	id8
-318d39	Front Grille Chrome Molding + Fog Lights	Moulure chromee calandre + antibrouillards	fait	id8
+318d39	Front Grille Chrome Molding + Fog Lights	Calandre chromee + antibrouillards	fait	id8
 f86af7	Front Cowl	Capotage avant	fait	id8
 70ca9f	Front Bumper$u[0027]09Version	Pare-chocs avant $u[0027]09Version	fait	id8
-f25464	Carbon Front Bumper Protector	Protection de pare-chocs avant carbone	fait	id8
+f25464	Carbon Front Bumper Protector	Protection avant carbone	fait	id8
 b13384	[set1] Side Steps	[set1] Bas de caisse	fait	id8
-b84a75	Rear Bumper Heat Protector	Protection thermique de pare-chocs arriere	fait	id8
+b84a75	Rear Bumper Heat Protector	Protection thermique arriere	fait	id8
 2b1514	Super Side Steps	Bas de caisse Super	fait	id8
 7e1933	[set1] Front Fenders	[set1] Ailes avant	fait	id8
 4da21d	Rear Cowl	Capotage arriere	fait	id8
@@ -535,21 +535,21 @@ e932bf	Carbon Mirror Covers	Coques de retroviseurs carbone	fait	id8
 addfbb	[set3] Side Steps	[set3] Bas de caisse	fait	id8
 1b99ba	[set3] Rear Bumper	[set3] Pare-chocs arriere	fait	id8
 0583cf	Carbon Hood TYPE-2	Capot carbone TYPE-2	fait	id8
-b99dd4	CZ4A Stock Wheels (SILVER)	Jantes d'origine CZ4A (SILVER)	fait	id8
+b99dd4	CZ4A Stock Wheels (SILVER)	Jantes origine CZ4A (SILVER)	fait	id8
 f25248	Forged Alloy Wheels (SILVER)	Jantes alu forge (SILVER)	fait	id8
 6c9bfd	Sport Alloy Wheels RA04 (BLACK)	Jantes alu sport RA04 (BLACK)	fait	id8
 8af493	CHARGE SPEED Aero Set	Kit aero CHARGE SPEED	fait	id8
-7996fa	Championship White	Championship White	fait	id8
-d41f23	Smiley Sakai's car	Auto de Smiley Sakai	fait	id8
-636dcc	Granada Black Pearl	Granada Black Pearl	fait	id8
-b1c626	Milano Red	Milano Red	fait	id8
-cb932c	Vogue Silver Metallic	Vogue Silver Metallic	fait	id8
-d039ff	Arctic Blue Pearl	Arctic Blue Pearl	fait	id8
-036526	Sunlight Yellow	Sunlight Yellow	fait	id8
-bc3491	Moonrock Metallic	Moonrock Metallic	fait	id8
-3f7514	Royal Navy Blue Pearl	Royal Navy Blue Pearl	fait	id8
+7996fa	Championship White	Blanc Championship	fait	id8
+d41f23	Smiley Sakai's car	Auto Smiley Sakai	fait	id8
+636dcc	Granada Black Pearl	Noir Granada nacre	fait	id8
+b1c626	Milano Red	Rouge Milano	fait	id8
+cb932c	Vogue Silver Metallic	Argent Vogue metallise	fait	id8
+d039ff	Arctic Blue Pearl	Bleu arctique nacre	fait	id8
+036526	Sunlight Yellow	Jaune soleil	fait	id8
+bc3491	Moonrock Metallic	Roche lunaire metallise	fait	id8
+3f7514	Royal Navy Blue Pearl	Bleu Royal Navy nacre	fait	id8
 911305	Purple Metallic	Violet metallise	fait	id8
-e2f2d0	Muffler (Smiley Sakai spec)	Silencieux (version Smiley Sakai)	fait	id8
+e2f2d0	Muffler (Smiley Sakai spec)	Silencieux Smiley Sakai	fait	id8
 238084	TAIL SILENCER (N1 Type)	TAIL SILENCER (Type N1)	fait	id8
 2e8a4a	Circuit Muffler Titanium 60RS	Silencieux circuit titane 60RS	fait	id8
 652673	G Spec$u[2162]	G Spec $u[2162]	fait	id8
@@ -562,9 +562,9 @@ c86f02	Front Bumper Face	Face de pare-chocs avant	fait	id8
 1b18e7	Ultra-Light Hood	Capot ultra-leger	fait	id8
 2d576b	Aero Hood TYPE-T	Capot aero TYPE-T	fait	id8
 c77165	Rear Roof	Toit arriere	fait	id8
-4e2b06	Body-Colored Power Door Mirrors	Retroviseurs electriques couleur caisse	fait	id8
-5a4395	Carbon Racing Mirrors	Retroviseurs racing carbone	fait	id8
-16d6f0	Touring Competition Mirrors	Retroviseurs Touring Competition	fait	id8
+4e2b06	Body-Colored Power Door Mirrors	Retros electriques peints	fait	id8
+5a4395	Carbon Racing Mirrors	Retros racing carbone	fait	id8
+16d6f0	Touring Competition Mirrors	Retros Touring Competition	fait	id8
 60f658	Side Steps Kit	Kit bas de caisse	fait	id8
 4e7080	Aero Wide Fenders	Ailes larges aero	fait	id8
 6e88f1	Rear Half Spoiler	Demi spoiler arriere	fait	id8
@@ -574,17 +574,17 @@ ab35d1	Rear Adjustable Wing	Aileron reglable arriere	fait	id8
 87d859	Hammer Shark	Hammer Shark	fait	id8
 04ab3e	Rear Ducktail	Ducktail arriere	fait	id8
 ad93d6	Air Spoiler Kit	Kit spoiler	fait	id8
-e2dcf9	Smiley Sakai Driver Model	Modele conducteur Smiley Sakai	fait	id8
-81b0d9	DC2 Stock Wheels (WHITE)	Jantes d'origine DC2 (WHITE)	fait	id8
+e2dcf9	Smiley Sakai Driver Model	Pilote Smiley Sakai	fait	id8
+81b0d9	DC2 Stock Wheels (WHITE)	Jantes origine DC2 (WHITE)	fait	id8
 80d9c4	Alloy Wheels (BLACK)	Jantes alu (BLACK)	fait	id8
 45bd55	54	54	fait	tr
-8fec89	Smiley Sakai's part	Piece de Smiley Sakai	fait	id8
-e79d4e	Cordova Red	Cordova Red	fait	id8
-dcebf1	Satellite Silver Metallic	Satellite Silver Metallic	fait	id8
-b1f296	Dark Classic Jade Pearl	Dark Classic Jade Pearl	fait	id8
+8fec89	Smiley Sakai's part	Piece Smiley Sakai	fait	id8
+e79d4e	Cordova Red	Rouge Cordova	fait	id8
+dcebf1	Satellite Silver Metallic	Argent satellite metallise	fait	id8
+b1f296	Dark Classic Jade Pearl	Jade classique fonce nacre	fait	id8
 b36f01	Deep Blue Pearl	Bleu profond nacre	fait	id8
-028476	Saturn Black Metallic	Saturn Black Metallic	fait	id8
-9ae7c0	British Green Pearl	British Green Pearl	fait	id8
+028476	Saturn Black Metallic	Noir Saturne metallise	fait	id8
+9ae7c0	British Green Pearl	Vert anglais nacre	fait	id8
 d1b4d3	TYPE-Ti Titanium Muffler	Silencieux titane TYPE-Ti	fait	id8
 42e20e	T10 Tuning Muffler	Silencieux prepare T10	fait	id8
 75ff73	Megaphone R	Megaphone R	fait	id8
@@ -595,10 +595,10 @@ c6481a	Front Bumper TYPE $u[2161]	Pare-chocs avant TYPE $u[2161]	fait	id8
 f2dd0d	Ikeike Front Bumper TYPE $u[2160]	Pare-chocs avant Ikeike TYPE $u[2160]	fait	id8
 1faac8	Ikeike Front Bumper TYPE $u[2161]	Pare-chocs avant Ikeike TYPE $u[2161]	fait	id8
 2482c1	Twin Charge Carbon Hood TYPE $u[2161]	Capot carbone Twin Charge TYPE $u[2161]	fait	id8
-1076ab	Outside Mirrors	Retroviseurs exterieurs	fait	id8
+1076ab	Outside Mirrors	Retros exterieurs	fait	id8
 10619e	Projector Headlights	Phares a projecteur	fait	id8
 000af4	Detachable Top (3 Split-Type)	Toit amovible (en 3 parties)	fait	id8
-f91957	Sport Mirrors 2	Retroviseurs sport 2	fait	id8
+f91957	Sport Mirrors 2	Retros sport 2	fait	id8
 3af028	Side Protector	Protection laterale	fait	id8
 1000ab	Yokoyoko Side Steps	Bas de caisse Yokoyoko	fait	id8
 d7c79a	Rear Mud Flaps	Bavettes arriere	fait	id8
@@ -606,63 +606,63 @@ d7c79a	Rear Mud Flaps	Bavettes arriere	fait	id8
 822d4e	Rear Short Bumper	Pare-chocs court arriere	fait	id8
 b47f46	Trunk Lid Spoiler	Spoiler de coffre	fait	id8
 d03142	Adjustable Carbon Wing	Aileron carbone reglable	fait	id8
-d84544	Top Garnish Formula Style	Garniture superieure style Formula	fait	id8
+d84544	Top Garnish Formula Style	Garniture haute style Formula	fait	id8
 d2ccbe	Turn Signals	Clignotants	fait	id8
 e44666	Front Clear Signal Lenses	Verres de clignotants avant clairs	fait	id8
 2bf726	FRP Front Bumper	Pare-chocs avant FRP	fait	id8
 e28ea9	Integrated Fenders	Ailes integrees	fait	id8
 b0d671	Straight Muffler	Silencieux droit	fait	id8
 598627	High-Mount 3D Rear Wing	Aileron arriere 3D sureleve	fait	id8
-b0d823	EA11R Stock Wheels (SILVER)	Jantes d'origine EA11R (SILVER)	fait	id8
+b0d823	EA11R Stock Wheels (SILVER)	Jantes origine EA11R (SILVER)	fait	id8
 f662fb	Alloy Wheels (GOLD)	Jantes alu (GOLD)	fait	id8
 422b97	TAKE OFF Aero Set	Kit aero TAKE OFF	fait	id8
 0a5db8	Crux Aero Set	Kit aero Crux	fait	id8
-368579	Shingo Shoji's car	Auto de Shingo Shoji	fait	id8
-dfe3e2	Captiva Blue Pearl	Captiva Blue Pearl	fait	id8
-227cf8	Frost White	Frost White	fait	id8
-ab365d	Pewter Grey Metallic	Pewter Grey Metallic	fait	id8
-9783ca	Carnival Yellow	Carnival Yellow	fait	id8
-cd660c	Samba Green Pearl	Samba Green Pearl	fait	id8
-8ad4cd	Muffler (Shingo Shoji spec)	Silencieux (version Shingo Shoji)	fait	id8
-9e5635	Fender Mirrors	Retroviseurs d'aile	fait	id8
+368579	Shingo Shoji's car	Auto Shingo Shoji	fait	id8
+dfe3e2	Captiva Blue Pearl	Bleu Captiva nacre	fait	id8
+227cf8	Frost White	Blanc givre	fait	id8
+ab365d	Pewter Grey Metallic	Gris etain metallise	fait	id8
+9783ca	Carnival Yellow	Jaune carnaval	fait	id8
+cd660c	Samba Green Pearl	Vert samba nacre	fait	id8
+8ad4cd	Muffler (Shingo Shoji spec)	Silencieux Shingo Shoji	fait	id8
+9e5635	Fender Mirrors	Retros d'aile	fait	id8
 fc1312	Rear Bumper Face	Face de pare-chocs arriere	fait	id8
 49e6b8	D-1 Style Vented Fenders	Ailes ventilees style D-1	fait	id8
 2864b1	FRP Hood	Capot FRP	fait	id8
 b52174	Side Sill Garnish	Garniture de seuil	fait	id8
 38925b	Front Air Spoiler	Spoiler avant	fait	id8
 caba53	Super Aero	Aero Super	fait	id8
-2279a8	Body-Colored Large Roof End Spoiler	Grand spoiler de bout de toit couleur caisse	fait	id8
+2279a8	Body-Colored Large Roof End Spoiler	Grand spoiler de toit peint	fait	id8
 e510f6	Carbon Roof Spoiler	Spoiler de toit carbone	fait	id8
 5784b5	GT Wing	Aileron GT	fait	id8
 3c4406	TAIL SILENCER (N1 Type)	TAIL SILENCER (Type N1)	fait	id8
-1c2877	Racing Mirrors	Retroviseurs racing	fait	id8
-a2fe58	Shingo Shoji Driver Model	Modele conducteur Shingo Shoji	fait	id8
-120390	EG6 Stock Wheels (SILVER)	Jantes d'origine EG6 (SILVER)	fait	id8
+1c2877	Racing Mirrors	Retros racing	fait	id8
+a2fe58	Shingo Shoji Driver Model	Pilote Shingo Shoji	fait	id8
+120390	EG6 Stock Wheels (SILVER)	Jantes origine EG6 (SILVER)	fait	id8
 25e382	Shingo Shoji Parts	Pieces Shingo Shoji	fait	id8
-fc6d4a	Daiki Ninomiya's car	Auto de Daiki Ninomiya	fait	id8
+fc6d4a	Daiki Ninomiya's car	Auto Daiki Ninomiya	fait	id8
 7b2e88	Tomoyuki Tachi's car	Auto Tomoyuki Tachi	fait	id8
-c9d138	Starlight Black Pearl	Starlight Black Pearl	fait	id8
-2e658f	Muffler (Todo School spec)	Silencieux (version Ecole Todo)	fait	id8
+c9d138	Starlight Black Pearl	Noir etoile nacre	fait	id8
+2e658f	Muffler (Todo School spec)	Silencieux Ecole Todo	fait	id8
 49ce27	Side Aero Spoiler	Spoiler aero lateral	fait	id8
 b0a361	Roof Spoiler	Spoiler de toit	fait	id8
 d9481e	Front Skirt	Jupe avant	fait	id8
 c103b1	Aero Hood TYPE-S	Capot aero TYPE-S	fait	id8
 2ec664	Rear Aero Bumper	Pare-chocs aero arriere	fait	id8
-5693ca	Front Bumper Spoiler (Street Type)	Spoiler de pare-chocs avant (Type route)	fait	id8
-a669ec	Daiki Ninomiya Driver Model	Modele conducteur Daiki Ninomiya	fait	id8
-e82588	Tomoyuki Tachi Character Model	Modele personnage Tomoyuki Tachi	fait	id8
-d31953	EK9 Stock Wheels (WHITE)	Jantes d'origine EK9 (WHITE)	fait	id8
+5693ca	Front Bumper Spoiler (Street Type)	Lame avant (Type route)	fait	id8
+a669ec	Daiki Ninomiya Driver Model	Pilote Daiki Ninomiya	fait	id8
+e82588	Tomoyuki Tachi Character Model	Modele Tomoyuki Tachi	fait	id8
+d31953	EK9 Stock Wheels (WHITE)	Jantes origine EK9 (WHITE)	fait	id8
 09885b	Daiki Ninomiya Parts	Pieces Daiki Ninomiya	fait	id8
 e66cbf	Tomoyuki Tachi Parts	Pieces Tomoyuki Tachi	fait	id8
 c25180	Ryosuke Takahashi's car	Auto Ryosuke Takahashi	fait	id8
-f46acb	Brilliant Black	Brilliant Black	fait	id8
-3b6d1f	Shadow Silver	Shadow Silver	fait	id8
-9f7c0d	Winning Silver	Winning Silver	fait	id8
-c3b1af	Blaze Red	Blaze Red	fait	id8
-b350aa	Harbor Blue	Harbor Blue	fait	id8
-5b8b81	Shade Green	Shade Green	fait	id8
+f46acb	Brilliant Black	Noir brillant	fait	id8
+3b6d1f	Shadow Silver	Argent ombre	fait	id8
+9f7c0d	Winning Silver	Argent victoire	fait	id8
+c3b1af	Blaze Red	Rouge flamme	fait	id8
+b350aa	Harbor Blue	Bleu port	fait	id8
+5b8b81	Shade Green	Vert ombre	fait	id8
 ee4895	Orange Metallic	Orange metallise	fait	id8
-16a5e2	Innocent Blue Mica	Innocent Blue Mica	fait	id8
+16a5e2	Innocent Blue Mica	Bleu innocent mica	fait	id8
 1c6e2f	Rear Spoiler Flat$u[2161]	Plat Spoiler arriere $u[2161]	fait	id8
 a066df	Rear Spoiler GT$u[2161]	Spoiler arriere GT $u[2161]	fait	id8
 22b6f3	Front Half Spoiler Ver.2	Demi spoiler avant Ver.2	fait	id8
@@ -670,9 +670,9 @@ a066df	Rear Spoiler GT$u[2161]	Spoiler arriere GT $u[2161]	fait	id8
 c6c6f7	Front Half Cowl TYPE $u[2161]	Demi capotage avant TYPE $u[2161]	fait	id8
 874c4e	Front Spoiler TYPE $u[2160]	Spoiler avant TYPE $u[2160]	fait	id8
 64a306	Intercooler Scoop	Prise d'air d'intercooler	fait	id8
-da5446	Aero Cooling Hood	Capot de refroidissement aero	fait	id8
+da5446	Aero Cooling Hood	Capot ventile aero	fait	id8
 d06d8b	FULL COWL Round Eyes 4-Lamp Lights	FULL COWL 4 feux ronds	fait	id8
-cc03fb	Airfoil Mirrors	Retroviseurs profiles	fait	id8
+cc03fb	Airfoil Mirrors	Retros profiles	fait	id8
 d31faf	Rear Side Diffuser	Diffuseur lateral arriere	fait	id8
 f8f413	Rear Side Steps	Bas de caisse arriere	fait	id8
 286c30	Rear Spoiler GT	Spoiler arriere GT	fait	id8
@@ -682,14 +682,14 @@ bfe039	Dual Flap Rear Wing	Aileron arriere a double volet	fait	id8
 6f0c19	Combination Lights	Feux combines	fait	id8
 c40d8b	Sport Sound Muffler	Silencieux a son sport	fait	id8
 243c7a	Tail 90mm Double Tail Muffler	Silencieux double sortie 90mm	fait	id8
-450e3b	Ryosuke Takahashi Driver Model	Modele conducteur Ryosuke Takahashi	fait	id8
+450e3b	Ryosuke Takahashi Driver Model	Pilote Ryosuke Takahashi	fait	id8
 47302c	[set1] Fixed Headlights	[set1] Phares fixes	fait	id8
 ff8d96	Aero Hood: Carbon	Capot aero: carbone	fait	id8
-a7ee6f	Muffler (VS Rin spec)	Silencieux (version contre Rin)	fait	id8
-022ef4	[set9] Rear Side Steps + Initial D Muffler	[set9] Bas de caisse arriere + silencieux Initial D	fait	id8
+a7ee6f	Muffler (VS Rin spec)	Silencieux contre Rin	fait	id8
+022ef4	[set9] Rear Side Steps + Initial D Muffler	[set9] Bas de caisse + silencieux Init. D	fait	id8
 633e6f	[set1] Combination Lights	[set1] Feux combines	fait	id8
-7bd6c0	FC3S Stock Wheels (SILVER)	Jantes d'origine FC3S (SILVER)	fait	id8
-2d54b2	Rear Side Steps + Initial D Muffler	Bas de caisse arriere + silencieux Initial D	fait	id8
+7bd6c0	FC3S Stock Wheels (SILVER)	Jantes origine FC3S (SILVER)	fait	id8
+2d54b2	Rear Side Steps + Initial D Muffler	Bas de caisse + silencieux Initial D	fait	id8
 cb60e9	Side porting	Lumieres laterales	fait	id8
 11b090	More air flow. More power!	Plus de debit d'air. Puissance + !	fait	tr
 956298	Stronger apex seals	Segments renforces	fait	id8
@@ -702,19 +702,19 @@ b34b5d	R. Takahashi Parts (RedSuns Early)	Pieces R. Takahashi (RedSuns debut)	fa
 87be77	R. Takahashi Parts (RedSuns)	Pieces R. Takahashi (RedSuns)	fait	id8
 b9719a	R. Takahashi Parts (VS Rin Hojo)	Pieces R. Takahashi (contre Rin Hojo)	fait	id8
 05c0aa	Ryosuke Takahashi Parts (Project D)	Pieces Ryosuke Takahashi (Projet D)	fait	id8
-b5df73	Vintage Red	Vintage Red	fait	id8
-d83d59	Sunlight Silver Metallic	Sunlight Silver Metallic	fait	id8
+b5df73	Vintage Red	Rouge vintage	fait	id8
+d83d59	Sunlight Silver Metallic	Argent soleil metallise	fait	id8
 0ae682	Pure White	Blanc pur	fait	id8
-6936c4	Metallic Magenta	Metallic Magenta	fait	id8
-46a244	Sunburst Yellow	Sunburst Yellow	fait	id8
-0a2560	Titanium Grey Metallic	Titanium Grey Metallic	fait	id8
+6936c4	Metallic Magenta	Magenta metallise	fait	id8
+46a244	Sunburst Yellow	Jaune eclat de soleil	fait	id8
+0a2560	Titanium Grey Metallic	Gris titane metallise	fait	id8
 18915e	V-mount intercooler	Intercooler en V	fait	id8
 802187	Rear Bumper Face Set	Kit face de pare-chocs arriere	fait	id8
 6b6b2d	TYPE GT-CONCEPT Front Nose	Nez avant TYPE GT-CONCEPT	fait	id8
 fe6222	R-SPEC Front Nose Set	Kit nez avant R-SPEC	fait	id8
-55a2ad	Front Bumper Spoiler TYPE $u[2164]	Spoiler de pare-chocs avant TYPE $u[2164]	fait	id8
+55a2ad	Front Bumper Spoiler TYPE $u[2164]	Lame avant TYPE $u[2164]	fait	id8
 303128	Front Cowl Version2 Type R	Capotage avant Version2 Type R	fait	id8
-903d56	Front Bumper Spoiler TYPE $u[2165]	Spoiler de pare-chocs avant TYPE $u[2165]	fait	id8
+903d56	Front Bumper Spoiler TYPE $u[2165]	Lame avant TYPE $u[2165]	fait	id8
 6429b3	TYPE 15th Side Skirts Set	Kit jupes laterales TYPE 15th	fait	id8
 799534	R-SPEC Side Skirts Set	Kit jupes laterales R-SPEC	fait	id8
 4b4484	Side Skirts TYPE $u[2163]	Jupes laterales TYPE $u[2163]	fait	id8
@@ -722,19 +722,19 @@ af9185	TYPE GT-CONCEPT Rear Skirt Set	Kit jupe arriere TYPE GT-CONCEPT	fait	id8
 2b7cc3	Rear Bumper$u[2161]	Pare-chocs arriere $u[2161]	fait	id8
 dfb9d3	R-SPEC Rear Wing Set	Kit aileron arriere R-SPEC	fait	id8
 30afa4	Rear Wing Spoiler TYPE $u[2165]	Aileron arriere TYPE $u[2165]	fait	id8
-0cbd67	Aero Cooling Hood Carbon	Capot de refroidissement aero carbone	fait	id8
-4d59a3	Cooling Hood TYPE $u[2161]	Capot de refroidissement TYPE $u[2161]	fait	id8
+0cbd67	Aero Cooling Hood Carbon	Capot ventile aero carbone	fait	id8
+4d59a3	Cooling Hood TYPE $u[2161]	Capot ventile TYPE $u[2161]	fait	id8
 505c82	Lightweight Carbon Hood	Capot carbone leger	fait	id8
-b12dd2	Aero Mirrors Electrical TYPE $u[2161]	Retroviseurs aero electriques TYPE $u[2161]	fait	id8
+b12dd2	Aero Mirrors Electrical TYPE $u[2161]	Retros aero electriques TYPE $u[2161]	fait	id8
 942c45	Aero Mirrors Set	Kit retroviseurs aero	fait	id8
-736fd0	Aero Mirrors TYPE $u[2161]	Retroviseurs aero TYPE $u[2161]	fait	id8
+736fd0	Aero Mirrors TYPE $u[2161]	Retros aero TYPE $u[2161]	fait	id8
 4dd896	TA Replica DOLPHIN TAIL MUFFLER	Replique TA DOLPHIN TAIL MUFFLER	fait	id8
 465993	SONIC Ti-R Type 2	SONIC Ti-R Type 2	fait	id8
-889cdc	Main 76mmGT Muffler Ti Series	Silencieux principal 76mmGT Ti Series	fait	id8
+889cdc	Main 76mmGT Muffler Ti Series	Silencieux 76mmGT Ti Series	fait	id8
 9ca96e	Burn Out Muffler TYPE2	Silencieux Burn Out TYPE2	fait	id8
 799197	Adjustable Rear Wing	Aileron arriere reglable	fait	id8
 767e9e	NewGT Wing	Aileron NewGT	fait	id8
-811c74	TYPE GT-CONCEPT Rear Wing Set	Kit aileron arriere TYPE GT-CONCEPT	fait	id8
+811c74	TYPE GT-CONCEPT Rear Wing Set	Kit aileron TYPE GT-CONCEPT	fait	id8
 d344cd	Rear End Finisher	Finition de bout arriere	fait	id8
 2cf520	N1 Venturi Lip Spoiler TYPE $u[2162]	Spoiler a levre Venturi N1 TYPE $u[2162]	fait	id8
 0e4f19	REquarterF Fenders	Ailes REquarterF	fait	id8
@@ -742,37 +742,37 @@ d344cd	Rear End Finisher	Finition de bout arriere	fait	id8
 01a310	N1R Bumper	Pare-chocs N1R	fait	id8
 fb9fee	Rotor End Muffler	Silencieux Rotor End	fait	id8
 48a08e	Over Rear Fenders	Ailes arriere elargies	fait	id8
-9ad313	FD3S Stock Wheels ()	Jantes d'origine FD3S ()	fait	id8
+9ad313	FD3S Stock Wheels ()	Jantes origine FD3S ()	fait	id8
 183dcf	Alloy Wheels (GUN METALLIC)	Jantes alu (GUN METALLIC)	fait	id8
 fe9e4d	RE Amemiya Aero Set	Kit aero RE Amemiya	fait	id8
 978084	RE QUARTER Wide Body Kit	Kit carrosserie large RE QUARTER	fait	id8
-88bd56	Competition Yellow Mica	Competition Yellow Mica	fait	id8
+88bd56	Competition Yellow Mica	Jaune competition mica	fait	id8
 f519ab	Keisuke Takahashi's car	Auto Keisuke Takahashi	fait	id8
-a9e42f	Kyoko Iwase's car	Auto de Kyoko Iwase	fait	id8
-156a36	Silverstone Metallic	Silverstone Metallic	fait	id8
-731158	Montego Blue Mica	Montego Blue Mica	fait	id8
-7b3f42	Chaste White	Chaste White	fait	id8
+a9e42f	Kyoko Iwase's car	Auto Kyoko Iwase	fait	id8
+156a36	Silverstone Metallic	Silverstone metallise	fait	id8
+731158	Montego Blue Mica	Bleu Montego mica	fait	id8
+7b3f42	Chaste White	Blanc chaste	fait	id8
 864f8f	Front Bumper$u[2161]	Pare-chocs avant $u[2161]	fait	id8
-908b2a	Front Bumper Spoiler TYPE $u[2162]	Spoiler de pare-chocs avant TYPE $u[2162]	fait	id8
+908b2a	Front Bumper Spoiler TYPE $u[2162]	Lame avant TYPE $u[2162]	fait	id8
 17a740	Rear Wing TYPE $u[2163]	Aileron arriere TYPE $u[2163]	fait	id8
-ca70a9	Muffler (Kyoko Iwase spec)	Silencieux (version Kyoko Iwase)	fait	id8
+ca70a9	Muffler (Kyoko Iwase spec)	Silencieux Kyoko Iwase	fait	id8
 2baf8b	Rear Wing TYPE $u[2161]	Aileron arriere TYPE $u[2161]	fait	id8
 d429d8	Front Nose TYPE $u[2161]	Nez avant TYPE $u[2161]	fait	id8
-bf9ef3	Aero Mirrors Electrical TYPE $u[2160]	Retroviseurs aero electriques TYPE $u[2160]	fait	id8
+bf9ef3	Aero Mirrors Electrical TYPE $u[2160]	Retros aero electriques TYPE $u[2160]	fait	id8
 580a47	Front Cowl Version1	Capotage avant Version1	fait	id8
-472d59	Front Bumper Spoiler TYPE $u[2161]	Spoiler de pare-chocs avant TYPE $u[2161]	fait	id8
+472d59	Front Bumper Spoiler TYPE $u[2161]	Lame avant TYPE $u[2161]	fait	id8
 9c935f	Side Steps TYPE $u[2161]	Bas de caisse TYPE $u[2161]	fait	id8
 64a6c5	Side Skirts TYPE $u[2160]	Jupes laterales TYPE $u[2160]	fait	id8
 ab732b	Front Wide Aero Fenders	Ailes avant aero larges	fait	id8
 6665ed	Rear Fenders Trim	Garniture d'ailes arriere	fait	id8
-f8db2a	Keisuke Takahashi Driver Model	Modele conducteur Keisuke Takahashi	fait	id8
-9c358a	Kyoko Iwase Driver Model	Modele conducteur Kyoko Iwase	fait	id8
-601431	FD3S Stock Wheels (SILVER)	Jantes d'origine FD3S (SILVER)	fait	id8
+f8db2a	Keisuke Takahashi Driver Model	Pilote Keisuke Takahashi	fait	id8
+9c358a	Kyoko Iwase Driver Model	Pilote Kyoko Iwase	fait	id8
+601431	FD3S Stock Wheels (SILVER)	Jantes origine FD3S (SILVER)	fait	id8
 9d6c23	R Magic Aero Set	Kit aero R Magic	fait	id8
 b7dc03	Keisuke spec roll bar	Arceau Keisuke	fait	id8
 2eaf6e	K. Takahashi part	Piece K. Takahashi	fait	id8
 cdb02f	Kyoko spec roll bar	Arceau Kyoko	fait	id8
-d966a2	Kyoko Iwase's part	Piece de Kyoko Iwase	fait	id8
+d966a2	Kyoko Iwase's part	Piece Kyoko Iwase	fait	id8
 51bfe2	K. Takahashi Parts (Proj. D Late)	Pieces K. Takahashi (Projet D fin)	fait	id8
 e2e921	K. Takahashi Parts (RedSuns)	Pieces K. Takahashi (RedSuns)	fait	id8
 86674a	K. Takahashi Parts (Proj. D Early)	Pieces K. Takahashi (Projet D debut)	fait	id8
@@ -786,51 +786,51 @@ b11687	Window	Vitre	fait	id8
 b10d0f	Initial D Reinforced Brake Calipers	Etriers de frein renforces Initial D	fait	id8
 8ccf5c	FT86 Stock Wheels (SILVER)	Jantes d'origine FT86 (SILVER)	fait	tr
 6469e8	FT86 Stock Wheels (no logo) (SILVER)	Jantes d'origine FT86 (sans logo) (SILVER)	fait	tr
-371450	Sonic Blue Mica	Sonic Blue Mica	fait	id8
-3b5698	Bunta Fujiwara's car	Auto de Bunta Fujiwara	fait	id8
-b7f89f	Arctic Silver Metallic	Arctic Silver Metallic	fait	id8
-c7cf55	Black Mica	Black Mica	fait	id8
-11dee5	Cool Grey Metallic	Cool Grey Metallic	fait	id8
-d0ca25	Rose Red Mica	Rose Red Mica	fait	id8
-5b5ead	Sports Yellow	Sports Yellow	fait	id8
-a6da56	Cosmic Blue Mica	Cosmic Blue Mica	fait	id8
+371450	Sonic Blue Mica	Bleu Sonic mica	fait	id8
+3b5698	Bunta Fujiwara's car	Auto Bunta Fujiwara	fait	id8
+b7f89f	Arctic Silver Metallic	Argent arctique metallise	fait	id8
+c7cf55	Black Mica	Noir mica	fait	id8
+11dee5	Cool Grey Metallic	Gris froid metallise	fait	id8
+d0ca25	Rose Red Mica	Rouge rose mica	fait	id8
+5b5ead	Sports Yellow	Jaune sport	fait	id8
+a6da56	Cosmic Blue Mica	Bleu cosmique mica	fait	id8
 9c4da8	WR Car Type Front Bumper	Pare-chocs avant type WR Car	fait	id8
 6c1cd0	LED High-Mount Stop Lamp Rear Spoiler	Spoiler arriere a 3e feu stop LED	fait	id8
 95b2c4	Aluminum Front Hood	Capot avant alu	fait	id8
-6d851f	Front Skirt Integrated Colored Bumper (Air Dam Sport Type)	Pare-chocs couleur caisse a jupe avant (type air dam sport)	fait	id8
+6d851f	Front Skirt Integrated Colored Bumper (Air Dam Sport Type)	Pare-chocs peint a jupe (air dam sport)	fait	id8
 15e795	Large Air Scoop	Grande prise d'air	fait	id8
-342713	GT Front Bumper Spoiler	Spoiler de pare-chocs avant GT	fait	id8
+342713	GT Front Bumper Spoiler	Lame avant GT	fait	id8
 1b16cb	GT Aero Hood	Capot aero GT	fait	id8
 0c6f85	GT Side Steps	Bas de caisse GT	fait	id8
 c772be	Front Cowl TYPE2	Capotage avant TYPE2	fait	id8
-152633	GT Rear Bumper Spoiler	Spoiler de pare-chocs arriere GT	fait	id8
+152633	GT Rear Bumper Spoiler	Lame arriere GT	fait	id8
 7affe1	Front Spoiler TYPE-2	Spoiler avant TYPE-2	fait	id8
 3e782e	Double Aluminum Wing Spoiler	Double aileron alu	fait	id8
 af06ab	Front Turn Signals	Clignotants avant	fait	id8
-d86aaa	Front Bumper Colored Radiator Grille	Calandre de pare-chocs avant couleur caisse	fait	id8
+d86aaa	Front Bumper Colored Radiator Grille	Calandre de pare-chocs peinte	fait	id8
 0ea907	Multi-Reflector Halogen Headlights	Phares halogenes multireflecteurs	fait	id8
 ee2df4	GT Front Grille	Calandre avant GT	fait	id8
 3783cf	Side Steps Type 2	Bas de caisse Type 2	fait	id8
 95fe9e	Blister Fenders Kit	Kit ailes bombees	fait	id8
 a69e09	Rear Under Diffuser	Diffuseur inferieur arriere	fait	id8
 5299b6	Early Front Turn Signals	Clignotants avant phase 1	fait	id8
-8e6ece	Muffler (Bunta Fujiwara spec)	Silencieux (version Bunta Fujiwara)	fait	id8
+8e6ece	Muffler (Bunta Fujiwara spec)	Silencieux Bunta Fujiwara	fait	id8
 2a9d17	EX Muffler	Silencieux EX	fait	id8
 6f6da4	World Leaguer	World Leaguer	fait	id8
 6f9b4a	Titanium Muffler	Silencieux titane	fait	id8
 f1fb72	T-one Muffler	Silencieux T-one	fait	id8
 bda1c6	All-Titanium Muffler	Silencieux tout titane	fait	id8
-edd75d	Bunta Fujiwara Driver Model	Modele conducteur Bunta Fujiwara	fait	id8
-89bf29	Takumi Fujiwara Character Model	Modele personnage Takumi Fujiwara	fait	id8
-d80c4e	GC8 Stock Wheels (GOLD)	Jantes d'origine GC8 (GOLD)	fait	id8
+edd75d	Bunta Fujiwara Driver Model	Pilote Bunta Fujiwara	fait	id8
+89bf29	Takumi Fujiwara Character Model	Modele Takumi Fujiwara	fait	id8
+d80c4e	GC8 Stock Wheels (GOLD)	Jantes origine GC8 (GOLD)	fait	id8
 922e52	TRIAL Aero Set	Kit aero TRIAL	fait	id8
 e1ab97	Bunta Fujiwara Parts	Pieces Bunta Fujiwara	fait	id8
-71b36c	WR Blue Mica	WR Blue Mica	fait	id8
-c0fb81	Obsidian Black Pearl	Obsidian Black Pearl	fait	id8
-78b08d	Premium Silver Metallic	Premium Silver Metallic	fait	id8
-a847e5	Urban Grey Metallic	Urban Grey Metallic	fait	id8
+71b36c	WR Blue Mica	Bleu WR mica	fait	id8
+c0fb81	Obsidian Black Pearl	Noir obsidienne nacre	fait	id8
+78b08d	Premium Silver Metallic	Argent premium metallise	fait	id8
+a847e5	Urban Grey Metallic	Gris urbain metallise	fait	id8
 8364cc	Solid Red	Rouge uni	fait	id8
-ac7725	Astral Yellow	Astral Yellow	fait	id8
+ac7725	Astral Yellow	Jaune astral	fait	id8
 b52ed3	[set1] Fenders	[set1] Ailes	fait	id8
 bdaebb	Front Under Skirt	Jupe inferieure avant	fait	id8
 2a34c9	Shin-chan Parts	Pieces Shin-chan	fait	id8
@@ -847,9 +847,9 @@ fd43b2	[set2] Roof Fin	[set2] Ailette de toit	fait	id8
 1b358a	Legalis VIABLE (Slash Face Silencer)	Legalis VIABLE (silencieux en biseau)	fait	id8
 b86ab2	[set1] Rear Fenders	[set1] Ailes arriere	fait	id8
 55d1a9	[set2] Carbon Trunk	[set2] Coffre carbone	fait	id8
-b85fd3	GDBA Stock Wheels (GOLD)	Jantes d'origine GDBA (GOLD)	fait	id8
+b85fd3	GDBA Stock Wheels (GOLD)	Jantes origine GDBA (GOLD)	fait	id8
 c9784e	Roof Fin + Carbon Trunk	Ailette de toit + coffre carbone	fait	id8
-c0c644	Corner Spoiler Integrated Front Sporty Bumper	Pare-chocs avant sport a spoiler d'angle	fait	id8
+c0c644	Corner Spoiler Integrated Front Sporty Bumper	Pare-chocs sport a spoiler d'angle	fait	id8
 487bc9	Roof Vane	Ailette de toit	fait	id8
 7e09e4	Colored Side Skirts	Jupes laterales couleur caisse	fait	id8
 228b84	Front Bumper Skirt	Jupe de pare-chocs avant	fait	id8
@@ -865,16 +865,16 @@ e1c70d	Rear Bumper Diffuser	Diffuseur de pare-chocs arriere	fait	id8
 9f0150	Sport Muffler (Titanium)	Silencieux sport (titane)	fait	id8
 41a2f3	Hood Air Duct	Conduit d'air de capot	fait	id8
 97bc23	Air Outlet Carbon Hood	Capot carbone a sortie d'air	fait	id8
-42f128	GDBF Stock Wheels (GOLD)	Jantes d'origine GDBF (GOLD)	fait	id8
-3755d2	Super White $u[2161]	Super White $u[2161]	fait	id8
-0d9470	Hideo Minagawa's car	Auto de Hideo Minagawa	fait	id8
-e364ba	Dark Brownish Grey Mica Metallic	Dark Brownish Grey Mica Metallic	fait	id8
-249285	Super Red $u[2163]	Super Red $u[2163]	fait	id8
-27b7ea	Deep Teal Metallic	Deep Teal Metallic	fait	id8
-c0ddeb	Super Bright Yellow	Super Bright Yellow	fait	id8
-a34a94	Orange Mica Metallic	Orange Mica Metallic	fait	id8
-de8271	Muffler (Hideo Minagawa spec)	Silencieux (version Hideo Minagawa)	fait	id8
-e3fde0	Hideo Minagawa Driver Model	Modele conducteur Hideo Minagawa	fait	id8
+42f128	GDBF Stock Wheels (GOLD)	Jantes origine GDBF (GOLD)	fait	id8
+3755d2	Super White $u[2161]	Super blanc $u[2161]	fait	id8
+0d9470	Hideo Minagawa's car	Auto Hideo Minagawa	fait	id8
+e364ba	Dark Brownish Grey Mica Metallic	Gris brun fonce mica metallise	fait	id8
+249285	Super Red $u[2163]	Super rouge $u[2163]	fait	id8
+27b7ea	Deep Teal Metallic	Bleu canard metallise	fait	id8
+c0ddeb	Super Bright Yellow	Jaune super vif	fait	id8
+a34a94	Orange Mica Metallic	Orange mica metallise	fait	id8
+de8271	Muffler (Hideo Minagawa spec)	Silencieux Hideo Minagawa	fait	id8
+e3fde0	Hideo Minagawa Driver Model	Pilote Hideo Minagawa	fait	id8
 47d1bd	Rear Spoiler (GT-WING)	Spoiler arriere (GT-WING)	fait	id8
 05e562	Front Under Spoiler Type$u[2161]	Spoiler inferieur avant Type $u[2161]	fait	id8
 e44d8a	Front Bumper Grille	Calandre de pare-chocs avant	fait	id8
@@ -889,33 +889,33 @@ bea424	F Fenders	Ailes F	fait	id8
 13c1ef	Side Steps Type$u[2160]	Bas de caisse Type $u[2160]	fait	id8
 d5dd45	3000GT Rear Wing TYPE-S	Aileron arriere 3000GT TYPE-S	fait	id8
 0e6d45	Rear Bumper Garnish	Garniture de pare-chocs arriere	fait	id8
-3dea03	JZA80 Stock Wheels ()	Jantes d'origine JZA80 ()	fait	id8
+3dea03	JZA80 Stock Wheels ()	Jantes origine JZA80 ()	fait	id8
 5fd263	Alloy Wheels (DARK SILVER)	Jantes alu (DARK SILVER)	fait	id8
 04036d	Wide Body Kit	Kit carrosserie large	fait	id8
 1d563b	3000GT Wide Body Kit	Kit carrosserie large 3000GT	fait	id8
 bfe588	Hideo Minagawa Parts	Pieces Hideo Minagawa	fait	id8
-233210	Formula Red	Formula Red	fait	id8
-1b62bb	Go Hojo's car	Auto de Go Hojo	fait	id8
-457a3a	Sebring Silver Metallic	Sebring Silver Metallic	fait	id8
-ad6382	Kaiser Silver Metallic	Kaiser Silver Metallic	fait	id8
-67cf89	Charlotte Green Pearl	Charlotte Green Pearl	fait	id8
-71e4ac	Neutron White Pearl	Neutron White Pearl	fait	id8
-e4fcec	FLATOUT GT Front Spoiler Full Kit	Kit complet Spoiler avant FLATOUT GT	fait	id8
+233210	Formula Red	Rouge Formula	fait	id8
+1b62bb	Go Hojo's car	Auto Go Hojo	fait	id8
+457a3a	Sebring Silver Metallic	Argent Sebring metallise	fait	id8
+ad6382	Kaiser Silver Metallic	Argent Kaiser metallise	fait	id8
+67cf89	Charlotte Green Pearl	Vert Charlotte nacre	fait	id8
+71e4ac	Neutron White Pearl	Blanc neutron nacre	fait	id8
+e4fcec	FLATOUT GT Front Spoiler Full Kit	Kit spoiler avant FLATOUT GT	fait	id8
 dfa620	Pop-Up Lights	Phares escamotables	fait	id8
 006c2a	Swapped Front Fenders	Ailes avant de remplacement	fait	id8
 63de48	Swapped Rear Fenders	Ailes arriere de remplacement	fait	id8
-0d25d4	Rear Window Inner Engine Hood	Capot moteur interieur (vitre arriere)	fait	id8
+0d25d4	Rear Window Inner Engine Hood	Capot moteur sous vitre arriere	fait	id8
 4c6bd5	Roll Cage	Arceau cage	fait	id8
-a2ff8d	FLATOUT GT Rear Side Cowl (Ducted)	Capotage lateral arriere FLATOUT GT (a conduit)	fait	id8
+a2ff8d	FLATOUT GT Rear Side Cowl (Ducted)	Flanc arriere FLATOUT GT (conduit)	fait	id8
 86d69f	Rear Hatch Duct Kit	Kit conduit de hayon	fait	id8
 5906fb	FLATOUT GT Titanium Muffler	Silencieux titane FLATOUT GT	fait	id8
 09113c	Separate Stainless Muffler	Silencieux inox separe	fait	id8
-b5e0d6	Titanium Exhaust System FX 60RS	Systeme d'echappement titane FX 60RS	fait	id8
+b5e0d6	Titanium Exhaust System FX 60RS	Echappement titane FX 60RS	fait	id8
 de10f2	Bullet Oval Tail Muffler	Silencieux obus a sortie ovale	fait	id8
 88815a	FLATOUT GT Hood (FRP)	Capot FLATOUT GT (FRP)	fait	id8
 9c08de	Cima Oval Tail Muffler	Silencieux Cima a sortie ovale	fait	id8
 309920	Bullet 4-Outlet Tail Muffler	Silencieux obus a 4 sorties	fait	id8
-3164e8	FLATOUT GT Rear Wing (Endplate Modified)	Aileron arriere FLATOUT GT (derives modifiees)	fait	id8
+3164e8	FLATOUT GT Rear Wing (Endplate Modified)	Aileron FLATOUT GT (derives modif.)	fait	id8
 f4d86e	Full Paint Roof	Toit entierement peint	fait	id8
 ce4315	[set4] Front Bumper	[set4] Pare-chocs avant	fait	id8
 7e026c	[set6] Front Bumper	[set6] Pare-chocs avant	fait	id8
@@ -931,44 +931,44 @@ f652e0	FLATOUT GT Side Steps	Bas de caisse FLATOUT GT	fait	id8
 ff9a9a	[set5] Side Steps	[set5] Bas de caisse	fait	id8
 c06930	[set7] Side Steps	[set7] Bas de caisse	fait	id8
 e2d68e	[set6] Side Steps	[set6] Bas de caisse	fait	id8
-bb09ab	Side Steps Kit + Door Panel Kit	Kit bas de caisse + kit panneaux de porte	fait	id8
+bb09ab	Side Steps Kit + Door Panel Kit	Bas de caisse + panneaux de porte	fait	id8
 95c94e	[set2] Front Fenders	[set2] Ailes avant	fait	id8
 b5f185	[set2] Rear Fenders	[set2] Ailes arriere	fait	id8
-ef921a	[set5] Swapped Front Fenders	[set5] Ailes avant de remplacement	fait	id8
-938b03	[set5] Swapped Rear Fenders	[set5] Ailes arriere de remplacement	fait	id8
-12d84b	[set6] Swapped Front Fenders	[set6] Ailes avant de remplacement	fait	id8
-700e23	[set6] Swapped Rear Fenders	[set6] Ailes arriere de remplacement	fait	id8
+ef921a	[set5] Swapped Front Fenders	[set5] Ailes avant	fait	id8
+938b03	[set5] Swapped Rear Fenders	[set5] Ailes arriere	fait	id8
+12d84b	[set6] Swapped Front Fenders	[set6] Ailes avant	fait	id8
+700e23	[set6] Swapped Rear Fenders	[set6] Ailes arriere	fait	id8
 cda3ad	Rear Under Cowl	Capotage inferieur arriere	fait	id8
 4ee47b	[set6] Rear Bumper	[set6] Pare-chocs arriere	fait	id8
-5563bf	Rear Bumper Spoiler + Under Wing Kit	Spoiler de pare-chocs arriere + kit aileron inferieur	fait	id8
+5563bf	Rear Bumper Spoiler + Under Wing Kit	Lame arriere + aileron bas	fait	id8
 fa4dac	Rear Spoiler & High Wing	Spoiler arriere & aileron haut	fait	id8
 f69c99	3D High Wing	Aileron haut 3D	fait	id8
 e5396f	Original GT WING	Original GT WING	fait	id8
 cb2576	GT Wing Eagle	Aileron GT Eagle	fait	id8
-fab70d	[set7] Swapped Front Fenders	[set7] Ailes avant de remplacement	fait	id8
-1497fb	Go Hojo Character Model	Modele personnage Go Hojo	fait	id8
-c151fa	NSX Stock Wheels (SILVER)	Jantes d'origine NSX (SILVER)	fait	id8
+fab70d	[set7] Swapped Front Fenders	[set7] Ailes avant	fait	id8
+1497fb	Go Hojo Character Model	Modele Go Hojo	fait	id8
+c151fa	NSX Stock Wheels (SILVER)	Jantes origine NSX (SILVER)	fait	id8
 8ca5e4	FLATOUT GT Aero Set	Kit aero FLATOUT GT	fait	id8
 3474df	Side Steps + Wide Fenders	Bas de caisse + ailes larges	fait	id8
 f6f4d4	Side Steps + Aero Fenders	Bas de caisse + ailes aero	fait	id8
 79f1b1	Go Hojo Parts	Pieces Go Hojo	fait	id8
-89a6f0	Classic Red	Classic Red	fait	id8
-ea19f1	Mariner Blue	Mariner Blue	fait	id8
-5bda82	Neo Green	Neo Green	fait	id8
-666666	Artvin Red Mica	Artvin Red Mica	fait	id8
-3c63e2	Satellite Blue Mica	Satellite Blue Mica	fait	id8
-86745c	Laguna Blue Metallic	Laguna Blue Metallic	fait	id8
-5547d5	Sparkling Green Metallic	Sparkling Green Metallic	fait	id8
+89a6f0	Classic Red	Rouge classique	fait	id8
+ea19f1	Mariner Blue	Bleu marin	fait	id8
+5bda82	Neo Green	Vert neo	fait	id8
+666666	Artvin Red Mica	Rouge Artvin mica	fait	id8
+3c63e2	Satellite Blue Mica	Bleu satellite mica	fait	id8
+86745c	Laguna Blue Metallic	Bleu Laguna metallise	fait	id8
+5547d5	Sparkling Green Metallic	Vert scintillant metallise	fait	id8
 c81dc1	Front Air Dam Skirt A	Jupe air dam avant A	fait	id8
-00b179	Front Bumper Spoiler Type S	Spoiler de pare-chocs avant Type S	fait	id8
-7211b6	Front Bumper Spoiler TYPE $u[2160]	Spoiler de pare-chocs avant TYPE $u[2160]	fait	id8
-1afd62	Front Bumper Spoiler TYPE-N	Spoiler de pare-chocs avant TYPE-N	fait	id8
+00b179	Front Bumper Spoiler Type S	Lame avant Type S	fait	id8
+7211b6	Front Bumper Spoiler TYPE $u[2160]	Lame avant TYPE $u[2160]	fait	id8
+1afd62	Front Bumper Spoiler TYPE-N	Lame avant TYPE-N	fait	id8
 a0739c	Projector-Type Fog Lights	Antibrouillards a projecteur	fait	id8
 c3ee3c	Aero Carbon Hood	Capot carbone aero	fait	id8
 95e972	Aero Hood TYPE-2	Capot aero TYPE-2	fait	id8
 69011a	Detachable Hardtop	Hard-top amovible	fait	id8
 75e179	O-tan Hardtop	Hard-top O-tan	fait	id8
-8e5a8c	Chrome Door Mirrors	Retroviseurs chromes	fait	id8
+8e5a8c	Chrome Door Mirrors	Retros chromes	fait	id8
 26e725	Side Air Dam Skirt	Jupe air dam laterale	fait	id8
 ffd01a	Side Skirts Set TYPE $u[2161]	Kit jupes laterales TYPE $u[2161]	fait	id8
 0f7dbc	Side Sill Set	Kit de seuils	fait	id8
@@ -977,30 +977,30 @@ ffd01a	Side Skirts Set TYPE $u[2161]	Kit jupes laterales TYPE $u[2161]	fait	id8
 7b083e	Front Mud Guards	Bavettes avant	fait	id8
 18feca	Rear Spoiler A Floating Type	Spoiler arriere A type flottant	fait	id8
 6a9b4c	Rear Spoiler B	Spoiler arriere B	fait	id8
-324d8e	Stylish Rear Bumper Spoiler	Spoiler de pare-chocs arriere Stylish	fait	id8
-6c51c1	Rear Bumper Spoiler TYPE-2	Spoiler de pare-chocs arriere TYPE-2	fait	id8
+324d8e	Stylish Rear Bumper Spoiler	Lame arriere Stylish	fait	id8
+6c51c1	Rear Bumper Spoiler TYPE-2	Lame arriere TYPE-2	fait	id8
 502b31	Front Nose TYPE $u[2160]	Nez avant TYPE $u[2160]	fait	id8
 491d90	Lightweight Hardtop (Air Outlet)	Hard-top leger (a sortie d'air)	fait	id8
 35a308	Universal GT Wing	Aileron GT universel	fait	id8
 c8e5ee	Alpha Wing	Aileron Alpha	fait	id8
 4c1610	Ducktail Trunk	Coffre Ducktail	fait	id8
-6852f7	NA6CE Stock Wheels (SILVER)	Jantes d'origine NA6CE (SILVER)	fait	id8
+6852f7	NA6CE Stock Wheels (SILVER)	Jantes origine NA6CE (SILVER)	fait	id8
 6801eb	Jubiride Aero Set	Kit aero Jubiride	fait	id8
 bd077e	Alpha Wing + Ducktail Trunk	Aileron Alpha + coffre Ducktail	fait	id8
-69a00d	Evolution Orange Mica	Evolution Orange Mica	fait	id8
-5b0324	Satoshi Omiya's car	Auto de Satoshi Omiya	fait	id8
-33d7ef	Twilight Blue Mica	Twilight Blue Mica	fait	id8
-0f5ccd	Highlight Silver Metallic	Highlight Silver Metallic	fait	id8
+69a00d	Evolution Orange Mica	Orange Evolution mica	fait	id8
+5b0324	Satoshi Omiya's car	Auto Satoshi Omiya	fait	id8
+33d7ef	Twilight Blue Mica	Bleu crepuscule mica	fait	id8
+0f5ccd	Highlight Silver Metallic	Argent lumiere metallise	fait	id8
 9532b7	Gray Green Mica	Gray Green Mica	fait	tr
-3b91b2	Crystal Blue Metallic	Crystal Blue Metallic	fait	id8
-1bb551	Radiant Ebony Mica	Radiant Ebony Mica	fait	id8
-dc4597	Satoshi Omiya Driver Model	Modele conducteur Satoshi Omiya	fait	id8
-4341bc	GRAND EFFECT Rear Bumper Spoiler TYPE-1	Spoiler de pare-chocs arriere GRAND EFFECT TYPE-1	fait	id8
-feda08	GRAND EFFECT Front Bumper Spoiler TYPE-1	Spoiler de pare-chocs avant GRAND EFFECT TYPE-1	fait	id8
-40ad09	Rear Bumper Spoiler TYPE-N	Spoiler de pare-chocs arriere TYPE-N	fait	id8
+3b91b2	Crystal Blue Metallic	Bleu cristal metallise	fait	id8
+1bb551	Radiant Ebony Mica	Ebene radieuse mica	fait	id8
+dc4597	Satoshi Omiya Driver Model	Pilote Satoshi Omiya	fait	id8
+4341bc	GRAND EFFECT Rear Bumper Spoiler TYPE-1	Lame arriere GRAND EFFECT TYPE-1	fait	id8
+feda08	GRAND EFFECT Front Bumper Spoiler TYPE-1	Lame avant GRAND EFFECT TYPE-1	fait	id8
+40ad09	Rear Bumper Spoiler TYPE-N	Lame arriere TYPE-N	fait	id8
 883f30	Competition GT/ Wing	Aileron GT/ competition	fait	id8
 20c5e4	Aero Hood + Aero Shark Duct	Capot aero + conduit Aero Shark	fait	id8
-3a6ef4	Muffler (Satoshi Omiya spec)	Silencieux (version Satoshi Omiya)	fait	id8
+3a6ef4	Muffler (Satoshi Omiya spec)	Silencieux Satoshi Omiya	fait	id8
 ebc801	Power Extreme$u[2161] Muffler	Silencieux Power Extreme $u[2161]	fait	id8
 76eed4	GRAND EFFECT Side Steps TYPE-1	Bas de caisse GRAND EFFECT TYPE-1	fait	id8
 901453	GT/ Wing Low Type	Aileron GT/ type bas	fait	id8
@@ -1009,22 +1009,22 @@ ebc801	Power Extreme$u[2161] Muffler	Silencieux Power Extreme $u[2161]	fait	id8
 d7fb76	Satoshi Omiya Parts	Pieces Satoshi Omiya	fait	id8
 4b3716	Ultimate Metal Silver	Ultimate Metal Silver	fait	tr
 49ac83	Titanium Gray	Titanium Gray	fait	tr
-dc5ffb	Brilliant White Pearl	Brilliant White Pearl	fait	id8
+dc5ffb	Brilliant White Pearl	Blanc brillant nacre	fait	id8
 9411e7	Highbrand Red	Highbrand Red	fait	tr
 2d2c7f	Dark Metal Gray	Dark Metal Gray	fait	tr
-52c373	Super Black	Super Black	fait	id8
+52c373	Super Black	Super noir	fait	id8
 8971d9	Seat (Driver)	Siege (conducteur)	fait	id8
 95919b	Titanium Exhaust System	Echappement titane	fait	tr
 21a056	R35 Standard Wheels (SILVER)	Jantes standard R35 (SILVER)	fait	tr
 28b092	Forged Alloy 1-Piece Wheels (GUN METALLIC)	Jantes alu forge monobloc (GUN METALLIC)	fait	tr
-1ccc03	Impact Blue	Impact Blue	fait	id8
-b02e15	Mako & Sayuki's car	Auto de Mako & Sayuki	fait	id8
-c40921	Yellowish Silver	Yellowish Silver	fait	id8
+1ccc03	Impact Blue	Bleu impact	fait	id8
+b02e15	Mako & Sayuki's car	Auto Mako & Sayuki	fait	id8
+c40921	Yellowish Silver	Argent jaune	fait	id8
 76182c	Dark Grey	Gris fonce	fait	id8
-8aea3b	Super Red	Super Red	fait	id8
-c5181b	Velvet Blue	Velvet Blue	fait	id8
-1cb0a9	Purplish Grey	Purplish Grey	fait	id8
-c3683c	Warm White	Warm White	fait	id8
+8aea3b	Super Red	Super rouge	fait	id8
+c5181b	Velvet Blue	Bleu velours	fait	id8
+1cb0a9	Purplish Grey	Gris violace	fait	id8
+c3683c	Warm White	Blanc chaud	fait	id8
 80e676	Grille	Calandre	fait	id8
 290156	Front Aero Form Bumper	Pare-chocs Aero Form avant	fait	id8
 96314b	EB STYLE Front Bumper	Pare-chocs avant EB STYLE	fait	id8
@@ -1034,45 +1034,45 @@ c3683c	Warm White	Warm White	fait	id8
 25452c	Rear Spoiler (Wing Type)	Spoiler arriere (type aileron)	fait	id8
 38c1ae	Wangan Special$u[2161] Rear Spoiler	Spoiler arriere Wangan Special $u[2161]	fait	id8
 4f98fc	Verdina Semi-Stainless Muffler	Silencieux semi-inox Verdina	fait	id8
-4786d2	Muffler (Mako Sato & Sayuki spec)	Silencieux (version Mako Sato & Sayuki)	fait	id8
+4786d2	Muffler (Mako Sato & Sayuki spec)	Silencieux Mako Sato & Sayuki	fait	id8
 13415a	Side Steps Spoiler	Spoiler de bas de caisse	fait	id8
-b119ef	Mako Sato Driver Model	Modele conducteur Mako Sato	fait	id8
-b578ae	Sayuki Navigator Model	Modele passager Sayuki	fait	id8
-a89828	SilEighty Standard Wheels (SILVER)	Jantes standard SilEighty (SILVER)	fait	id8
+b119ef	Mako Sato Driver Model	Pilote Mako Sato	fait	id8
+b578ae	Sayuki Navigator Model	Copilote Sayuki	fait	id8
+a89828	SilEighty Standard Wheels (SILVER)	Jantes serie SilEighty (SILVER)	fait	id8
 2a48dc	Mako Sato & Sayuki Parts	Pieces Mako Sato & Sayuki	fait	id8
-1986fe	Kenji's car	Auto de Kenji	fait	id8
-ec95b8	Red Pearl Metallic	Red Pearl Metallic	fait	id8
-44b893	Mid Combination Lights	Feux combines phase intermediaire	fait	id8
-e400dc	Muffler (Kenji spec)	Silencieux (version Kenji)	fait	id8
+1986fe	Kenji's car	Auto Kenji	fait	id8
+ec95b8	Red Pearl Metallic	Rouge nacre metallise	fait	id8
+44b893	Mid Combination Lights	Feux combines phase 2	fait	id8
+e400dc	Muffler (Kenji spec)	Silencieux Kenji	fait	id8
 a1e721	Clear Combination Lights	Feux combines clairs	fait	id8
-e91d19	Kenji Driver Model	Modele conducteur Kenji	fait	id8
-aab244	Koichiro Iketani Navigator Model	Modele passager Koichiro Iketani	fait	id8
-a355c6	RPS13 Stock Wheels (SILVER)	Jantes d'origine RPS13 (SILVER)	fait	id8
+e91d19	Kenji Driver Model	Pilote Kenji	fait	id8
+aab244	Koichiro Iketani Navigator Model	Copilote Koichiro Iketani	fait	id8
+a355c6	RPS13 Stock Wheels (SILVER)	Jantes origine RPS13 (SILVER)	fait	id8
 dccd0a	Kenji Parts	Pieces Kenji	fait	id8
-0136f6	Lime Green Two Tone	Lime Green Two Tone	fait	id8
-91af3c	Koichiro Iketani's car	Auto de Koichiro Iketani	fait	id8
-f615e3	Bluish Silver Two Tone	Bluish Silver Two Tone	fait	id8
-415198	Warm White Two Tone	Warm White Two Tone	fait	id8
-173a1c	Cranberry Red	Cranberry Red	fait	id8
-340c27	Muffler (Koichiro Iketani spec)	Silencieux (version Koichiro Iketani)	fait	id8
-6d6dc5	Folding Power Door Mirrors	Retroviseurs electriques rabattables	fait	id8
+0136f6	Lime Green Two Tone	Bicolore vert citron	fait	id8
+91af3c	Koichiro Iketani's car	Auto Koichiro Iketani	fait	id8
+f615e3	Bluish Silver Two Tone	Bicolore argent bleute	fait	id8
+415198	Warm White Two Tone	Bicolore blanc chaud	fait	id8
+173a1c	Cranberry Red	Rouge canneberge	fait	id8
+340c27	Muffler (Koichiro Iketani spec)	Silencieux Koichiro Iketani	fait	id8
+6d6dc5	Folding Power Door Mirrors	Retros electriques rabattables	fait	id8
 6a22ea	Late Headlights	Phares phase 2	fait	id8
 4b9bb7	Rear Spoiler (High-Mount Stop Lamp)	Spoiler arriere (a 3e feu stop)	fait	id8
 77917b	Rear Side Diffuser TYPE $u[2160]	Diffuseur lateral arriere TYPE $u[2160]	fait	id8
 f40505	BL Muffler	Silencieux BL	fait	id8
 531fd6	EB STYLE Rear Mud Guards	Bavettes arriere EB STYLE	fait	id8
-b79887	Koichiro Iketani Driver Model	Modele conducteur Koichiro Iketani	fait	id8
-a452ef	Kenji Passenger Model	Modele passager Kenji	fait	id8
-7bc4e1	S13 Stock Wheels (SILVER)	Jantes d'origine S13 (SILVER)	fait	id8
+b79887	Koichiro Iketani Driver Model	Pilote Koichiro Iketani	fait	id8
+a452ef	Kenji Passenger Model	Copilote Kenji	fait	id8
+7bc4e1	S13 Stock Wheels (SILVER)	Jantes origine S13 (SILVER)	fait	id8
 32bb56	Alloy Road Wheels (SILVER)	Jantes route alu (SILVER)	fait	id8
 84c2ff	Koichiro Iketani Parts	Pieces Koichiro Iketani	fait	id8
-3d30e4	Super Clear Red	Super Clear Red	fait	id8
-10a01c	Kenta Nakamura's car	Auto de Kenta Nakamura	fait	id8
-85a8b6	Greenish Blue	Greenish Blue	fait	id8
-44400a	Bluish Silver	Bluish Silver	fait	id8
+3d30e4	Super Clear Red	Rouge super clair	fait	id8
+10a01c	Kenta Nakamura's car	Auto Kenta Nakamura	fait	id8
+85a8b6	Greenish Blue	Bleu-vert	fait	id8
+44400a	Bluish Silver	Argent bleute	fait	id8
 8657f9	Pearl White	Blanc nacre	fait	id8
-27b95a	Brilliant Blue	Brilliant Blue	fait	id8
-6108a2	Muffler (Kenta Nakamura spec)	Silencieux (version Kenta Nakamura)	fait	id8
+27b95a	Brilliant Blue	Bleu brillant	fait	id8
+6108a2	Muffler (Kenta Nakamura spec)	Silencieux Kenta Nakamura	fait	id8
 d0cec5	Rear Window Screen	Ecran de vitre arriere	fait	id8
 765518	Rear Spoiler A	Spoiler arriere A	fait	id8
 9565d8	Rear Wing Spoiler	Aileron arriere	fait	id8
@@ -1084,36 +1084,36 @@ fa775a	Aero Form Bumper	Pare-chocs Aero Form	fait	id8
 f8b044	Rear Side Protector	Protection laterale arriere	fait	id8
 5e57d9	SILVIA Decal	Autocollant SILVIA	fait	id8
 c156e6	MX Muffler	Silencieux MX	fait	id8
-0a8f28	Kenta Nakamura Driver Model	Modele conducteur Kenta Nakamura	fait	id8
-4b6176	S14Q's Stock Wheels (SILVER)	Jantes d'origine S14Q's (SILVER)	fait	id8
+0a8f28	Kenta Nakamura Driver Model	Pilote Kenta Nakamura	fait	id8
+4b6176	S14Q's Stock Wheels (SILVER)	Jantes origine S14Q's (SILVER)	fait	id8
 561795	Kenta Nakamura Parts	Pieces Kenta Nakamura	fait	id8
-5a9d56	Tokyo Duo's car	Auto de Tokyo Duo	fait	id8
-9277a1	Hiroya Okuyama's car	Auto de Hiroya Okuyama	fait	id8
+5a9d56	Tokyo Duo's car	Auto Tokyo Duo	fait	id8
+9277a1	Hiroya Okuyama's car	Auto Hiroya Okuyama	fait	id8
 49b36e	Gold	Or	fait	id8
 67b0f2	Aero Fenders	Ailes aero	fait	id8
-bbb092	Muffler (Tokyo Duo spec)	Silencieux (version Duo de Tokyo)	fait	id8
+bbb092	Muffler (Tokyo Duo spec)	Silencieux Duo de Tokyo	fait	id8
 4840a5	Dual Muffler	Silencieux double	fait	id8
-c292cd	Tokyo Duo (Otaku 1) Driver Model	Modele conducteur Duo de Tokyo (Otaku 1)	fait	id8
-5628a3	Tokyo Duo (Otaku 2) Navigator Model	Modele passager Duo de Tokyo (Otaku 2)	fait	id8
+c292cd	Tokyo Duo (Otaku 1) Driver Model	Pilote Duo de Tokyo (Otaku 1)	fait	id8
+5628a3	Tokyo Duo (Otaku 2) Navigator Model	Copilote Duo de Tokyo (Otaku 2)	fait	id8
 5b57ff	No Rear Spoiler	Sans spoiler arriere	fait	id8
-e31529	[set] ZERO-ONE Full Aero Front Bumper	[set] Pare-chocs avant full aero ZERO-ONE	fait	id8
-5f0499	[set] ZERO-ONE Full Aero Rear Fenders	[set] Ailes arriere full aero ZERO-ONE	fait	id8
-5f8092	[set] ZERO-ONE Full Aero Front Fenders	[set] Ailes avant full aero ZERO-ONE	fait	id8
-ec74c5	[set] ZERO-ONE Full Aero Side Steps	[set] Bas de caisse full aero ZERO-ONE	fait	id8
-bc2fd6	[set] ZERO-ONE Full Aero Rear Bumper	[set] Pare-chocs arriere full aero ZERO-ONE	fait	id8
+e31529	[set] ZERO-ONE Full Aero Front Bumper	[set] ZERO-ONE pare-chocs avant	fait	id8
+5f0499	[set] ZERO-ONE Full Aero Rear Fenders	[set] ZERO-ONE ailes arriere	fait	id8
+5f8092	[set] ZERO-ONE Full Aero Front Fenders	[set] ZERO-ONE ailes avant	fait	id8
+ec74c5	[set] ZERO-ONE Full Aero Side Steps	[set] ZERO-ONE bas de caisse	fait	id8
+bc2fd6	[set] ZERO-ONE Full Aero Rear Bumper	[set] ZERO-ONE pare-chocs arriere	fait	id8
 4d593f	3D GT Wing	Aileron 3D GT	fait	id8
 345b30	[set1] Set Trunk	[set1] Coffre du kit	fait	id8
-6665a3	Hiroya Okuyama Character Model	Modele personnage Hiroya Okuyama	fait	id8
-739788	S15 Stock Wheels (SILVER)	Jantes d'origine S15 (SILVER)	fait	id8
+6665a3	Hiroya Okuyama Character Model	Modele Hiroya Okuyama	fait	id8
+739788	S15 Stock Wheels (SILVER)	Jantes origine S15 (SILVER)	fait	id8
 3a8f79	ZERO-ONE Full Aero	Full aero ZERO-ONE	fait	id8
 dc3825	Hiroya Okuyama Parts	Pieces Hiroya Okuyama	fait	id8
 d07bab	Tokyo Duo Parts	Pieces Duo de Tokyo	fait	id8
-cf1978	Velocity Red Mica	Velocity Red Mica	fait	id8
-ea3658	Stormy Blue Mica	Stormy Blue Mica	fait	id8
-af71a4	Galaxy Grey Mica	Galaxy Grey Mica	fait	id8
-f1c3e6	Winning Blue Metallic	Winning Blue Metallic	fait	id8
-a61117	Crystal White Pearl Mica	Crystal White Pearl Mica	fait	id8
-9be6ff	Phantom Blue Mica	Phantom Blue Mica	fait	id8
+cf1978	Velocity Red Mica	Rouge velocite mica	fait	id8
+ea3658	Stormy Blue Mica	Bleu orage mica	fait	id8
+af71a4	Galaxy Grey Mica	Gris galaxie mica	fait	id8
+f1c3e6	Winning Blue Metallic	Bleu victoire metallise	fait	id8
+a61117	Crystal White Pearl Mica	Blanc cristal nacre mica	fait	id8
+9be6ff	Phantom Blue Mica	Bleu fantome mica	fait	id8
 09826b	Sound Tune Muffler	Silencieux Sound Tune	fait	id8
 907deb	MX Muffler	Silencieux MX	fait	id8
 608cc7	Side Deflector	Deflecteur lateral	fait	id8
@@ -1123,24 +1123,24 @@ c4f01c	Air Outlet Garnish	Garniture de sortie d'air	fait	id8
 d87820	Front Nose	Nez avant	fait	id8
 20d439	Rear Under Skirt	Jupe inferieure arriere	fait	id8
 ce78c3	Front Fog Lights	Antibrouillards avant	fait	id8
-d813f9	One-Touch Power Folding Colored Door Mirrors (Ground Illumination)	Retroviseurs couleur caisse rabattables One-Touch (eclairage au sol)	fait	id8
+d813f9	One-Touch Power Folding Colored Door Mirrors (Ground Illumination)	Retros peints One-Touch (eclairage au sol)	fait	id8
 9eef72	Rear Trunk Spoiler	Spoiler de coffre arriere	fait	id8
 df3c51	Front Fenders Duct	Conduit d'ailes avant	fait	id8
 c77a78	BONNET Scoop	Prise d'air de capot	fait	id8
-3c388d	SE3P Stock Wheels (SILVER)	Jantes d'origine SE3P (SILVER)	fait	id8
+3c388d	SE3P Stock Wheels (SILVER)	Jantes origine SE3P (SILVER)	fait	id8
 35d832	Radiator cooling plate	Plaque de radiateur	fait	id8
-3ea416	Strong Blue Metallic	Strong Blue Metallic	fait	id8
-387fc1	Kai Kogashiwa's car	Auto de Kai Kogashiwa	fait	id8
-c1e26c	Bluish Grey Argentum Mica	Bluish Grey Argentum Mica	fait	id8
-4f1842	Super Red $u[2161]	Super Red $u[2161]	fait	id8
-b95a9d	Dark Green Mica	Dark Green Mica	fait	id8
-4cfda0	Dark Purple Mica	Dark Purple Mica	fait	id8
-ae280c	Beige Mica Metallic	Beige Mica Metallic	fait	id8
-15591a	Muffler (Kai Kogashiwa spec)	Silencieux (version Kai Kogashiwa)	fait	id8
+3ea416	Strong Blue Metallic	Bleu intense metallise	fait	id8
+387fc1	Kai Kogashiwa's car	Auto Kai Kogashiwa	fait	id8
+c1e26c	Bluish Grey Argentum Mica	Gris bleute Argentum mica	fait	id8
+4f1842	Super Red $u[2161]	Super rouge $u[2161]	fait	id8
+b95a9d	Dark Green Mica	Vert fonce mica	fait	id8
+4cfda0	Dark Purple Mica	Violet fonce mica	fait	id8
+ae280c	Beige Mica Metallic	Beige mica metallise	fait	id8
+15591a	Muffler (Kai Kogashiwa spec)	Silencieux Kai Kogashiwa	fait	id8
 a1a9ca	Side Intake	Prise d'air laterale	fait	id8
 0a9360	Rear Under Garnish	Garniture inferieure arriere	fait	id8
 62c073	Air Intake	Prise d'air	fait	id8
-0a4e97	Power Aero Mirrors	Retroviseurs aero electriques	fait	id8
+0a4e97	Power Aero Mirrors	Retros aero electriques	fait	id8
 4299c1	Flat Board Side Steps	Bas de caisse a planche plate	fait	id8
 2a3a35	Engine Bay Hood Spoiler	Spoiler de capot moteur	fait	id8
 576f84	Cooling Flap	Volet de refroidissement	fait	id8
@@ -1149,14 +1149,14 @@ ffc3a4	Exhaust System TOM'S Barrel	Echappement TOM'S Barrel	fait	id8
 26bc71	DEPARTURE$u[2161]NA Muffler	Silencieux DEPARTURE $u[2161]NA	fait	id8
 b87a4d	3 Type Combination Lights	Feux combines Type 3	fait	id8
 93c152	4 Type Clear Combination Lights	Feux combines clairs Type 4	fait	id8
-91461f	Kai Kogashiwa Driver Model	Modele conducteur Kai Kogashiwa	fait	id8
-9de6d5	SW20 Stock Wheels (SILVER)	Jantes d'origine SW20 (SILVER)	fait	id8
+91461f	Kai Kogashiwa Driver Model	Pilote Kai Kogashiwa	fait	id8
+9de6d5	SW20 Stock Wheels (SILVER)	Jantes origine SW20 (SILVER)	fait	id8
 75515e	Kai Kogashiwa Parts	Pieces Kai Kogashiwa	fait	id8
-9f3c31	Dark Grey Mica Metallic	Dark Grey Mica Metallic	fait	id8
-47c21f	Red Mica Metallic	Red Mica Metallic	fait	id8
+9f3c31	Dark Grey Mica Metallic	Gris fonce mica metallise	fait	id8
+47c21f	Red Mica Metallic	Rouge mica metallise	fait	id8
 91b5ad	Kansai Street Muffler	Silencieux route Kansai	fait	id8
 c53b9d	Aero Bumper	Pare-chocs aero	fait	id8
-53114a	Front Bumper Grille Ver.2	Calandre de pare-chocs avant Ver.2	fait	id8
+53114a	Front Bumper Grille Ver.2	Calandre de pare-chocs Ver.2	fait	id8
 d8a30b	Sport Grille	Calandre sport	fait	id8
 2fb300	Aero Grille	Calandre aero	fait	id8
 eed227	Wide Duct Hood	Capot a large conduit	fait	id8
@@ -1164,16 +1164,16 @@ eed227	Wide Duct Hood	Capot a large conduit	fait	id8
 aaf56f	Rear Combination Garnish	Garniture de feux arriere	fait	id8
 d59dd2	Rear Aero Spoiler	Spoiler aero arriere	fait	id8
 27440f	Front Aero Spoiler	Spoiler aero avant	fait	id8
-6337df	Front Projector Fog Lights (White)	Antibrouillards avant a projecteur (blanc)	fait	id8
+6337df	Front Projector Fog Lights (White)	Antibrouillards avant (blanc)	fait	id8
 53f46b	Rear Bumper Fin	Ailette de pare-chocs arriere	fait	id8
-f73918	SXE10 Stock Wheels (SILVER)	Jantes d'origine SXE10 (SILVER)	fait	id8
-98a3ad	Burning Red	Burning Red	fait	id8
-62cbf3	Ryuji Ikeda's car	Auto de Ryuji Ikeda	fait	id8
-5f0577	Monterey Blue	Monterey Blue	fait	id8
-05852e	Sunset Orange	Sunset Orange	fait	id8
-7b1e56	Diamond Silver	Diamond Silver	fait	id8
-675116	Front Bumper Spoiler Ver.2	Spoiler de pare-chocs avant Ver.2	fait	id8
-e785a1	HID Fog-Lit Front Bumper	Pare-chocs avant a antibrouillards HID	fait	id8
+f73918	SXE10 Stock Wheels (SILVER)	Jantes origine SXE10 (SILVER)	fait	id8
+98a3ad	Burning Red	Rouge ardent	fait	id8
+62cbf3	Ryuji Ikeda's car	Auto Ryuji Ikeda	fait	id8
+5f0577	Monterey Blue	Bleu Monterey	fait	id8
+05852e	Sunset Orange	Orange crepuscule	fait	id8
+7b1e56	Diamond Silver	Argent diamant	fait	id8
+675116	Front Bumper Spoiler Ver.2	Lame avant Ver.2	fait	id8
+e785a1	HID Fog-Lit Front Bumper	Pare-chocs avant a feux HID	fait	id8
 97df20	Front Spoiler + Air Scoop Type$u[2161]	Spoiler avant + prise d'air Type $u[2161]	fait	id8
 2c1e8c	Front Under Spoiler + Canards	Spoiler inferieur avant + canards	fait	id8
 a11b41	N-spec Side Steps	Bas de caisse N-spec	fait	id8
@@ -1189,12 +1189,12 @@ a54b6e	Super GT Wing	Aileron GT Super	fait	id8
 c4eb95	Ducted Hood (Carbon)	Capot a conduit (carbone)	fait	id8
 bac7b8	Original Titanium 70mm	Titane original 70mm	fait	id8
 8ee955	Ryuji Ikeda Rival Model	Modele rival Ryuji Ikeda	fait	id8
-a6419f	Z33 Standard Wheels ()	Jantes standard Z33 ()	fait	id8
+a6419f	Z33 Standard Wheels ()	Jantes serie Z33 ()	fait	id8
 eb387e	Super GT Wide Body Kit	Kit carrosserie large GT Super	fait	id8
-21f721	Ryuji Ikeda's part	Piece de Ryuji Ikeda	fait	id8
-bf67db	Aqua Blue Metallic	Aqua Blue Metallic	fait	id8
-a3276a	Dark Blue Mica	Dark Blue Mica	fait	id8
-5f16fe	Iceberg Silver Mica Metallic	Iceberg Silver Mica Metallic	fait	id8
+21f721	Ryuji Ikeda's part	Piece Ryuji Ikeda	fait	id8
+bf67db	Aqua Blue Metallic	Bleu aqua metallise	fait	id8
+a3276a	Dark Blue Mica	Bleu fonce mica	fait	id8
+5f16fe	Iceberg Silver Mica Metallic	Argent iceberg mica metallise	fait	id8
 4b63a7	Front Aero Spats	Deflecteurs aero avant	fait	id8
 60b53c	Front Bottom Line	Bas de caisse avant	fait	id8
 39fc6c	[set1] Front Spoiler	[set1] Spoiler avant	fait	id8
@@ -1202,32 +1202,32 @@ a3276a	Dark Blue Mica	Dark Blue Mica	fait	id8
 b8885a	GREEN Rear Wing	Aileron arriere GREEN	fait	id8
 8a5d10	Hyper Eco Sport Filter	Hyper Eco Sport Filter	fait	id8
 7418e7	Border S Plus	Border S Plus	fait	id8
-1f934b	ZVW30 Stock Wheels (SILVER)	Jantes d'origine ZVW30 (SILVER)	fait	id8
+1f934b	ZVW30 Stock Wheels (SILVER)	Jantes origine ZVW30 (SILVER)	fait	id8
 19700d	LM (GOLD)	LM (GOLD)	fait	id8
 cb425e	ASI GREEN Aero Set	Kit aero ASI GREEN	fait	id8
-b676e5	Green Mica Metallic	Green Mica Metallic	fait	id8
-f56805	Side Skirts + Rear Fenders Intake Duct	Jupes laterales + conduit d'air d'ailes arriere	fait	id8
+b676e5	Green Mica Metallic	Vert mica metallise	fait	id8
+f56805	Side Skirts + Rear Fenders Intake Duct	Jupes + conduit d'ailes arriere	fait	id8
 307a98	TRY FORCE Side Steps	Bas de caisse TRY FORCE	fait	id8
-9d4977	TRY FORCE Rear Bumper Spoiler	Spoiler de pare-chocs arriere TRY FORCE	fait	id8
+9d4977	TRY FORCE Rear Bumper Spoiler	Lame arriere TRY FORCE	fait	id8
 1663c2	Carbon Duct Hood	Capot a conduit carbone	fait	id8
-510869	Chrome Door Mirrors	Retroviseurs chromes	fait	id8
+510869	Chrome Door Mirrors	Retros chromes	fait	id8
 2c55d8	Performance Muffler	Silencieux performance	fait	id8
 604da5	Original Muffler	Silencieux original	fait	id8
 beadbf	Rear Wing	Aileron arriere	fait	id8
 e0c3f1	Front Wide Fenders	Ailes larges avant	fait	id8
 3e5fa4	Rear Wide Fenders	Ailes larges arriere	fait	id8
-0f325b	Side Steps + Carbon Side Intake Cover	Bas de caisse + cache de prise d'air carbone	fait	id8
-565aad	TRY FORCE Front Bumper Spoiler	Spoiler de pare-chocs avant TRY FORCE	fait	id8
+0f325b	Side Steps + Carbon Side Intake Cover	Bas de caisse + prise d'air carbone	fait	id8
+565aad	TRY FORCE Front Bumper Spoiler	Lame avant TRY FORCE	fait	id8
 b3da0d	Detachable Top	Toit amovible	fait	id8
 1ef518	Carbon Rear Engine Hood	Capot moteur arriere carbone	fait	id8
 92ae63	Cooling Engine Hood	Capot moteur de refroidissement	fait	id8
 09ce44	Engine Hood Duct	Conduit de capot moteur	fait	id8
 da73cc	GT Wing Carbon	Aileron GT carbone	fait	id8
 a91fb6	Engine Hood (No High-Mount Lamp)	Capot moteur (sans 3e feu stop)	fait	id8
-fa8f05	Zzw30 Stock Wheels (SILVER)	Jantes d'origine ZZW30 (SILVER)	fait	id8
-a9c361	Aero Cowl Wide Body Kit	Kit carrosserie large a capotage aero	fait	id8
+fa8f05	Zzw30 Stock Wheels (SILVER)	Jantes origine ZZW30 (SILVER)	fait	id8
+a9c361	Aero Cowl Wide Body Kit	Kit large a capotage aero	fait	id8
 12c786	HALFWAY Aero Set	Kit aero HALFWAY	fait	id8
-90267a	Carbon Rear Engine Hood + Hardtop	Capot moteur arriere carbone + hard-top	fait	id8
+90267a	Carbon Rear Engine Hood + Hardtop	Capot arriere carbone + hard-top	fait	id8
 2f005d	Lake Akina	Lac Akina	fait	id8
 c0af22	CCW	Gche	fait	id8
 aa9a62	CW	Dte	fait	id8
@@ -1534,7 +1534,7 @@ fbe361	By popular demand (or not): a time trial at Lake Akina!\nWill the histori
 9c1b60	Boxer engines roar in the valley of Myogi!!\nBreak the record and become the fastest of Myogi!!	Les moteurs boxer rugissent dans la vallee de Myogi !!\nBattez le record et devenez le plus rapide de Myogi !!	fait	tr
 416ce3	!!An event to decide the best in the world!!\nHotter battles than ever before here at Mt. Myogi!!	!! Un evenement pour designer le meilleur du monde !!\nDes duels plus chauds que jamais au mont Myogi !!	fait	tr
 ae9b62	A racer event on the intermediate course Myogi!!\nWide hairpins in a row: choosing your line is the key!!	Un evenement sur Myogi, parcours intermediaire !!\nDes lacets larges a la suite : tout se joue sur la trajectoire !!	fait	id8
-515a13	"For all racers who love Myogi, the event is finally here!!\n""The valley of Myogi is deep. You'd better take care of your life!!"""	"Pour tous les amoureux de Myogi, c'est enfin parti !!\n""La vallee de Myogi est profonde. Tiens donc a ta vie !!"""	fait	id8
+515a13	"For all racers who love Myogi, the event is finally here!!\n""The valley of Myogi is deep. You'd better take care of your life!!"""	"Pour tous les amoureux de Myogi, c'est enfin parti !!\n""La vallee de Myogi est profonde. Tenez donc a votre vie !!"""	fait	id8
 1f0e43	An event on the intermediate course Myogi is confirmed!!\nAn unfamiliar course is where a driver's skill really shows!!	Un evenement est confirme sur Myogi, parcours intermediaire !!\nC'est sur un parcours inconnu qu'on juge un pilote !!	fait	id8
 0a9089	No one is the prefecture's best without this title!!\nWin the battles at scenic Mt. Myogi and be its champion!!	Pas de roi de la prefecture sans ce titre !!\nGagnez au celebre mont Myogi et devenez champion !!	fait	tr
 d877b9	"This event takes place on RedSuns home ground!\n""Who is the strongest at Akagi?"" Here is the answer!!"	"Cet evenement a lieu sur les terres des RedSuns !\n""Qui est le plus fort d'Akagi ?"" Voici la reponse !!"	fait	id8
@@ -1553,7 +1553,7 @@ b4e762	A battle event at Irohazaka!!\nUnder the falling leaves the fight for its
 7f45f7	"""Who is the fastest of Tsukuba?"" This event will tell!!\nBring everything you have practiced!!"	"""Qui est le plus rapide de Tsukuba ?"" Reponse ici !!\nMettez-y tout votre entrainement !!"	fait	tr
 2035f7	A racer event on the expert course Tsukuba!!\nFly through the corners with brilliant shifting!!	Un evenement sur le circuit expert Tsukuba !!\nAvalez les virages avec un superbe jeu de vitesses !!	fait	tr
 c1b87b	Tight corners in a row, breathtaking snake hairpins!\nBecome the fastest on the tough, dynamic course of Happogahara!!	Virages serres a la suite, lacets en serpent impressionnants !\nSoyez le plus rapide sur le difficile parcours d'Happogahara !!	fait	id8
-010813	Happogahara, one of the toughest courses ever. Its event is here!!\nPut all your daily training into this event!!	Happogahara, l'un des parcours les plus durs. Son evenement est la !!\nMettez-y tout votre entrainement !!	fait	id8
+010813	Happogahara, one of the toughest courses ever. Its event is here!!\nPut all your daily training into this event!!	Happogahara, un des parcours les plus durs, a son evenement !!\nMettez-y tout votre entrainement !!	fait	id8
 7ecdeb	An event at Happogahara, home course of the Todo School!!\nClear the irregular slow corners and drift through the hairpins!!	Un evenement a Happogahara, fief de l'ecole Todo !!\nPassez les virages lents irreguliers et driftez dans les lacets !!	fait	id8
 ea5e70	"""Who is the fastest of Nagao?"" This event will tell!!\nBring everything you have practiced!!"	"""Qui est le plus rapide de Nagao ?"" Reponse ici !!\nMettez-y tout votre entrainement !!"	fait	tr
 91935e	A racer event on the expert course Nagao!!\nTake its slow corners with brilliant pedal work!!	Un evenement sur le circuit expert Nagao !!\nPassez les virages lents avec un superbe pedalage !!	fait	tr
@@ -1564,7 +1564,7 @@ c78ae0	The long-awaited event is here! Master Sadamine's bumpy road\nand win the
 5a7884	An event on the new course Tsuchisaka! It changes\nat the tunnel. Who will master this technical course!?	Un evenement sur le nouveau Tsuchisaka ! Il change\nau tunnel. Qui maitrisera ce trace technique !?	fait	tr
 7f1096	A racer event to open Tsuchisaka!\nBeat the pass faster than anyone and win its fastest title!	Un evenement pour l'ouverture de Tsuchisaka !\nPassez le col avant tous et gagnez son titre !	fait	tr
 801b63	An event on the new course Tsuchisaka!\nWhose name will ring out!? Create a new legend!!	Un evenement sur le nouveau circuit Tsuchisaka !\nQui fera parler de lui !? Creez une nouvelle legende !!	fait	tr
-acb7ea	An event on the Tsubaki Line, where the aces of Kanagawa gather!\nYou can't rule Japan without this one! Win the title of fastest and strongest!!	Un evenement sur la Tsubaki Line, ou roulent les as de Kanagawa !\nIncontournable pour dominer le Japon ! Soyez le plus rapide et le plus fort !!	fait	id8
+acb7ea	An event on the Tsubaki Line, where the aces of Kanagawa gather!\nYou can't rule Japan without this one! Win the title of fastest and strongest!!	Un evenement sur la Tsubaki Line, fief de Kanagawa !\nIncontournable pour dominer le Japon ! Soyez le meilleur !!	fait	id8
 c42b08	This time the stage is one of the longest courses of Initial D!\nCan you stay focused to the end!? Show your racer pride!!	Cette fois, l'un des plus longs parcours d'Initial D !\nSaurez-vous rester concentre !? Montrez votre fierte de pilote !!	fait	id8
 dd046a	Here it is! A racer event on the new course Tsubaki Line!!\nNobody has tried it yet. Don't miss it!!	Le voila ! Un evenement sur la nouvelle Tsubaki Line !!\nPersonne ne l'a encore fait. Ne le ratez pas !!	fait	tr
 c18267	An event on the new course Nanamagari!\nWhose name will ring out!? Create a new legend!!	Un evenement sur le nouveau circuit Nanamagari !\nQui fera parler de lui !? Creez une nouvelle legende !!	fait	tr
@@ -1623,7 +1623,7 @@ e00091	Autumn for reading, art, sport and food. And now: autumn for drifting!!\n
 c3bb21	Winter is still strong!! But so is the passion of the racers!!\nDon't give in to the cold, set your soul on fire!!	L'hiver tient bon !! Mais la passion des pilotes aussi !!\nNe cedez pas au froid, enflammez votre ame !!	fait	id8
 881a9b	The hottest fight of this winter: a nationwide time attack event!\nOnly one in the whole country reaches the top!! Show your pride!!	Le combat le plus chaud de l'hiver : time attack national !\nUn seul atteindra le sommet du pays !! Montrez votre fierte !!	fait	id8
 bc6eb8	Goodbye 2011!! And a happy new 2012!!\nThis event runs over New Year. Who will win first!?	Adieu 2011 !! Et bonne annee 2012 !!\nUn tournoi a cheval sur deux ans. Qui gagnera !?	fait	tr
-e38ba0	We're hardcore racers, we d-don't need girls... On February 14th,\nracers battle together, it's always been like that!! Right, Iketani!?	Nous, les vrais pilotes, on n'a pas b-besoin de filles... Le 14 fevrier,\non fait des duels, c'est la tradition !! Pas vrai, Iketani !?	fait	id8
+e38ba0	We're hardcore racers, we d-don't need girls... On February 14th,\nracers battle together, it's always been like that!! Right, Iketani!?	Les vrais pilotes n'ont pas b-besoin de filles... Le 14 fevrier,\non fait des duels, c'est la tradition !! Pas vrai, Iketani !?	fait	id8
 978c2f	Last year's hit event is back this year!!\nA tough and bitter party just for us!!	Le succes de l'an dernier revient cette annee !!\nUne fete de durs a cuire rien que pour nous !!	fait	tr
 58eab4	Merry Christmas! No date? Then let's all battle together!!\nLeave the red-nosed reindeer behind!! One day only!!	Joyeux Noel ! Pas de rendez-vous ? Alors tous en duel !!\nSemez le renne au nez rouge !! Un seul jour !!	fait	tr
 3aff34	The biggest racer event ever is here!!\nPass the regional time attacks and aim for the national final!!	Le plus grand evenement de l'histoire !!\nPassez les qualifs regionales et visez la finale !!	fait	tr
@@ -1737,7 +1737,7 @@ e29efd	Who is the fastest and strongest: sedans!?\nThe long-awaited car-limited 
 f2b315	Who is the fastest and strongest: 2-seaters!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : 2 places !?\nL'evenement reserve tant attendu est la !!	fait	tr
 879e2a	Who is the fastest and strongest: convertibles!?\nThe long-awaited car-limited event is here!!	Qui est le plus rapide : decapotables !?\nL'evenement reserve tant attendu est la !!	fait	tr
 b7692d	The official Kodansha racer event is back!! The prize:\nthe Young Magazine sticker!! Get this rare sticker while you can!!	L'evenement officiel Kodansha est de retour !! A gagner :\nle sticker Young Magazine !! Un sticker rare a ne pas rater !!	fait	id8
-6369a5	Only Takumi's 86 Trueno and Keisuke's early FD can enter!\nWhich of them will come out on top!?	Reserve a la Trueno 86 de Takumi et a la FD phase 1 de Keisuke !\nLaquelle des deux l'emportera !?	fait	id8
+6369a5	Only Takumi's 86 Trueno and Keisuke's early FD can enter!\nWhich of them will come out on top!?	Reserve a la 86 de Takumi et a la FD phase 1 de Keisuke !\nLaquelle des deux l'emportera !?	fait	id8
 53483b	A racer event at last!!\nOnly at the location test: who will come out on top!?	Enfin un evenement !!\nReserve au test en salle : qui sera au sommet !?	fait	tr
 a72a3b	A racer event at last!!\nWho will be the best and the fastest of the location test!?	Enfin un evenement !!\nQui sera le meilleur et le plus rapide du test !?	fait	tr
 647189	A racer event ahead of the final version!!\nThe fastest of the location test will be decided!! Join in!!	Un evenement avant la version finale !!\nLe plus rapide du test sera connu !! Participez !!	fait	tr
@@ -1761,7 +1761,7 @@ e27d1d	Win a prize if your event score is past\nthe regional prize line at the e
 5050b7	Opponents are chosen\nby free matching.	Les adversaires sont choisis\nen matching libre.	fait	id8
 5af9d7	Event mode gives no\nracer experience.	Le mode event ne donne pas\nd'experience de pilote.	fait	tr
 93d187	The higher your racer level\nthe more event score you get.	Plus votre niveau est haut\nplus vous gagnez de points.	fait	tr
-abf22e	Initial D6 events use\nno Driver's Points.	Les events d'Initial D6 n'utilisent\naucun Driver's Point.	fait	tr
+abf22e	Initial D6 events use\nno Driver's Points.	Les events d'Initial D6 n'utilisent\naucun point pilote.	fait	tr
 0cec70	The event matching class does not\naffect your National Battle class.	La classe de l'evenement ne change pas\nvotre classe en Duel national.	fait	id8
 dd20c0	Your event matching class is based\non your National Battle class.	La classe de l'evenement depend\nde votre classe en Duel national.	fait	id8
 679ec8	Battle events give more team points\nthan National Battle.	Les evenements duel donnent plus de\npoints d'equipe que le Duel national.	fait	id8
@@ -1776,7 +1776,7 @@ c6d701	All cars can enter.\nOnly qualified players can enter.	Toutes les voiture
 ec32b6	Only qualified players can enter.\nUp to 3 wins in a row per play.	Reserve aux qualifies.\n3 victoires d'affilee max par partie.	fait	tr
 0ecb68	The region depends on the area.\nUp to 3 wins in a row per play.	La region depend de la zone.\n3 victoires d'affilee max par partie.	fait	id8
 aad1a5	A contest by registered home area.\nUp to 3 wins in a row per play.	Concours par region d'attache.\n3 victoires d'affilee max par partie.	fait	tr
-fcb40f	No Driver's Points are used.\nUp to 3 wins in a row per play.	Aucun Driver's Point n'est utilise.\n3 victoires d'affilee max par partie.	fait	id8
+fcb40f	No Driver's Points are used.\nUp to 3 wins in a row per play.	Aucun point pilote n'est utilise.\n3 victoires d'affilee max par partie.	fait	id8
 64949e	Conditions are random.\nUp to 3 wins in a row per play.	Les conditions sont aleatoires.\n3 victoires d'affilee max par partie.	fait	id8
 400453	Weather and time of day are random.\nUp to 3 wins in a row per play.	Meteo et heure aleatoires.\n3 victoires d'affilee max par partie.	fait	id8
 097987	Opponents depend on your event record.\nUp to 3 wins in a row per play.	Adversaires selon vos resultats.\n3 victoires d'affilee max par partie.	fait	id8
@@ -1942,7 +1942,7 @@ c0d688	Smiley Sakai	Smiley Sakai	fait	id8
 8b4628	The FF Turbo Man	L'homme a la FF turbo	fait	tr
 6afdd4	Lonely Runner	Coureur solitaire	fait	tr
 2a7583	White-Hot Rendezvous	Rendez-vous brulant	fait	tr
-7fe58b	NW Saitama Alliance	Alliance NO Saitama	fait	id8
+7fe58b	NW Saitama Alliance	Union NO Saitama	fait	id8
 6d0119	Supercharged Levin	La Levin a compresseur	fait	tr
 fedae1	Kozo Hoshino	Kozo Hoshino	fait	id8
 6c0faa	I'll Beat God Foot	Je battrai God Foot	fait	tr

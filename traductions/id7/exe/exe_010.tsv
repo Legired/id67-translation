@@ -21,8 +21,8 @@ a8ca50			ignorer	id8
 a8ca60			ignorer	id8
 a8ca6c			ignorer	id8
 a8ca7c			ignorer	id8
-a8cec0	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
-a8cee0	Body-integrated large resin bumper	Grand pare-chocs resine integre	fait	id8
+a8cec0	Body-integrated large resin bumper	Grand pare-chocs resine	fait	id8
+a8cee0	Body-integrated large resin bumper	Grand pare-chocs resine	fait	id8
 a8d154			ignorer	id8
 a8d180			ignorer	id8
 a8d5d8			ignorer	id8
@@ -68,7 +68,7 @@ a8db50			ignorer	id8
 a8db6c			ignorer	id8
 aa5a34			ignorer	id8
 aa5a4c			ignorer	id8
-aa5d00	Please insert your card	Veuillez inserer votre carte	fait	id8
+aa5d00	Please insert your card	Inserez votre carte	fait	id8
 aa5fc0	Don't tune	Ne pas preparer	fait	id8
 aa68e0			ignorer	id8
 aa6a3c			ignorer	id8
@@ -128,7 +128,7 @@ ac5108	Wheel	Jante	fait	id8
 ac5114	Aero set	Kit aero	fait	id8
 ac5124			ignorer	id8
 ac5130			ignorer	id8
-ac5138	Rear bumper	Pare-chocs ar.	fait	id8
+ac5138	Rear bumper	Arriere	fait	id8
 ac5148	Rear spoiler	Aileron	fait	id8
 ac5158	Hood	Capot	fait	id8
 ac5164	Mirror	Miroir	fait	id8
@@ -138,7 +138,7 @@ ac51ac			ignorer	id8
 ac5320	Ejecting card	Ejection de la carte	fait	id8
 ac5334	Please wait	Veuillez patienter	fait	id8
 ac534c	No card inserted	Aucune carte inseree	fait	id8
-ac5368	Please insert your card	Veuillez inserer votre carte	fait	id8
+ac5368	Please insert your card	Inserez votre carte	fait	id8
 ac5384			ignorer	id8
 ac53a0	Please wait	Veuillez patienter	fait	id8
 ac53b8			ignorer	id8
@@ -152,7 +152,7 @@ ac7158			ignorer	id8
 ac7338	Hokkaido/Tohoku	Hokkaido/Tohoku	fait	id8
 ac7348	North Kanto	Kanto Nord	fait	id8
 ac7350	South Kanto	Kanto Sud	fait	id8
-ac7358	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac7358	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac7368	Tokai	Tokai	fait	id8
 ac7370	Kinki	Kinki	fait	id8
 ac7378	Chugoku/Shikoku	Chugoku/Shikoku	fait	id8
@@ -190,15 +190,15 @@ ac74ec	South Kanto	Kanto Sud	fait	id8
 ac74f4	Tokyo	Tokyo	fait	id8
 ac7500	South Kanto	Kanto Sud	fait	id8
 ac7508	Kanagawa	Kanagawa	fait	id8
-ac7518	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac7518	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac7528	Yamanashi	Yamanashi	fait	id8
-ac7534	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac7534	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac7544	Niigata	Niigata	fait	id8
-ac7550	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac7550	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac7560	Nagano	Nagano	fait	id8
-ac756c	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac756c	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac757c	Toyama	Toyama	fait	id8
-ac7588	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac7588	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac7598	Ishikawa	Ishikawa	fait	id8
 ac75a4	Tokai	Tokai	fait	id8
 ac75ac	Aichi	Aichi	fait	id8
@@ -208,7 +208,7 @@ ac75cc	Tokai	Tokai	fait	id8
 ac75d4	Gifu	Gifu	fait	id8
 ac75e0	Tokai	Tokai	fait	id8
 ac75e8	Mie	Mie	fait	id8
-ac75f4	Hokuriku/Koshinetsu	Hokuriku/Koshinetsu	fait	id8
+ac75f4	Hokuriku/Koshinetsu	Hokuriku/Koshin	fait	id8
 ac7604	Fukui	Fukui	fait	id8
 ac7610	Kinki	Kinki	fait	id8
 ac7618	Osaka	Osaka	fait	id8

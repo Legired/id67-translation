@@ -1,7 +1,7 @@
 id	en	fr	statut	note
 9c9c98	Very short	Tres court	fait	id8
 9c9cb4	Spiral perm	Permanente spirale	fait	tr
-9c9cd0	Ponytail	Queue-de-cheval	fait	id8
+9c9cd0	Ponytail	Queue cheval	fait	id8
 9c9cec	Wave	Ondule	fait	tr
 9c9d00	Long style	Long style	fait	id8
 9c9d24	Lady hair	Demoiselle	fait	id8
@@ -35,23 +35,23 @@ id	en	fr	statut	note
 9c9f60	Kyoko's logo T-shirt	T-shirt logo Kyoko	fait	id8
 9c9f8c	Kazumi's summer knit	Maille d'ete de Kazumi	fait	tr
 9c9fb4	Kyoko's overalls	Combi de Kyoko	fait	id8
-9c9fd8	Natsuki's turtleneck	Col roule de Natsuki	fait	id8
+9c9fd8	Natsuki's turtleneck	Col roule Natsuki	fait	id8
 9ca008	Natsuki's uniform (winter coat)	Uniforme Natsuki (manteau)	fait	tr
-9ca034	Natsuki's uniform (winter)	Uniforme Natsuki (hiver)	fait	id8
+9ca034	Natsuki's uniform (winter)	Natsuki (hiver)	fait	id8
 9ca05c	Kazumi's turtleneck	Col roule de Kazumi	fait	tr
 9ca080	Kazumi Work Wear	Tenue de Kazumi	fait	id8
-9ca09c	Kazumi's twinset	Ensemble de Kazumi	fait	id8
-9ca0d0	Natsuki's uniform (fall)	Uniforme Natsuki (automne)	fait	id8
-9ca0f8	Sayuki's swimsuit	Maillot de Sayuki	fait	id8
+9ca09c	Kazumi's twinset	Ensemble Kazumi	fait	id8
+9ca0d0	Natsuki's uniform (fall)	Natsuki (automne)	fait	id8
+9ca0f8	Sayuki's swimsuit	Maillot Sayuki	fait	id8
 9ca118	Mako's meet-up dress	Robe rendez-vous de Mako	fait	tr
 9ca144	Mako's swimsuit	Maillot de Mako	fait	id8
 9ca160	Mako's date dress	Robe de sortie de Mako	fait	tr
 9ca18c	Mako's first meeting dress	Robe rencontre de Mako	fait	tr
 9ca1c4	Tsugumi's uniform (summer)	Uniforme Tsugumi (ete)	fait	tr
-9ca1ec	Bunta's work clothes	Tenue de travail de Bunta	brouillon	id8
-9ca210	Natsuki's swimsuit 2	Maillot de Natsuki 2	fait	id8
-9ca238	Natsuki's swimsuit 1	Maillot de Natsuki 1	fait	id8
-9ca260	Natsuki's uniform (summer)	Uniforme Natsuki (ete)	fait	id8
+9ca1ec	Bunta's work clothes	Bleu de Bunta	brouillon	id8
+9ca210	Natsuki's swimsuit 2	Maillot Natsuki 2	fait	id8
+9ca238	Natsuki's swimsuit 1	Maillot Natsuki 1	fait	id8
+9ca260	Natsuki's uniform (summer)	Natsuki (ete)	fait	id8
 9ca288	Gray	Gris	fait	id8
 9ca298	Beige	Beige	fait	id8
 9ca2ac	White	Blanc	fait	id8
@@ -220,8 +220,8 @@ id	en	fr	statut	note
 9caf98	Thin lips	Levres fines	fait	tr
 9cafac	Full Lips	Pulpeuses	fait	id8
 9cafc0	Normal	Normal	fait	id8
-9cafd4	Shingo Shoji's cast	Platre Shingo Shoji	fait	id8
-9caff4	Iketani's corset	Corset d'Iketani	fait	id8
+9cafd4	Shingo Shoji's cast	Platre de Shingo	fait	id8
+9caff4	Iketani's corset	Corset Iketani	fait	id8
 9cb018	Mika's necklace	Collier de Mika	fait	id8
 9cb03c	Kyoko's accessories	Bijoux de Kyoko	fait	id8
 9cb064	Sayuki's swimsuit accessories	Acc. maillot Sayuki	fait	id8
@@ -229,10 +229,10 @@ id	en	fr	statut	note
 9cb0c0	Line 3	Replique 3	fait	tr
 9cb0e4	Line 2	Replique 2	fait	tr
 9cb108	Line 1	Replique 1	fait	tr
-9cb12c	Blushing	Rougissant	fait	id8
+9cb12c	Blushing	Rougeur	fait	id8
 9cb148	Blushing	Gene	fait	id8
 9cb158	Cold sweat	Sueur froide	fait	tr
-9cb16c	Freckles	Taches de rousseur	fait	id8
+9cb16c	Freckles	Taches rousses	fait	id8
 9cb184	Stone	Pierre	fait	id8
 9cb198	Ring	Anneau	fait	id8
 9cb1a8	Cross ring	Anneau croix	fait	id8
