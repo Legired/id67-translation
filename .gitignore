@@ -1,0 +1,11 @@
+# Game data and anything built from it: never committed
+*.exe
+*.xaf
+*.abr
+*.abd
+*.efo
+*.mlg
+*.dds
+*.dat
+*.zip
+__pycache__/
