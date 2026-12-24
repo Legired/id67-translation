@@ -10,7 +10,7 @@ public class Arret : Exception { public Arret(string m) : base(m) { } }
 public static class Moteur {
     class Ligne { public string genre, chemin, sha1, sha2, entree; public long t1, t2; }
     class Entree { public int i; public string nom; public uint drap; public int parent; public int taille, stock; public long secteur; }
-    static bool fr; const string SAUVE = "sauvegarde-traduction", JOURNAL = "journal.txt", ARCHIVE = "data/ACROBATA.xaf"; const int SECTEUR = 0x800;
+    static bool fr; const string SAUVE = "sauvegarde-traduction", JOURNAL = "journal.txt", ARCHIVE = "data/ACROBATA.xaf", ARCHIVE2 = "data/ACROBATA_PATCH.xaf"; const int SECTEUR = 0x800;
     static string D(string f, string e) { return fr ? f : e; }
     static void Dire(string f, string e) { Console.WriteLine(D(f, e)); }
     static string Chemin(string racine, string c) { return Path.Combine(racine, c.Replace('/', '\\')); }
@@ -103,41 +103,50 @@ public static class Moteur {
             for (int k = 1; k < T.Length; k++) { string[] c = T[k].Split('\t'); L.Add(new Ligne { genre = c[0], chemin = c[1], t1 = long.Parse(c[2]), sha1 = c[3], t2 = long.Parse(c[4]), sha2 = c[5], entree = c[6] }); }
             if (Remettre(jeu)) Dire("Une traduction était déjà installée : elle est retirée avant de mettre la nouvelle.", "A translation was already installed: it was removed before installing the new one.");
             // 1. tout controler avant de toucher a quoi que ce soit
-            Dire("Vérification du jeu...", "Checking the game..."); string exe = null; byte[] neuf = null; long place = 0;
-            foreach (Ligne l in L) {
-                if (l.genre == "Z") place += l.t2; else if (l.genre != "X") place += l.t2 + (l.genre == "F" ? 0 : 0);
-                if (l.genre != "X") continue; byte[] d = Donnee(z, l.entree); List<string> E = new List<string>(Directory.GetFiles(jeu, "*.exe"));
-                E.Sort((a, b) => string.Equals(Path.GetFileName(b), l.chemin, StringComparison.OrdinalIgnoreCase).CompareTo(string.Equals(Path.GetFileName(a), l.chemin, StringComparison.OrdinalIgnoreCase)));
-                foreach (string p in E) { if (new FileInfo(p).Length != l.t1) continue; byte[] b = File.ReadAllBytes(p), r = Exe(b, d); if (r == null) continue; if (Sha(b) == l.sha1 && Sha(r) != l.sha2) throw new Arret(D("traduction.dat est abîmé.", "traduction.dat is damaged.")); exe = p; neuf = r; break; }
+            Dire("Vérification du jeu...", "Checking the game..."); long place = 100000000; List<string> exes = new List<string>(); List<byte[]> neufs = new List<byte[]>();
+            List<Ligne> X = L.FindAll(l => l.genre == "X"); List<byte[]> dx = X.ConvertAll(l => Donnee(z, l.entree)); HashSet<string> comptes = new HashSet<string>();
+            foreach (Ligne l in L) if (l.genre != "X" && comptes.Add(l.genre + l.chemin)) place += l.t2;
+            foreach (string p in Directory.GetFiles(jeu, "*.exe")) {           // tous les .exe reconnus, quel que soit leur nom : on ne sait pas lequel le joueur lance
+                if (X.TrueForAll(l => l.t1 != new FileInfo(p).Length)) continue; byte[] b = File.ReadAllBytes(p);
+                for (int k = 0; k < X.Count; k++) { if (b.Length != X[k].t1) continue; byte[] r = Exe(b, dx[k]); if (r == null) continue; if (Sha(b) == X[k].sha1 && Sha(r) != X[k].sha2) throw new Arret(D("traduction.dat est abîmé.", "traduction.dat is damaged.")); exes.Add(Path.GetFileName(p)); neufs.Add(r); break; }
             }
-            if (exe == null) throw new Arret(D("Aucun .exe de ce dossier n'est celui que la traduction connaît. Rien n'a été modifié.\nIl faut le jeu japonais d'origine, avec son exécutable déchiffré (dump), sans autre patch de traduction.",
-                "No .exe in this folder is the one this translation knows. Nothing was changed.\nYou need the original Japanese game with its decrypted executable (dump), without another translation patch."));
-            string archive = Chemin(jeu, ARCHIVE); List<string> autres = new List<string>(), ecrits = new List<string>();
+            if (exes.Count == 0) throw new Arret(D("Aucun .exe de ce dossier n'est celui que la traduction connaît. Rien n'a été modifié.\nIl faut le jeu japonais d'origine, avec son exécutable déchiffré (dump), sans autre patch de traduction dans le .exe.",
+                "No .exe in this folder is the one this translation knows. Nothing was changed.\nYou need the original Japanese game with its decrypted executable (dump), without another translation patch in the .exe."));
+            string archive = Chemin(jeu, ARCHIVE), archive2 = Chemin(jeu, ARCHIVE2); bool deux = L.Exists(l => l.genre == "W"), refaite = L.Exists(l => l.genre == "A");
             DriveInfo disque = null; try { disque = new DriveInfo(Path.GetPathRoot(Path.GetFullPath(jeu))); } catch (ArgumentException) { }
-            if (disque != null && disque.AvailableFreeSpace < place + 100000000) throw new Arret(D("Il faut " + (place / 1000000 + 100) + " Mo libres sur le disque du jeu.", "You need " + (place / 1000000 + 100) + " MB free on the game's drive."));
-            foreach (Ligne l in L) { if (l.genre != "F") continue; string p = Chemin(jeu, l.chemin); if (!File.Exists(p) || new FileInfo(p).Length != l.t1 || ShaFichier(p) != l.sha1) autres.Add(l.chemin); }
-            Dictionary<string, Entree> es; using (FileStream f = File.OpenRead(archive)) {
-                es = Entrees(f); foreach (Ligne l in L) { Entree e; if ((l.genre == "A" || l.genre == "V") && (!es.TryGetValue(l.chemin, out e) || e.taille != l.t1)) throw new Arret(D("ACROBATA.xaf n'est pas celui du jeu d'origine. Rien n'a été modifié.", "ACROBATA.xaf is not the original one. Nothing was changed.")); }
-            }
+            if (disque != null && disque.AvailableFreeSpace < place) throw new Arret(D("Il faut " + place / 1000000 + " Mo libres sur le disque du jeu.", "You need " + place / 1000000 + " MB free on the game's drive."));
+            // un fichier peut avoir plusieurs originaux connus : on garde la ligne qui correspond a celui du joueur
+            Dictionary<string, Ligne> bon = new Dictionary<string, Ligne>(); List<string> autres = new List<string>(); Dictionary<string, string> shas = new Dictionary<string, string>();
+            foreach (Ligne l in L) { if (l.genre != "F" || bon.ContainsKey(l.chemin)) continue; string h; if (!shas.TryGetValue(l.chemin, out h)) { string p = Chemin(jeu, l.chemin); h = File.Exists(p) ? ShaFichier(p) : ""; shas[l.chemin] = h; } if (h == l.sha1) bon[l.chemin] = l; }
+            foreach (string c in shas.Keys) if (!bon.ContainsKey(c)) autres.Add(c);
+            if (deux && !File.Exists(archive2)) throw new Arret(D("Il manque " + ARCHIVE2 + " : installe d'abord la mise à jour du jeu. Rien n'a été modifié.", ARCHIVE2 + " is missing: install the game update first. Nothing was changed."));
+            Dictionary<string, Entree> es, es2 = null; using (FileStream f = File.OpenRead(archive)) es = Entrees(f); if (deux) using (FileStream f = File.OpenRead(archive2)) es2 = Entrees(f);
+            foreach (Ligne l in L) { Entree e; bool w = l.genre == "W"; if ((l.genre == "A" || l.genre == "V" || w) && (!(w ? es2 : es).TryGetValue(l.chemin, out e) || e.taille != l.t1)) throw new Arret(D((w ? "ACROBATA_PATCH.xaf" : "ACROBATA.xaf") + " n'est pas celui du jeu d'origine. Rien n'a été modifié.", (w ? "ACROBATA_PATCH.xaf" : "ACROBATA.xaf") + " is not the original one. Nothing was changed.")); }
             if (autres.Count > 0) {
                 Dire(autres.Count + " fichier(s) du jeu ne sont pas d'origine, par exemple " + autres[0] + ".", autres.Count + " game file(s) are not original, for example " + autres[0] + ".");
                 throw new Arret(D("Rien n'a été modifié. Repars du jeu japonais d'origine, ou retire l'autre patch.", "Nothing was changed. Start from the original Japanese game, or remove the other patch."));
             }
+            L.RemoveAll(l => l.genre == "F" && bon[l.chemin] != l);
             // 2. le journal d'abord : meme si l'installation est coupee, on peut revenir en arriere
-            string s = Path.Combine(jeu, SAUVE), rel = Path.GetFileName(exe); Directory.CreateDirectory(s); StringBuilder J = new StringBuilder();
-            foreach (Ligne l in L) { string c = l.genre == "X" ? rel : l.genre == "A" || l.genre == "V" ? "data/ACROBATA/" + l.chemin : l.chemin; J.Append(File.Exists(Chemin(jeu, c)) ? "M " : "N ").Append(c).Append('\n'); }
+            string s = Path.Combine(jeu, SAUVE); Directory.CreateDirectory(s); StringBuilder J = new StringBuilder(); foreach (string e in exes) J.Append("M ").Append(e).Append('\n');
+            L.RemoveAll(l => l.genre == "N" && l.chemin.EndsWith(".ini") && File.Exists(Chemin(jeu, l.chemin))); HashSet<string> notes = new HashSet<string>(StringComparer.OrdinalIgnoreCase); List<string> ecartes = new List<string>();
+            foreach (Ligne l in L) { if (l.genre == "X" || l.genre == "P") continue; string c = Ecran(l) ? "data/ACROBATA/" + l.chemin : l.chemin; notes.Add(c); J.Append(File.Exists(Chemin(jeu, c)) ? "M " : "N ").Append(c).Append('\n'); }
+            foreach (Ligne l in L) { if (l.genre != "P" || !Directory.Exists(Chemin(jeu, l.chemin))) continue; foreach (string p in Directory.GetFiles(Chemin(jeu, l.chemin), "*", SearchOption.AllDirectories)) { string c = l.chemin + p.Substring(Chemin(jeu, l.chemin).Length).Replace('\\', '/'); if (notes.Add(c)) { ecartes.Add(c); J.Append("M ").Append(c).Append('\n'); } } }
+            if (ecartes.Count > 0) Dire("Un autre patch est présent : ses images sont mises de côté (" + ecartes.Count + " fichiers).", "Another patch is present: its pictures are set aside (" + ecartes.Count + " files).");
             File.WriteAllText(Path.Combine(s, JOURNAL), J.ToString(), new UTF8Encoding(false));
             try {
                 // 3. textes, puis executable, puis ecrans
                 Dire("Textes...", "Texts..."); foreach (Ligne l in L) { if (l.genre != "F") continue; string p = Chemin(jeu, l.chemin); byte[] r = Appliquer(File.ReadAllBytes(p), Donnee(z, l.entree), l.t2); Verifier(r, l); Garder(jeu, l.chemin); Ecrire(p, r); }
-                Garder(jeu, rel); Ecrire(exe, neuf);
-                Dire("Écrans et images (une minute environ)...", "Screens and images (about a minute)..."); Garder(jeu, ARCHIVE); string garde = Chemin(s, ARCHIVE); int fait = 0, total = 0; foreach (Ligne l in L) if (l.genre == "A" || l.genre == "V") total++;
-                File.Copy(garde, archive); File.SetAttributes(archive, FileAttributes.Normal);
-                using (FileStream f = File.OpenRead(garde)) using (FileStream o = new FileStream(archive, FileMode.Open, FileAccess.ReadWrite)) {
-                    L.Sort((a, b) => string.CompareOrdinal(a.chemin, b.chemin)); byte[] tete = Lire(o, 0, 0x100); long fin = o.Length;
+                for (int k = 0; k < exes.Count; k++) { Garder(jeu, exes[k]); Ecrire(Path.Combine(jeu, exes[k]), neufs[k]); }
+                foreach (Ligne l in L) { if (l.genre != "N") continue; byte[] r = Appliquer(new byte[0], Donnee(z, l.entree), l.t2); Verifier(r, l); if (File.Exists(Chemin(jeu, l.chemin))) Garder(jeu, l.chemin); Ecrire(Chemin(jeu, l.chemin), r); }
+                foreach (string c in ecartes) Garder(jeu, c);
+                Dire("Écrans et images (une minute environ)...", "Screens and images (about a minute)..."); string garde = archive; int fait = 0, total = L.FindAll(Ecran).Count;
+                if (refaite) { Garder(jeu, ARCHIVE); garde = Chemin(s, ARCHIVE); File.Copy(garde, archive); File.SetAttributes(archive, FileAttributes.Normal); }
+                using (FileStream f = File.OpenRead(garde)) using (FileStream f2 = deux ? File.OpenRead(archive2) : null) using (FileStream o = refaite ? new FileStream(archive, FileMode.Open, FileAccess.ReadWrite) : null) {
+                    L.Sort((a, b) => string.CompareOrdinal(a.chemin, b.chemin)); byte[] tete = refaite ? Lire(o, 0, 0x100) : null; long fin = refaite ? o.Length : 0;
                     foreach (Ligne l in L) {
-                        if (l.genre != "A" && l.genre != "V") continue; Entree e = es[l.chemin]; byte[] a = Contenu(f, e);
-                        if (Sha(a) != l.sha1) throw new Arret(D("ACROBATA.xaf n'est pas celui du jeu d'origine.", "ACROBATA.xaf is not the original one.")); byte[] r = Appliquer(a, Donnee(z, l.entree), l.t2); Verifier(r, l);
+                        if (!Ecran(l)) continue; bool w = l.genre == "W"; Entree e = (w ? es2 : es)[l.chemin]; byte[] a = Contenu(w ? f2 : f, e);
+                        if (Sha(a) != l.sha1) throw new Arret(D("Une archive ACROBATA n'est pas celle du jeu d'origine.", "An ACROBATA archive is not the original one.")); byte[] r = Appliquer(a, Donnee(z, l.entree), l.t2); Verifier(r, l);
                         string c = "data/ACROBATA/" + l.chemin; if (File.Exists(Chemin(jeu, c))) Garder(jeu, c); Ecrire(Chemin(jeu, c), r);
                         if (l.genre == "A") {
                             long champs = 0x100 + (long)e.i * 0xB0 + 0x80; o.Position = fin; o.Write(r, 0, r.Length); byte[] vide = new byte[(SECTEUR - r.Length % SECTEUR) % SECTEUR]; o.Write(vide, 0, vide.Length); long secteur = fin / SECTEUR; fin = o.Position;
@@ -145,13 +154,14 @@ public static class Moteur {
                         }
                         fait++; if (fait % 50 == 0) Console.WriteLine("  " + fait + " / " + total);
                     }
-                    long sect = fin / SECTEUR, idx = BitConverter.ToInt64(tete, 0x20); Buffer.BlockCopy(BitConverter.GetBytes(sect), 0, tete, 0x18, 8); Buffer.BlockCopy(BitConverter.GetBytes(sect - idx), 0, tete, 0x28, 8); o.Position = 0; o.Write(tete, 0, 0x100);
+                    if (refaite) { long sect = fin / SECTEUR, idx = BitConverter.ToInt64(tete, 0x20); Buffer.BlockCopy(BitConverter.GetBytes(sect), 0, tete, 0x18, 8); Buffer.BlockCopy(BitConverter.GetBytes(sect - idx), 0, tete, 0x28, 8); o.Position = 0; o.Write(tete, 0, 0x100); }
                 }
                 foreach (Ligne l in L) if (l.genre == "Z" && (new FileInfo(archive).Length != l.t2 || ShaFichier(archive) != l.sha2)) throw new Arret(D("L'archive terminée n'est pas celle attendue.", "The finished archive is not the expected one."));
             } catch (Exception) { Dire("Problème pendant l'installation : je remets le jeu d'origine.", "Something went wrong: putting the original game back."); Remettre(jeu); throw; }
-            Dire("Terminé. Exécutable modifié : " + rel + ". Les fichiers d'origine sont dans le dossier " + SAUVE + ".", "Done. Patched executable: " + rel + ". The original files are in the folder " + SAUVE + ".");
+            Dire("Terminé. Exécutable modifié : " + string.Join(", ", exes.ToArray()) + ". Les fichiers d'origine sont dans le dossier " + SAUVE + ".", "Done. Patched executable: " + string.Join(", ", exes.ToArray()) + ". The original files are in the folder " + SAUVE + ".");
         }
     }
+    static bool Ecran(Ligne l) { return l.genre == "A" || l.genre == "V" || l.genre == "W"; }
     static void Verifier(byte[] r, Ligne l) { if (Sha(r) != l.sha2) throw new Arret(D("Contrôle raté : ", "Check failed: ") + l.chemin); }
     static void Garder(string jeu, string c) { Pousser(Chemin(jeu, c), Chemin(Path.Combine(jeu, SAUVE), c)); }
     static void Poser(FileStream o, long p, uint v) { o.Position = p; o.Write(BitConverter.GetBytes(v), 0, 4); }
